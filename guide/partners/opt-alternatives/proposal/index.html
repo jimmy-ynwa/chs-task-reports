@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex">
+<title>Opt Alternatives Proposal</title>
+<style>:root{--navy:#183872;--navy-deep:#112a5a;--navy-lift:#2a4f9a;--lime:#CCED60;--white:#fff;--mist:#c3d1ec;--ink:#12213d;--display:"Helvetica Neue","Arial Black",Arial,system-ui,sans-serif;--body:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif;color-scheme:dark}
+*{box-sizing:border-box}
+html{background:var(--navy)}
+body{margin:0;background:var(--navy);color:var(--white);font-family:var(--body);line-height:1.55;-webkit-font-smoothing:antialiased}
+.wrap{max-width:980px;margin:0 auto;padding-inline:20px}
+p{margin:0 0 14px;font-size:16px}
+strong{font-weight:800}
+.ribbon{display:inline-block;background:var(--lime);color:var(--navy);font-weight:800;font-size:11px;letter-spacing:.12em;text-transform:uppercase;padding:7px 12px;margin:0}
+.eyebrow{color:var(--lime);font-weight:800;font-size:12px;letter-spacing:.18em;text-transform:uppercase;margin:26px 0 18px}
+.hero{padding-block:28px 56px;overflow:hidden}
+h1{margin:0;font-weight:400}
+.mega{display:block;font-family:var(--display);font-weight:900;font-size:clamp(84px,25vw,236px);line-height:.82;letter-spacing:-.055em;font-variant-numeric:tabular-nums}
+.mega.lime{color:var(--lime);text-align:right;margin-top:34px}
+.mega-cap{display:block;font-size:clamp(16px,3.4vw,24px);font-weight:700;margin-top:12px;max-width:16em;color:var(--mist);line-height:1.25}
+.mega-cap.right{margin-left:auto;text-align:right}
+.sub{margin:34px 0 0;font-size:17px;max-width:34em;color:var(--mist)}
+.sub strong{color:var(--white)}
+h2{font-size:12px;letter-spacing:.18em;text-transform:uppercase;font-weight:800;color:var(--lime);margin:0 0 20px}
+.band{padding-block:48px}
+.band.deep{background:var(--navy-deep)}
+.band.white{background:var(--white);color:var(--ink)}
+.band.white h2{color:var(--navy)}
+.band.white strong{color:var(--navy)}
+.lede{font-family:var(--display);font-weight:900;font-size:clamp(26px,5.4vw,44px);line-height:1.05;letter-spacing:-.03em;margin:0 0 22px;max-width:18em;text-wrap:balance}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:26px 20px;margin:34px 0 0}
+.fact .n{font-family:var(--display);font-weight:900;font-size:clamp(34px,6vw,52px);letter-spacing:-.04em;line-height:1;font-variant-numeric:tabular-nums}
+.fact .l{font-size:11px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--mist);margin-top:8px}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th{text-align:left;font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--navy);padding:0 0 10px;font-weight:800}
+th.n,td.n{text-align:right;font-variant-numeric:tabular-nums}
+td{padding:14px 0 12px;border-top:1px solid #d5dded;vertical-align:top}
+td.n{padding-left:12px;white-space:nowrap;font-weight:700}
+td .sub2{display:block;font-size:12px;color:#5c6b85;margin-top:2px}
+tr.tot td{border-top:3px solid var(--navy);font-weight:800;color:var(--navy);font-size:17px}
+.two{display:grid;grid-template-columns:1fr;gap:34px}
+@media(min-width:760px){.two{grid-template-columns:1fr 1fr;gap:56px}}
+.two>*{min-width:0}
+.bad{border-left:4px solid var(--lime);padding-left:16px}
+.thanks{background:var(--lime);color:var(--navy);padding-block:54px}
+.thanks p{font-family:var(--display);font-weight:900;font-size:clamp(22px,4.4vw,34px);line-height:1.12;letter-spacing:-.025em;max-width:22em;margin:0 0 18px;text-wrap:balance}
+.thanks .sig{font-size:18px;font-family:var(--body);font-weight:800;letter-spacing:0;margin:0}
+footer{padding-block:34px 56px;font-size:12.5px;color:var(--mist)}
+footer p{font-size:12.5px;max-width:60em}
+.tag{display:inline-block;font-size:10.5px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;padding:3px 8px;margin-left:8px;vertical-align:1px}
+.tag.pri{background:var(--lime);color:var(--navy)}
+.tag.sec{background:#d5dded;color:var(--navy)}
+.tag.cd{background:var(--navy);color:var(--lime)}
+tr.gap td{color:#5c6b85}
+.note{margin-top:20px;color:#5c6b85;font-size:14px;max-width:46em}
+.alt{border:2px dashed var(--navy-lift);padding:20px 22px;margin-top:8px}
+.alt p{margin:0 0 10px;color:var(--mist);font-size:15px}
+.alt p:last-child{margin:0}
+.alt strong{color:var(--white)}
+.runs{display:grid;grid-template-columns:1fr;gap:18px;margin-top:30px}
+@media(min-width:760px){.runs{grid-template-columns:repeat(3,1fr)}}
+.run{border-top:4px solid var(--lime);padding-top:14px}
+.run .w{font-family:var(--display);font-weight:900;font-size:40px;letter-spacing:-.04em;line-height:1;color:var(--lime)}
+.run .d{font-size:11px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--mist);margin:8px 0 10px}
+.run p{font-size:15px;color:var(--mist);margin:0}
+.run p strong{color:var(--white)}
+</style></head><body>
+<section class="hero"><div class="wrap">
+<p class="ribbon">Proposal for Opt Alternatives &middot; Nov. 30, 2026</p>
+<p class="eyebrow">CHS Happenings &middot; Sponsorship</p>
+<h1>
+<span class="mega">3</span>
+<span class="mega-cap">Monday mornings, counting down to March 15</span>
+<span class="mega lime">$500</span>
+<span class="mega-cap right">Half off. My Monday rate for a returning sponsor.</span>
+</h1>
+<p class="sub"><strong>Two Secondaries, then a Primary,</strong> Feb. 22 through Mar. 8. One a week for the three weeks before the S corp and partnership deadline, and each one louder than the last.</p>
+</div></section>
+
+<section class="band white"><div class="wrap">
+<h2>The countdown, issue by issue</h2>
+<table>
+<thead><tr><th>Issue</th><th class="n">Rate</th></tr></thead>
+<tbody>
+<tr><td>Mon, Feb. 22<span class="tag cd">3 weeks out</span><span class="tag sec">Secondary</span><span class="sub2">Mid-newsletter, right after the main story. Plenty of time to file, if they know the deadline is theirs</span></td><td class="n">$250</td></tr>
+<tr><td>Mon, Mar. 1<span class="tag cd">2 weeks out</span><span class="tag sec">Secondary</span><span class="sub2">What missing it actually costs, while there's still time to avoid it</span></td><td class="n">$250</td></tr>
+<tr><td>Mon, Mar. 8<span class="tag cd">1 week out</span><span class="tag pri">Primary</span><span class="sub2">Your logo at the top of the issue the week of the deadline. Last call: file it or extend it</span></td><td class="n">$500</td></tr>
+<tr class="gap"><td>Face value of the three placements</td><td class="n"><s>$1,000</s></td></tr>
+<tr class="tot"><td>Your price: the Monday rate for a returning sponsor, half off</td><td class="n">$500</td></tr>
+</tbody></table>
+<p class="note">To earn higher visibility within the newsletter, every placement includes a photo or graphic. Monday sponsors also ride along on that issue's web stories at chshappenings.com, which get read all week.</p>
+<p class="note">One a week on purpose. A deadline is the one time back-to-back runs beat spreading them out, and each run carries a different message, so none of them repeats.</p>
+<p class="note"><strong>Nothing is due until the first ad runs.</strong> Pay it all Feb. 22, or split it: $250 on Feb. 22 and $250 in March.</p>
+</div></section>
+
+<section class="band deep"><div class="wrap">
+<h2>Why March 15, why Mondays</h2>
+<p class="lede">You spotted it: a lot of owners don't know March 15 is theirs.</p>
+<p style="color:var(--mist);max-width:40em">Plenty of S corp and multi-member LLC owners never chose that structure on purpose, so they assume their taxes are due in April like everyone else's. Their business return is due a month earlier, and the late penalty is charged per owner, per month, even when no tax is owed. That's a message with its own deadline built in. The countdown does the selling.</p>
+<p style="color:var(--mist);max-width:40em">Monday morning is when owners write the week's to-do list. And in my first settled Monday issue, readers clicked at a higher rate than the Thursday issues on either side of it.</p>
+<div class="runs">
+<div class="run"><div class="w">3 wks</div><div class="d">Feb. 22 &middot; Which deadline is yours?</div><p><strong>Your business might be due a month before you are.</strong> Plain talk on who files by March 15 and why so many owners don't know it.</p></div>
+<div class="run"><div class="w">2 wks</div><div class="d">Mar. 1 &middot; The cost of missing it</div><p><strong>The IRS fine that hits even when you owe nothing.</strong> Per owner, per month. A two-owner LLC feels it fast.</p></div>
+<div class="run"><div class="w">1 wk</div><div class="d">Mar. 8 &middot; File it or extend it</div><p><strong>Books not ready? One form buys you until September.</strong> The calm, practical last call, at the top of the issue.</p></div>
+</div>
+<p style="margin-top:22px;color:var(--mist);font-size:14px;max-width:44em">Working headlines. You're the accountant, so every word gets your sign-off before it runs.</p>
+<div class="facts">
+<div class="fact"><div class="n">11,900+</div><div class="l">Subscribers</div></div>
+<div class="fact"><div class="n">70.2%</div><div class="l">Open rate</div></div>
+<div class="fact"><div class="n">8.3%</div><div class="l">Click rate</div></div>
+<div class="fact"><div class="n">~8,400</div><div class="l">Open every issue</div></div>
+</div>
+<div class="facts">
+<div class="fact"><div class="n">1 in 5</div><div class="l">Own a business</div></div>
+<div class="fact"><div class="n">48%</div><div class="l">Household income $150K+</div></div>
+<div class="fact"><div class="n">73%</div><div class="l">Homeowners</div></div>
+<div class="fact"><div class="n">45%</div><div class="l">Graduate degree</div></div>
+</div>
+<p style="margin-top:26px;color:var(--mist);max-width:40em">Research says it takes 5 to 7 exposures before a brand sticks. Add these three to your five from the spring, and longtime readers will have seen Opt Alternatives eight times. Every placement is written in my voice, not ad copy.</p>
+</div></section>
+
+<section class="band"><div class="wrap">
+<h2>Built around February</h2>
+<p class="lede">Your part is done by mid-January.</p>
+<div class="two">
+<div>
+<p><strong>Approve all three in one sitting by Jan. 15.</strong> I'll send the three ads together in early January. You mark them up once, and from there I handle everything: placement, photos, links, results.</p>
+</div>
+<div class="bad">
+<p><strong>The first run is Feb. 22, not mid-February.</strong> I nudged it a week later on purpose, so all three land in the three weeks before the deadline, and you get a little more breathing room before readers start reaching out.</p>
+</div>
+</div>
+<div class="alt" style="margin-top:30px">
+<h2 style="margin-bottom:10px">One idea, your call</h2>
+<p><strong>A CHS-reader-only &ldquo;Is March 15 mine?&rdquo; check.</strong> A short form, or a quick call on your booking calendar, that tells a reader whether the deadline applies to them. It gives readers a reason to act that week and lets you count exactly what the ads brought in.</p>
+<p>You know what your February looks like better than I do. A form you answer when you can works just as well as a call.</p>
+</div>
+</div></section>
+
+<section class="band deep"><div class="wrap">
+<h2>What you get back</h2>
+<p class="lede">Same as the spring. You won't have to ask how it went.</p>
+<div class="two">
+<div>
+<p><strong>The Wednesday after every placement:</strong> your own results page. Reach across the email and the website, opens, clicks to you, a straight read on the creative, and what I'd change next.</p>
+</div>
+<div class="bad">
+<p><strong>When the countdown wraps:</strong> totals across all three, what pulled hardest, and what that tells us about the April 15 crowd.</p>
+</div>
+</div>
+<p style="margin-top:18px;color:var(--mist);max-width:40em">Your name reaches about 8,000 people every run. The first run usually draws the most clicks, as readers discover you; later runs settle, which is why each one carries a different message.</p>
+<p style="margin-top:18px;color:var(--mist);max-width:40em"><strong style="color:var(--white)">Your spring, as the starting line:</strong> 51,281 delivered, 37,403 opens, about a 73% average open rate. When we switched to the cleanup-and-catch-up angle, clicks doubled. This time we start with a sharp angle instead of finding it.</p>
+</div></section>
+
+<section class="thanks"><div class="wrap">
+<p>Kait, you found the deadline. Let's make sure Charleston's owners hear about it in time. Reply with a yes and I'll lock the three Mondays.</p>
+<p class="sig">Jimmy Farrell &middot; jimmy@chshappenings.com &middot; 202-365-4770</p>
+</div></section>
+
+<footer><div class="wrap">
+<p>This offer is exclusive to Opt Alternatives. Subscriber count, open rate and click rate pulled live from Beehiiv on Nov. 30, 2026 (last three months). Audience profile from the July 31, 2026 analysis of active subscribers. ~8,400 is subscribers times the three-month open rate. The Monday click comparison is the Nov. 23 issue against Nov. 19 and Nov. 26. Dates are held first come, first served until confirmed.</p>
+</div></footer>
+</body></html>
