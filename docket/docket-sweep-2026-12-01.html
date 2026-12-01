@@ -1,0 +1,244 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Development Docket Sweep — Dec 1, 2026</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --navy:#183872;
+    --lime:#cced60;
+    --ink:#1c2430;
+    --muted:#5b6474;
+    --line:#e4e7ee;
+    --bg:#f7f8fb;
+  }
+  *{box-sizing:border-box;}
+  body{
+    margin:0; background:var(--bg); color:var(--ink);
+    font-family:'Open Sans',system-ui,sans-serif;
+    line-height:1.45;
+  }
+  .wrap{max-width:900px;margin:0 auto;padding:28px 18px 60px;}
+  header{
+    background:var(--navy); color:#fff; border-radius:14px;
+    padding:26px 24px; margin-bottom:22px;
+    position:relative; overflow:hidden;
+  }
+  header::after{
+    content:""; position:absolute; right:-40px; top:-60px;
+    width:200px;height:200px;border-radius:50%;
+    background:var(--lime); opacity:.18;
+  }
+  header h1{
+    font-family:'Inter',sans-serif; font-weight:800; font-size:26px;
+    margin:0 0 6px; letter-spacing:-.01em;
+  }
+  header .sub{font-size:14px; color:#cfd8ec;}
+  .counts{
+    background:#fff; border:1px solid var(--line); border-radius:12px;
+    padding:14px 18px; margin-bottom:22px; font-size:13.5px; color:var(--muted);
+  }
+  .counts strong{color:var(--ink);}
+  h2{
+    font-family:'Inter',sans-serif; font-weight:700; font-size:17px;
+    margin:30px 0 10px; color:var(--navy);
+    display:flex; align-items:center; gap:8px;
+  }
+  h2 .tag{
+    background:var(--lime); color:var(--navy); font-size:11px; font-weight:800;
+    padding:3px 8px; border-radius:999px; letter-spacing:.02em;
+  }
+  table{width:100%; border-collapse:collapse; background:#fff; border-radius:10px; overflow:hidden; border:1px solid var(--line);}
+  th{
+    text-align:left; font-family:'Inter',sans-serif; font-size:11px; text-transform:uppercase;
+    letter-spacing:.04em; color:var(--muted); background:#eef1f8;
+    padding:9px 12px; font-weight:700;
+  }
+  td{padding:10px 12px; border-top:1px solid var(--line); font-size:13.5px; vertical-align:top;}
+  tr:first-child td{border-top:none;}
+  .num{font-weight:800; color:var(--navy); width:28px;}
+  .proj a{color:var(--navy); font-weight:700; text-decoration:none;}
+  .proj a:hover{text-decoration:underline;}
+  .addr{display:block; color:var(--muted); font-size:12px; margin-top:2px;}
+  .muted-block table{opacity:.92;}
+  .muted-block th{background:#f1f2f5;}
+  .quiet{
+    background:#fff; border:1px dashed var(--line); border-radius:10px;
+    padding:14px 18px; margin-top:26px; font-size:13px; color:var(--muted);
+  }
+  .quiet strong{color:var(--ink);}
+  .caveats{
+    margin-top:18px; font-size:12.5px; color:var(--muted);
+    border-left:3px solid var(--lime); padding:4px 0 4px 14px;
+  }
+  .caveats p{margin:6px 0;}
+  footer{margin-top:30px; font-size:11.5px; color:#9aa3b2; text-align:center;}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header>
+  <h1>Development Docket Sweep</h1>
+  <div class="sub">Tuesday, December 1, 2026 · land-use boards, Charleston region</div>
+</header>
+
+<div class="counts">
+  <strong>91</strong> agenda items read across <strong>35 of 39</strong> boards reached (<strong>2</strong> failed to load, <strong>2</strong> — Berkeley County — not reached) ·
+  <strong>10</strong> newsletter-worthy, not yet tracked · <strong>1</strong> already in the tracker ·
+  <strong>31</strong> development-watch · <strong>49</strong> routine items suppressed to a count ·
+  <strong>21</strong> boards had nothing new this cycle.
+  Last night's cloud run (Part 1) didn't land, so every WebFetch-reachable board below was swept fresh this morning — see the quiet note.
+</div>
+
+<h2>Newsletter-worthy <span class="tag">not yet tracked</span></h2>
+<table>
+<tr><th>#</th><th>Project</th><th>What's being asked</th><th>Board</th><th>Meeting</th></tr>
+<tr>
+  <td class="num">1</td>
+  <td class="proj"><a href="https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_12032026-11380">56 State Street Hotel</a><span class="addr">56 State St, Charleston</span></td>
+  <td>Site plan — 1st revision to a previously approved hotel plan</td>
+  <td>Charleston TRC</td>
+  <td>Dec 3</td>
+</tr>
+<tr>
+  <td class="num">2</td>
+  <td class="proj"><a href="https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_12032026-11380">ALDI West Ashley Circle</a><span class="addr">3950 West Ashley Cir, Charleston (The Wedge PUD)</span></td>
+  <td>Site plan for a new ALDI grocery store</td>
+  <td>Charleston TRC</td>
+  <td>Dec 3</td>
+</tr>
+<tr>
+  <td class="num">3</td>
+  <td class="proj"><a href="https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_12032026-11380">Parker's Kitchen Gas Station</a><span class="addr">510 Everly St, Charleston</span></td>
+  <td>Site plan (4th review) for a new Parker's Kitchen gas station</td>
+  <td>Charleston TRC</td>
+  <td>Dec 3</td>
+</tr>
+<tr>
+  <td class="num">4</td>
+  <td class="proj"><a href="https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_12092026-11381">131 Columbus Street</a><span class="addr">131 Columbus St, Charleston</span></td>
+  <td>Revisions to conceptual/preliminary approval of a new hotel</td>
+  <td>Charleston BAR-L</td>
+  <td>Dec 9</td>
+</tr>
+<tr>
+  <td class="num">5</td>
+  <td class="proj"><a href="https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_12092026-11381">165 Meeting Street</a><span class="addr">165 Meeting St, Charleston</span></td>
+  <td>Revisions to final approval of a new hotel</td>
+  <td>Charleston BAR-L</td>
+  <td>Dec 9</td>
+</tr>
+<tr>
+  <td class="num">6</td>
+  <td class="proj"><a href="https://www.tompsc.com/AgendaCenter/ViewFile/Agenda/_12022026-2300">Chase Bank</a><span class="addr">860 Coleman Blvd, Mount Pleasant</span></td>
+  <td>Final review of site, landscape &amp; architecture</td>
+  <td>Mt. Pleasant DRB</td>
+  <td>Dec 2</td>
+</tr>
+<tr>
+  <td class="num">7</td>
+  <td class="proj"><a href="https://www.tompsc.com/AgendaCenter/ViewFile/Agenda/_12022026-2300">Prisma Urgent Care</a><span class="addr">631 Johnnie Dodds Blvd, Mount Pleasant — a few doors from Theatre 99 at 627</span></td>
+  <td>Final review of architecture</td>
+  <td>Mt. Pleasant DRB</td>
+  <td>Dec 2</td>
+</tr>
+<tr>
+  <td class="num">8</td>
+  <td class="proj"><a href="https://www.tompsc.com/AgendaCenter/ViewFile/Agenda/_12022026-2300">Market at Oakland Tobacco and Wine</a><span class="addr">Oakland Market Rd, Mount Pleasant — same road as Cuoco Pazzo Trattoria (1181)</span></td>
+  <td>Final review of site, landscape &amp; architecture</td>
+  <td>Mt. Pleasant DRB</td>
+  <td>Dec 2</td>
+</tr>
+<tr>
+  <td class="num">9</td>
+  <td class="proj"><a href="https://www.tompsc.com/AgendaCenter/ViewFile/Agenda/_12092026-2310">Smoke &amp; vape shop proximity rule</a><span class="addr">Town-wide text amendment, no address</span></td>
+  <td>New ordinance limiting how close smoke/vape shops can be to certain uses (compliance date 1/1/2032)</td>
+  <td>Mt. Pleasant PC</td>
+  <td>Dec 9</td>
+</tr>
+<tr>
+  <td class="num">10</td>
+  <td class="proj"><a href="https://engage.charlestoncounty.org/i00161?lang=en">Hutchinson House parking variance</a><span class="addr">7666 Point of Pines Rd, Edisto Island</span></td>
+  <td>Variance to place required parking in front of the historic Hutchinson House rather than side/rear — possible adaptive-reuse angle, unconfirmed</td>
+  <td>Charleston Co. BZA</td>
+  <td>Dec 7</td>
+</tr>
+</table>
+
+<h2>Development watch <span class="tag">apartments · industrial · rezonings</span></h2>
+<table class="muted-block">
+<tr><th>#</th><th>Project / address</th><th>Board</th><th>Meeting</th></tr>
+<tr><td class="num">11</td><td class="proj"><a href="https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_12032026-11380">Bees Ferry Flex Warehouse</a><span class="addr">930 Commerce Pointe Dr — 5 new commercial buildings</span></td><td>Charleston TRC</td><td>Dec 3</td></tr>
+<tr><td class="num">12</td><td class="proj"><a href="https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_12032026-11380">Pepsi Site Mixed-Use</a><span class="addr">1450 Meeting Street Rd — 332 units</span></td><td>Charleston TRC</td><td>Dec 3</td></tr>
+<tr><td class="num">13</td><td class="proj"><a href="https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_12032026-11380">Point Hope Pod 4 Amenity Center</a><span class="addr">4775 Kitty Hawk Dr (Pulte)</span></td><td>Charleston TRC</td><td>Dec 3</td></tr>
+<tr><td class="num">14</td><td class="proj"><a href="https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_12032026-11380">Oceanic Street Parking</a><span class="addr">1620 Oceanic St — lot serving Magnolia Landing</span></td><td>Charleston TRC</td><td>Dec 3</td></tr>
+<tr><td class="num">15</td><td class="proj"><a href="https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_12032026-11380">Long Savanna Neighborhood 7, Ph. 2</a><span class="addr">1870 McKendrick St — 50-lot subdivision (Mungo Homes)</span></td><td>Charleston TRC</td><td>Dec 3</td></tr>
+<tr><td class="num">16</td><td class="proj"><a href="https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_12092026-11381">5 McClennan Banks Drive</a><span class="addr">MUSC medical building + parking garage</span></td><td>Charleston BAR-L</td><td>Dec 9</td></tr>
+<tr><td class="num">17</td><td class="proj"><a href="https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_12092026-11381">174 King Street</a><span class="addr">Revisions to final approval, c.1876 building</span></td><td>Charleston BAR-L</td><td>Dec 9</td></tr>
+<tr><td class="num">18</td><td class="proj"><a href="https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_12092026-11381">500 East Bay Street</a><span class="addr">Signage package, new construction (Landmark Development)</span></td><td>Charleston BAR-L</td><td>Dec 9</td></tr>
+<tr><td class="num">19</td><td class="proj"><a href="https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_12032026-11387">167 E Bay Street</a><span class="addr">Façade renovation, c.1834 commercial building</span></td><td>Charleston BAR-S</td><td>Dec 3</td></tr>
+<tr><td class="num">20</td><td class="proj"><a href="https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_12072026-11392">3628 Maybank Hwy</a><span class="addr">Johns Island — 88-unit affordable multifamily</span></td><td>Charleston DRB</td><td>Dec 7</td></tr>
+<tr><td class="num">21</td><td class="proj"><a href="https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_12072026-11392">2010 Wambaw Creek</a><span class="addr">Cainhoy — commercial flex-space building</span></td><td>Charleston DRB</td><td>Dec 7</td></tr>
+<tr><td class="num">22</td><td class="proj"><a href="https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_12072026-11392">Bees Ferry Rd &amp; Long Savannah Pkwy</a><span class="addr">Cainhoy — 332-unit multifamily PUD, 8 buildings</span></td><td>Charleston DRB</td><td>Dec 7</td></tr>
+<tr><td class="num">23</td><td class="proj"><a href="https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_12012026-11385">823 Jordan St</a><span class="addr">James Island — 0' frontage lot-of-record variance</span></td><td>Charleston BZA-Z</td><td>Dec 1</td></tr>
+<tr><td class="num">24</td><td class="proj">418 Whilden Street<span class="addr">Rezone to NC-2 (Neighborhood Commercial)</span></td><td>Mt. Pleasant PC</td><td>Dec 9</td></tr>
+<tr><td class="num">25</td><td class="proj">798 Dupre Lane<span class="addr">Rezone to NC-1</span></td><td>Mt. Pleasant PC</td><td>Dec 9</td></tr>
+<tr><td class="num">26</td><td class="proj">1223 Long Point Road<span class="addr">Rezone 1.62 ac to CC (Community Conservation)</span></td><td>Mt. Pleasant PC</td><td>Dec 9</td></tr>
+<tr><td class="num">27</td><td class="proj">963 Houston Northcutt<span class="addr">Annual vested-rights extension</span></td><td>Mt. Pleasant PC</td><td>Dec 9</td></tr>
+<tr><td class="num">28</td><td class="proj">1748 Halls Pond Road<span class="addr">Sketch plan — 3 lots, 1.17 ac</span></td><td>Mt. Pleasant PC</td><td>Dec 9</td></tr>
+<tr><td class="num">29</td><td class="proj">4 &amp; 6 Pearl Avenue<span class="addr">Sketch plan — 3 lots, 0.51 ac</span></td><td>Mt. Pleasant PC</td><td>Dec 9</td></tr>
+<tr><td class="num">30</td><td class="proj">1751 Rifle Range Road<span class="addr">Sketch plan — 4 lots, 1.8 ac</span></td><td>Mt. Pleasant PC</td><td>Dec 9</td></tr>
+<tr><td class="num">31</td><td class="proj">779 Dupre Lane<span class="addr">Sketch plan — 2 lots, 1.06 ac</span></td><td>Mt. Pleasant PC</td><td>Dec 9</td></tr>
+<tr><td class="num">32</td><td class="proj">George Browder Townhomes<span class="addr">George Browder Blvd — preliminary review</span></td><td>Mt. Pleasant DRB</td><td>Dec 2</td></tr>
+<tr><td class="num">33</td><td class="proj">"Spartina Creek" extension<span class="addr">Location not stated on agenda</span></td><td>Mt. Pleasant DRB</td><td>Dec 2</td></tr>
+<tr><td class="num">34</td><td class="proj"><a href="https://engage.charlestoncounty.org/p70135?lang=en">2359 Bohicket Road</a><span class="addr">Johns Island — landscape-buffer variance, CC zoning</span></td><td>Charleston Co. BZA</td><td>Dec 7</td></tr>
+<tr><td class="num">35</td><td class="proj"><a href="https://engage.charlestoncounty.org/b67212?lang=en">7200 Highthorne Road</a><span class="addr">St. Pauls area — mining deadline extension to 2027</span></td><td>Charleston Co. BZA</td><td>Dec 7</td></tr>
+<tr><td class="num">36</td><td class="proj"><a href="https://engage.charlestoncounty.org/d53612?lang=en">7200 Highthorne Road</a><span class="addr">St. Pauls area — appeal of mining-interpretation decision</span></td><td>Charleston Co. BZA</td><td>Dec 7</td></tr>
+<tr><td class="num">37</td><td class="proj"><a href="https://engage.charlestoncounty.org/r52806?lang=en">2337 River Road</a><span class="addr">Minor subdivision, split into 2 lots — no hearing date yet</span></td><td>Charleston Co. PC</td><td>TBD</td></tr>
+<tr><td class="num">38</td><td class="proj"><a href="https://engage.charlestoncounty.org/f40021?lang=en">4033 River Road</a><span class="addr">Minor subdivision, split into 3 lots — no hearing date yet</span></td><td>Charleston Co. PC</td><td>TBD</td></tr>
+<tr><td class="num">39</td><td class="proj"><a href="https://www.cityofhanahan.com/media/14496">1231 Dickson St &amp; 5729 Allison St</a><span class="addr">Major land development — 12 lots, 10 duplexes + private road</span></td><td>Hanahan PC</td><td>Dec 1</td></tr>
+<tr><td class="num">40</td><td class="proj"><a href="https://sullivansisland.sc.gov/current-planning-commission-items">Fill-dirt &amp; stormwater ordinance</a><span class="addr">Zoning text amendment, no address</span></td><td>Sullivan's Island PC</td><td>Dec 9</td></tr>
+<tr><td class="num">41</td><td class="proj"><a href="https://cms2.revize.com/revize/kiawahisland/Planning/Planning%20Commission/Meeting%20Agendas/2026/Town%20of%20Kiawah%20Island%20Planning%20Commission%20-%20December%202%202026%20AGENDA.pdf">West End at Beachwalker</a><span class="addr">Beachwalker Dr — 1st of 5 annual vested-rights extensions</span></td><td>Kiawah PC</td><td>Dec 2</td></tr>
+</table>
+
+<h2>Already in the tracker</h2>
+<table class="muted-block">
+<tr><th>#</th><th>Project / address</th><th>Board</th><th>Meeting</th><th>Matched row</th></tr>
+<tr>
+  <td class="num">42</td>
+  <td class="proj"><a href="https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_12072026-11392">2871 Maybank Hwy</a><span class="addr">Johns Island — new BBQ restaurant, conceptual approval, owner Anthony DiBernardo</span></td>
+  <td>Charleston DRB</td>
+  <td>Dec 7</td>
+  <td>"Anthony DiBernardo new restaurant (Johns Island, concept TBD)" — Rumored, near 2867 Maybank</td>
+</tr>
+</table>
+
+<h2>Not machine-readable</h2>
+<table class="muted-block">
+<tr><th>Agenda</th><th>Board</th><th>Issue</th></tr>
+<tr><td><a href="https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_12072026-11393">Dec 7 "Initial Presentation" agenda</a></td><td>Charleston DRB</td><td>Site returned a client error — contents unknown</td></tr>
+<tr><td><a href="https://www.summervillesc.gov/AgendaCenter/ViewFile/Agenda/_12012026-1293">Dec 1 HDBAR packet</a></td><td>Summerville Historic District/BAR</td><td>Site returned a client error — today's meeting, contents unknown</td></tr>
+<tr><td>Dec 1 Planning Commission agenda</td><td>Goose Creek PC</td><td>PDF returned a client error — contents unknown</td></tr>
+</table>
+
+<div class="quiet">
+  <strong>Nothing new this cycle (21 boards):</strong> Charleston PC, Charleston BZA–Site Design, Mt. Pleasant BZA, Mt. Pleasant HDPC, Summerville PC, Summerville DRB, Summerville BZA, Goose Creek BZA, Hanahan BZA, Hanahan Design Control, Isle of Palms PC, Isle of Palms BZA, Sullivan's Island BZA (Dec 10 cancelled), Kiawah BZA, Kiawah DRB, Dorchester Co. PC (Dec 10 meeting, agenda not posted yet), Dorchester Co. BZA (Dec 16 meeting, agenda not posted yet), North Charleston PC (no December agenda posted yet), North Charleston ZBA (none posted yet), Folly Beach PC, Folly Beach DRB.<br><br>
+  <strong>Failed to load (2 boards):</strong> Summerville Historic District/BAR (Dec 1 packet — client error) and Goose Creek PC (Dec 1 agenda — client error). Both are listed above under "Not machine-readable."<br><br>
+  <strong>Not reached (Berkeley County — 2 boards):</strong> no agenda emails have arrived at the CHS Happenings inbox since the Oct 30 sign-up — worth checking that sign-up actually went through. The agenda website itself still sits behind a "verify you are human" check this morning; per standing instructions, that check was never attempted.<br><br>
+  <strong>Part 1 (cloud, Monday night) didn't land</strong> — its handoff file 404'd — so every City of Charleston, Mt. Pleasant, Charleston County, Summerville, Goose Creek, Hanahan, Isle of Palms, Sullivan's Island and Kiawah Island board above was covered here this morning instead, and last week's sweep page also failed to load, so repeat/deferred items could not be flagged this week — treat anything that looks familiar as possibly still sitting on the same docket.
+</div>
+
+<div class="caveats">
+  <p>An agenda item is an application, not an approval or an opening date — it can be denied, withdrawn, or deferred for years.</p>
+  <p>Deferred items repeat on these agendas month after month; without last week's sweep to compare against, a "new" item below may actually be a repeat.</p>
+  <p>This only sees projects that need board review — tenant fit-outs in existing space never show up here, so it is never a complete picture of what's opening.</p>
+</div>
+
+<footer>CHS Happenings · Development Docket Sweep · generated Dec 1, 2026</footer>
+</div>
+</body>
+</html>
