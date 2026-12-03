@@ -1,0 +1,412 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ABL Notice Sweep — Dec 3, 2026</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@500;600;700;800&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --navy:#183872;
+    --lime:#cced60;
+    --ink:#1b1f27;
+    --muted:#5a6270;
+    --line:#e4e7ee;
+    --bg:#f6f7fb;
+    --card:#ffffff;
+  }
+  *{box-sizing:border-box;}
+  body{
+    margin:0;
+    background:var(--bg);
+    color:var(--ink);
+    font-family:'Open Sans', -apple-system, sans-serif;
+    -webkit-font-smoothing:antialiased;
+  }
+  .wrap{max-width:900px;margin:0 auto;padding:0 16px 48px;}
+  header{
+    background:var(--navy);
+    color:#fff;
+    padding:28px 16px 22px;
+    margin-bottom:20px;
+  }
+  header .inner{max-width:900px;margin:0 auto;}
+  .eyebrow{
+    font-family:'Inter',sans-serif;
+    font-weight:700;
+    font-size:12px;
+    letter-spacing:.14em;
+    text-transform:uppercase;
+    color:var(--lime);
+    margin:0 0 6px;
+  }
+  h1{
+    font-family:'Inter',sans-serif;
+    font-weight:800;
+    font-size:26px;
+    line-height:1.15;
+    margin:0 0 6px;
+  }
+  header .sub{font-size:14px;color:#c7d0e8;margin:0;}
+  .counts{
+    display:flex;
+    flex-wrap:wrap;
+    gap:8px;
+    margin:0 0 24px;
+  }
+  .pill{
+    font-family:'Inter',sans-serif;
+    font-weight:600;
+    font-size:13px;
+    background:var(--card);
+    border:1px solid var(--line);
+    border-radius:999px;
+    padding:7px 14px;
+    color:var(--navy);
+  }
+  .pill b{font-weight:800;}
+  .pill.lime{background:var(--lime);border-color:var(--lime);}
+  h2{
+    font-family:'Inter',sans-serif;
+    font-weight:700;
+    font-size:15px;
+    letter-spacing:.02em;
+    color:var(--navy);
+    margin:30px 0 10px;
+    padding-bottom:8px;
+    border-bottom:2px solid var(--navy);
+  }
+  h2 .count{color:var(--muted);font-weight:600;font-size:13px;}
+  table{
+    width:100%;
+    border-collapse:collapse;
+    background:var(--card);
+    border:1px solid var(--line);
+    border-radius:10px;
+    overflow:hidden;
+    font-size:13.5px;
+  }
+  caption{text-align:left;font-size:12px;color:var(--muted);margin-bottom:6px;}
+  th{
+    font-family:'Inter',sans-serif;
+    font-weight:700;
+    text-align:left;
+    font-size:11.5px;
+    letter-spacing:.04em;
+    text-transform:uppercase;
+    color:#fff;
+    background:var(--navy);
+    padding:9px 10px;
+  }
+  td{
+    padding:9px 10px;
+    border-top:1px solid var(--line);
+    vertical-align:top;
+  }
+  tr:nth-child(even) td{background:#fafbfd;}
+  .num{color:var(--muted);font-weight:600;width:28px;}
+  .biz{font-weight:700;color:var(--ink);}
+  .tag{
+    display:inline-block;
+    font-family:'Inter',sans-serif;
+    font-size:10.5px;
+    font-weight:700;
+    padding:2px 7px;
+    border-radius:5px;
+    white-space:nowrap;
+  }
+  .tag.new{background:#e4f5e0;color:#1d7a34;}
+  .tag.upgrade{background:#fdeecb;color:#8a5a00;}
+  .demoted{opacity:.92;}
+  .demoted table{font-size:12.5px;}
+  .demoted th{background:#49547a;}
+  .matched{color:var(--muted);font-size:12px;}
+  .caveats{
+    margin-top:28px;
+    padding:14px 16px;
+    background:#fff;
+    border:1px solid var(--line);
+    border-left:4px solid var(--lime);
+    border-radius:8px;
+    font-size:12.5px;
+    color:var(--muted);
+  }
+  .caveats p{margin:4px 0;}
+  footer{
+    text-align:center;
+    font-size:11.5px;
+    color:var(--muted);
+    margin-top:30px;
+  }
+  @media (max-width:640px){
+    table, thead, tbody, th, td, tr{display:block;}
+    thead{display:none;}
+    tr{border-top:1px solid var(--line);padding:10px 10px;}
+    tr:nth-child(even){background:#fafbfd;}
+    td{border:none;padding:2px 0;}
+    td.num{display:none;}
+    .biz{font-size:14px;}
+    td:before{
+      content:attr(data-label);
+      display:block;
+      font-family:'Inter',sans-serif;
+      font-size:10px;
+      font-weight:700;
+      letter-spacing:.04em;
+      text-transform:uppercase;
+      color:var(--muted);
+      margin-top:6px;
+    }
+    td.biz:before{content:none;}
+  }
+</style>
+</head>
+<body>
+<header>
+  <div class="inner">
+    <p class="eyebrow">ABL Notice Sweep · Weekly</p>
+    <h1>South Carolina Liquor &amp; Alcohol Licence Notices</h1>
+    <p class="sub">Charleston, Berkeley &amp; Dorchester counties — notices published in the last 30 days — run Dec 3, 2026</p>
+  </div>
+</header>
+
+<div class="wrap">
+  <div class="counts">
+    <span class="pill lime">50 rows returned</span>
+    <span class="pill">22 distinct filings</span>
+    <span class="pill">9 on‑premises, not yet tracked</span>
+    <span class="pill">7 already tracked</span>
+    <span class="pill">6 off‑premises retail</span>
+  </div>
+
+  <h2>Not yet tracked <span class="count">— on-premises, pick from here (#1–9)</span></h2>
+  <table>
+    <thead>
+      <tr>
+        <th class="num">#</th>
+        <th>Business / Applicant</th>
+        <th>Address</th>
+        <th>Licence</th>
+        <th>Read*</th>
+        <th>First Published</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td class="num" data-label="#">1</td>
+        <td class="biz" data-label="Business">Reserve Lounge 2.0</td>
+        <td data-label="Address">1115 Miles Jamison Rd, Summerville 29485</td>
+        <td data-label="Licence">Beer, Wine &amp; Liquor (ON)</td>
+        <td data-label="Read"><span class="tag new">New premises</span></td>
+        <td data-label="First Published">Dec 2, 2026</td>
+      </tr>
+      <tr>
+        <td class="num" data-label="#">2</td>
+        <td class="biz" data-label="Business">Skeeta Beach Lounge LLC</td>
+        <td data-label="Address">2225 Mosquito Beach Rd, James Island 29412</td>
+        <td data-label="Licence">Beer, Wine &amp; Liquor (ON)</td>
+        <td data-label="Read"><span class="tag new">New premises</span></td>
+        <td data-label="First Published">Nov 29, 2026</td>
+      </tr>
+      <tr>
+        <td class="num" data-label="#">3</td>
+        <td class="biz" data-label="Business">The Citadel / Top Shelf Catering Co.</td>
+        <td data-label="Address">68 Hagood Ave, Charleston 29403</td>
+        <td data-label="Licence">Beer &amp; Wine (ON)</td>
+        <td data-label="Read"><span class="tag new">New premises</span></td>
+        <td data-label="First Published">Nov 22, 2026</td>
+      </tr>
+      <tr>
+        <td class="num" data-label="#">4</td>
+        <td class="biz" data-label="Business">Galaxy Logistics, LLC</td>
+        <td data-label="Address">5075 Dorchester Rd., Unit 7, N. Charleston 29418</td>
+        <td data-label="Licence">Beer &amp; Wine (ON)</td>
+        <td data-label="Read"><span class="tag new">New premises</span></td>
+        <td data-label="First Published">Nov 19, 2026</td>
+      </tr>
+      <tr>
+        <td class="num" data-label="#">5</td>
+        <td class="biz" data-label="Business">Sunrise Bistro Cafe</td>
+        <td data-label="Address">1901 Ashley River Rd, Unit 9, Charleston 29407</td>
+        <td data-label="Licence">Beer, Wine &amp;/or Liquor (ON)</td>
+        <td data-label="Read"><span class="tag new">New premises</span></td>
+        <td data-label="First Published">Nov 11, 2026</td>
+      </tr>
+      <tr>
+        <td class="num" data-label="#">6</td>
+        <td class="biz" data-label="Business">HCFC, LLC dba Charleston Battery</td>
+        <td data-label="Address">93 Patriots Point Rd, Mt Pleasant</td>
+        <td data-label="Licence">Beer, Wine &amp; Liquor — PSV licence (ON)</td>
+        <td data-label="Read"><span class="tag new">New premises</span></td>
+        <td data-label="First Published">Nov 7, 2026</td>
+      </tr>
+      <tr>
+        <td class="num" data-label="#">7</td>
+        <td class="biz" data-label="Business">Megan Molten, LLC</td>
+        <td data-label="Address">816 Johnnie Dodds Blvd, Mt Pleasant 29464</td>
+        <td data-label="Licence">Beer &amp; Wine (ON)</td>
+        <td data-label="Read"><span class="tag new">New premises</span></td>
+        <td data-label="First Published">Nov 7, 2026</td>
+      </tr>
+      <tr>
+        <td class="num" data-label="#">8</td>
+        <td class="biz" data-label="Business">Kendrick's Hospitality Group Inc</td>
+        <td data-label="Address">55 S Market St, Charleston 29401</td>
+        <td data-label="Licence">Beer, Wine &amp; Liquor (ON)</td>
+        <td data-label="Read"><span class="tag new">New premises</span></td>
+        <td data-label="First Published">Nov 5, 2026</td>
+      </tr>
+      <tr>
+        <td class="num" data-label="#">9</td>
+        <td class="biz" data-label="Business">The Grove CHS LLC</td>
+        <td data-label="Address">1505 King St, Charleston 29405</td>
+        <td data-label="Licence">Beer, Wine &amp; Liquor (ON)</td>
+        <td data-label="Read"><span class="tag new">New premises</span></td>
+        <td data-label="First Published">Nov 4, 2026</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <div class="demoted">
+    <h2>Already in the tracker <span class="count">— on-premises, #10–16</span></h2>
+    <table>
+      <thead>
+        <tr>
+          <th class="num">#</th>
+          <th>Business / Applicant</th>
+          <th>Address</th>
+          <th>Licence</th>
+          <th>First Published</th>
+          <th>Matched Tracker Row</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td class="num" data-label="#">10</td>
+          <td class="biz" data-label="Business">Sportyard, LLC</td>
+          <td data-label="Address">425 Faison Rd, Ste 105, Mt Pleasant 29466</td>
+          <td data-label="Licence">Beer &amp; Wine, 7‑Day (ON)</td>
+          <td data-label="First Published">Nov 25, 2026</td>
+          <td class="matched" data-label="Matched row">"Sportyard, LLC (ABL filing entity — trade name unresolved)" — Rumored</td>
+        </tr>
+        <tr>
+          <td class="num" data-label="#">11</td>
+          <td class="biz" data-label="Business">Summerville Burger Shack</td>
+          <td data-label="Address">9500 Dorchester Rd, Ste 188, Summerville 29485</td>
+          <td data-label="Licence">Beer &amp; Wine (ON)</td>
+          <td data-label="First Published">Nov 19, 2026</td>
+          <td class="matched" data-label="Matched row">"Summerville Burger Shack" — Rumored</td>
+        </tr>
+        <tr>
+          <td class="num" data-label="#">12</td>
+          <td class="biz" data-label="Business">D.A.R.T Enterprises LLC</td>
+          <td data-label="Address">604 Boone Hill Rd, Summerville</td>
+          <td data-label="Licence">Beer, Wine &amp; Liquor (ON)</td>
+          <td data-label="First Published">Nov 11, 2026</td>
+          <td class="matched" data-label="Matched row">"D.A.R.T Enterprises LLC (ABL filing entity — trade name unresolved)" — Rumored</td>
+        </tr>
+        <tr>
+          <td class="num" data-label="#">13</td>
+          <td class="biz" data-label="Business">La Cantera Grill LLC</td>
+          <td data-label="Address">1710 Sam Rittenberg Blvd, Charleston 29407</td>
+          <td data-label="Licence">Beer, Wine &amp; Liquor (ON)</td>
+          <td data-label="First Published">Nov 8, 2026</td>
+          <td class="matched" data-label="Matched row">"La Cantera Grill, LLC (ABL filing entity — trade name unresolved)" — Rumored</td>
+        </tr>
+        <tr>
+          <td class="num" data-label="#">14</td>
+          <td class="biz" data-label="Business">35P OpCo LLC</td>
+          <td data-label="Address">35 Prioleau St, Charleston 29401</td>
+          <td data-label="Licence">Beer &amp; Wine 7‑Day + Liquor by the Drink (ON)</td>
+          <td data-label="First Published">Nov 6, 2026</td>
+          <td class="matched" data-label="Matched row">"35P OpCo LLC (ABL filing entity — trade name unresolved)" — Rumored</td>
+        </tr>
+        <tr>
+          <td class="num" data-label="#">15</td>
+          <td class="biz" data-label="Business">Charleston OpCo 1, LLC</td>
+          <td data-label="Address">1925 Essex Farms Dr, Charleston 29414</td>
+          <td data-label="Licence">Beer &amp; Wine (ON)</td>
+          <td data-label="First Published">Nov 4, 2026</td>
+          <td class="matched" data-label="Matched row">"Charleston OpCo 1, LLC (ABL filing entity — trade name unresolved)" — Rumored</td>
+        </tr>
+        <tr>
+          <td class="num" data-label="#">16</td>
+          <td class="biz" data-label="Business">Caviar and Bananas</td>
+          <td data-label="Address">1739 Maybank Hwy, Ste U, Charleston 29412</td>
+          <td data-label="Licence">Beer &amp; Wine (ON)</td>
+          <td data-label="First Published">Nov 4, 2026</td>
+          <td class="matched" data-label="Matched row">"Caviar &amp; Bananas — James Island" — Now Open</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <h2>Off-premises retail <span class="count">— demoted, #17–22</span></h2>
+    <table>
+      <thead>
+        <tr>
+          <th class="num">#</th>
+          <th>Business / Applicant</th>
+          <th>Address</th>
+          <th>Licence</th>
+          <th>First Published</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td class="num" data-label="#">17</td>
+          <td class="biz" data-label="Business">Shivpooja 3 LLC</td>
+          <td data-label="Address">3915 Byrnes Dr, Bldg B, Saint Stephen 29479</td>
+          <td data-label="Licence">Beer &amp; Wine (OFF)</td>
+          <td data-label="First Published">Dec 2, 2026</td>
+        </tr>
+        <tr>
+          <td class="num" data-label="#">18</td>
+          <td class="biz" data-label="Business">A-1 Food Store LLC</td>
+          <td data-label="Address">4106 Dorchester Rd, Ste B, N. Charleston 29405</td>
+          <td data-label="Licence">Liquor (OFF)</td>
+          <td data-label="First Published">Nov 20, 2026</td>
+        </tr>
+        <tr>
+          <td class="num" data-label="#">19</td>
+          <td class="biz" data-label="Business">A-1 Food Store LLC</td>
+          <td data-label="Address">4106 Dorchester Rd, Ste A, N. Charleston 29405</td>
+          <td data-label="Licence">Beer &amp; Wine (OFF)</td>
+          <td data-label="First Published">Nov 20, 2026</td>
+        </tr>
+        <tr>
+          <td class="num" data-label="#">20</td>
+          <td class="biz" data-label="Business">Cherry Hill Liquors</td>
+          <td data-label="Address">6824 Hwy 162, Ste B, Hollywood 29449</td>
+          <td data-label="Licence">Liquor (OFF)</td>
+          <td data-label="First Published">Nov 12, 2026</td>
+        </tr>
+        <tr>
+          <td class="num" data-label="#">21</td>
+          <td class="biz" data-label="Business">Dh and Dh, LLC</td>
+          <td data-label="Address">5737 Savannah Hwy, Ravenel 29470</td>
+          <td data-label="Licence">Liquor (OFF)</td>
+          <td data-label="First Published">Nov 8, 2026</td>
+        </tr>
+        <tr>
+          <td class="num" data-label="#">22</td>
+          <td class="biz" data-label="Business">Publix Super Markets, Inc. #2134</td>
+          <td data-label="Address">206 Saint James Ave, Goose Creek 29445</td>
+          <td data-label="Licence">Beer &amp; Wine (OFF)</td>
+          <td data-label="First Published">Nov 4, 2026</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="caveats">
+    <p>*"Read" is a licence-class heuristic, not a fact: liquor-only or wine-and-liquor-only filings usually mean an existing operator upgrading; a full beer/wine/liquor or plain beer-and-wine filing usually means a new premises. None of this week's not-yet-tracked rows read as an upgrade.</p>
+    <p>A filing is an intention to apply, not an opening date — SC doesn't require re-advertising to renew, so an already-open business filing again means something changed (ownership, licence class, or premises), not a new business.</p>
+    <p>This sweep can't see any business that doesn't serve alcohol.</p>
+  </div>
+
+  <footer>South Carolina Public Notices · scpublicnotices.com · read-only sweep, nothing written to Airtable except the publish queue row for this page</footer>
+</div>
+</body>
+</html>
