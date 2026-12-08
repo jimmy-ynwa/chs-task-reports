@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Reader pass · Char House Social</title>
+<meta name="robots" content="noindex">
+<meta name="claude:search" content="A one-page explainer for a restaurant team showing how a newsletter's reader-only deal pass works on a guest's phone: a live phone mockup with a ticking clock, three steps for servers, and a side-by-side of a live pass versus a screenshot. Navy and lime design with a restaurant photo. Also called a staff guide, redemption instructions or promo how-to.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE: a quick, friendly heads-up from a partner to a restaurant team. Plain, sure, no hype.
+   IDEA: a laminated "how to redeem" card that sits by the POS, with the real pass running live beside it.
+   PICTURE: a phone showing the actual pass, its clock ticking in real time.
+   COLOUR and TYPE: CHS navy and lime on warm paper; Bricolage display, Inter text.
+   LAYOUT: photo band, then phone left / steps right; live vs screenshot side by side; stacks on phones. */
+:root{color-scheme:light;--navy:#183872;--deep:#0d214a;--lime:#ccec60;--paper:#f6f3ec;--ink:#0b1530;--mute:#5a6278;--line:#ddd7ca}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.55 Inter,system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+h1,h2,h3,.bd{font-family:"Bricolage Grotesque",Inter,sans-serif;letter-spacing:-.03em}
+.wrap{max-width:1120px;margin:0 auto;padding:0 max(5vw,18px)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.top{background:var(--navy);color:#fff;position:relative;overflow:hidden}
+.top img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.32}
+.top::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,var(--navy) 30%,rgba(24,56,114,.4))}
+.top .wrap{position:relative;z-index:1;padding-top:22px;padding-bottom:clamp(44px,7vw,84px)}
+.mast{display:flex;justify-content:space-between;align-items:center;font-size:14px;color:#c9d3ea}
+.mast b{font:800 19px/1 "Bricolage Grotesque",sans-serif;color:#fff}.mast b i{font-style:normal;color:var(--lime)}
+.top p.k{color:var(--lime);font-weight:600;font-size:15px;margin:clamp(40px,6vw,72px) 0 12px}
+h1{font-size:clamp(40px,6.4vw,76px);line-height:.95;font-weight:800;margin:0 0 20px;max-width:13ch;text-wrap:balance}
+.top p.d{font-size:clamp(17px,1.6vw,20px);max-width:34em;margin:0;color:#e6ebf7}
+</style>
+<header class="top">
+  <img src="img/char-house.jpg" alt="">
+  <div class="wrap">
+    <div class="mast"><b>CHS Happenings<i>.</i></b><span>For the Char House Social team</span></div>
+    <p class="k">The Short List · Dec. 10–24</p>
+    <h1>How the reader pass works</h1>
+    <p class="d">Starting Thursday, CHS Happenings readers can claim a free Cowboy Caviar or queso. They don't just mention us. They show a live pass on their phone, and your server checks one thing.</p>
+  </div>
+</header>
+
+<style>
+.how{padding:clamp(40px,6vw,80px) 0}
+.grid{display:grid;grid-template-columns:minmax(0,360px) minmax(0,1fr);gap:clamp(32px,6vw,88px);align-items:center}
+.phone{width:100%;max-width:330px;margin:0 auto;aspect-ratio:9/18.5;background:#0a0f1d;border-radius:44px;padding:12px;box-shadow:0 30px 60px rgba(11,21,48,.28)}
+.scr{height:100%;background:var(--navy);border-radius:34px;color:#fff;padding:26px 20px 18px;display:flex;flex-direction:column;overflow:hidden}
+.scr .m{display:flex;justify-content:space-between;align-items:center;margin-bottom:18px}
+.scr .m b{font:800 14px/1 "Bricolage Grotesque",sans-serif}.scr .m b i{font-style:normal;color:var(--lime)}
+.scr .m span{font-size:11px;background:rgba(255,255,255,.14);padding:6px 10px;border-radius:99px}
+.tag{align-self:flex-start;background:var(--lime);color:var(--deep);font:700 10.5px/1 Inter,sans-serif;padding:6px 9px;border-radius:99px;margin-bottom:12px}
+.scr h3{font-size:27px;line-height:1;margin:0 0 10px}
+.scr .dl{font:800 21px/1.05 "Bricolage Grotesque",sans-serif;color:var(--lime);margin:0 0 6px;letter-spacing:-.02em}
+.scr .sb{font-size:12px;color:#c9d3ea;margin:0 0 12px;padding-bottom:12px;border-bottom:1.5px dashed rgba(255,255,255,.28)}
+.scr ul{margin:0;padding-left:15px;font-size:12.5px;line-height:1.45}.scr li{margin-bottom:6px}
+.scr .vt{font-size:12px;font-weight:700;margin:8px 0 0}
+.live{margin-top:auto;background:rgba(255,255,255,.09);border-radius:12px;padding:12px 14px;display:flex;align-items:center;gap:10px}
+.live i{width:11px;height:11px;border-radius:50%;background:var(--lime);flex:none;animation:beat 1.2s ease-in-out infinite}
+@keyframes beat{50%{opacity:.25;transform:scale(.7)}}
+.live span{font-size:11px;color:#c9d3ea}.live b{display:block;font:700 16px/1.2 Inter,sans-serif;font-variant-numeric:tabular-nums}
+.steps h2{font-size:clamp(30px,3.6vw,44px);line-height:1;margin:0 0 26px;color:var(--navy)}
+.step{display:grid;grid-template-columns:52px minmax(0,1fr);gap:16px;padding:20px 0;border-top:1px solid var(--line)}
+.step .n{width:44px;height:44px;border-radius:50%;background:var(--navy);color:var(--lime);display:grid;place-items:center;font:800 20px/1 "Bricolage Grotesque",sans-serif}
+.step h3{font-size:22px;margin:4px 0 4px;color:var(--ink)}.step p{margin:0;color:#2b3450}
+.step:nth-child(3) .n{background:var(--lime);color:var(--deep)}
+@media(max-width:760px){.grid{grid-template-columns:1fr}.phone{max-width:290px}}
+</style>
+<section class="how"><div class="wrap grid">
+  <div class="phone" aria-label="The pass as a guest will show it">
+    <div class="scr">
+      <div class="m"><b>CHS Happenings<i>.</i></b><span>Close</span></div>
+      <span class="tag">Reader deal · The Short List</span>
+      <h3>Char House Social</h3>
+      <p class="dl">10% gift card bonus or a free app</p>
+      <p class="sb">Cowboy Caviar or queso for parties of two or more</p>
+      <ul>
+        <li>Gift cards: buy in person or by phone and mention CHS Happenings</li>
+        <li>Free app: dine in with two or more and show your server this deal</li>
+      </ul>
+      <p class="vt">Valid through Dec. 24</p>
+      <div class="live"><i></i><div><span>Live on this phone right now</span><b id="clock">&nbsp;</b></div></div>
+    </div>
+  </div>
+  <div class="steps">
+    <h2>What your servers do</h2>
+    <div class="step"><span class="n">1</span><div><h3>The guest shows the pass</h3><p>They open the CHS Happenings gift guide and tap "Show this deal." It fills their screen with Char House Social and the offer, just like the phone on this page.</p></div></div>
+    <div class="step"><span class="n">2</span><div><h3>Check that the clock is moving</h3><p>The time at the bottom ticks every second, next to a pulsing dot. Watch it for a moment. A screenshot or a photo passed around the bar is frozen.</p></div></div>
+    <div class="step"><span class="n">3</span><div><h3>Two or more, dining in</h3><p>If the table has at least two guests and they're eating in, ring up a Cowboy Caviar or a queso on the house.</p></div></div>
+  </div>
+</div></section>
+
+<style>
+.vs{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:clamp(40px,6vw,72px) 0}
+.vs h2{font-size:clamp(28px,3.2vw,40px);line-height:1;margin:0 0 8px;color:var(--navy)}
+.vs .lead{margin:0 0 28px;color:var(--mute);max-width:40em}
+.pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.card{border-radius:14px;padding:22px;border:2px solid var(--line)}
+.card.ok{border-color:var(--navy)}.card.no{background:#fbfaf7}
+.card h3{font-size:22px;margin:0 0 14px;display:flex;align-items:center;gap:10px}
+.card h3 span{font:700 12px/1 Inter,sans-serif;padding:6px 10px;border-radius:99px}
+.ok h3 span{background:var(--lime);color:var(--deep)}.no h3 span{background:#e7e1d4;color:#5a6278}
+.mini{background:var(--navy);color:#fff;border-radius:12px;padding:14px 16px;display:flex;align-items:center;gap:10px;margin-bottom:14px}
+.mini i{width:11px;height:11px;border-radius:50%;flex:none}
+.ok .mini i{background:var(--lime);animation:beat 1.2s ease-in-out infinite}.no .mini{background:#5d6a86}.no .mini i{background:#a9b2c6}
+.mini b{font:700 17px/1.2 Inter,sans-serif;font-variant-numeric:tabular-nums}
+.card p{margin:0;color:#2b3450}
+@media(max-width:640px){.pair{grid-template-columns:1fr}}
+</style>
+<section class="vs"><div class="wrap">
+  <h2>Live pass vs. screenshot</h2>
+  <p class="lead">Here's the difference your team will see. The left one is running right now on this page.</p>
+  <div class="pair">
+    <div class="card ok"><h3>Live pass <span>Good to go</span></h3>
+      <div class="mini"><i></i><b id="clock2">&nbsp;</b></div>
+      <p>Seconds keep moving and the dot pulses. This guest opened the deal themselves.</p></div>
+    <div class="card no"><h3>Screenshot <span>Not valid</span></h3>
+      <div class="mini"><i></i><b id="frozen">&nbsp;</b></div>
+      <p>The time is stuck, usually hours or days old. No live pass, no free app.</p></div>
+  </div>
+</div></section>
+
+<style>
+.gc{padding:clamp(40px,6vw,72px) 0}
+.gc .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,5vw,64px)}
+.gc h2{font-size:clamp(26px,3vw,36px);line-height:1.05;margin:0 0 10px;color:var(--navy)}
+.gc p{margin:0 0 10px}
+.facts{background:var(--navy);color:#fff;border-radius:14px;padding:24px}
+.facts dl{margin:0;display:grid;grid-template-columns:auto minmax(0,1fr);gap:10px 18px}
+.facts dt{color:var(--lime);font-weight:700;font-size:15px}.facts dd{margin:0;font-size:15px}
+@media(max-width:760px){.gc .wrap{grid-template-columns:1fr}}
+</style>
+<section class="gc"><div class="wrap">
+  <div>
+    <h2>Gift cards are even simpler</h2>
+    <p>For the 10% gift card bonus, there's nothing to check. Readers buy in person or by phone and mention CHS Happenings at purchase. You add the 10% bonus.</p>
+    <p>The deal appears in The Short List, the CHS Happenings holiday gift guide, which goes out to 12,000+ readers on Thursday, Dec. 10.</p>
+  </div>
+  <div class="facts"><dl>
+    <dt>Runs</dt><dd>Dec. 10–24</dd>
+    <dt>Free app</dt><dd>Cowboy Caviar or queso · parties of two or more · dine-in only · live pass required</dd>
+    <dt>Gift cards</dt><dd>10% bonus · in person or by phone · mention CHS Happenings</dd>
+    <dt>Questions</dt><dd>Jimmy Farrell · jimmy@chshappenings.com</dd>
+  </dl></div>
+</div></section>
+
+<script>
+{
+const fmt=d=>d.toLocaleString('en-US',{weekday:'short',month:'short',day:'numeric',hour:'numeric',minute:'2-digit',second:'2-digit'});
+const c1=document.getElementById('clock'),c2=document.getElementById('clock2'),fz=document.getElementById('frozen');
+const old=new Date(Date.now()-26*3600e3-17*60e3);fz.textContent=fmt(old);
+const run=()=>{const t=fmt(new Date());c1.textContent=t;c2.textContent=t};
+run();setInterval(run,1000);
+}
+</script>
+</body>
+</html>
