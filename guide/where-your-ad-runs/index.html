@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Where Your Ad Runs · CHS Happenings</title>
+<meta name="description" content="Every CHS Happenings sponsor slot, shown in place in the Monday and Thursday issues.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#183872;--deep:#0f2550;--ink:#0b1a3a;--lime:#CCED60;--paper:#f6f7f2;--mute:#5b6784;--line:#dfe3ea}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;font-family:Inter,Helvetica,Arial,sans-serif;color:var(--ink);background:var(--paper);line-height:1.55}
+a{color:inherit}
+.wrap{max-width:1180px;margin:0 auto;padding:0 24px}
+.disp{font-family:'Bricolage Grotesque',Inter,sans-serif;letter-spacing:-.02em}
+
+/* HERO */
+.hero{position:relative;min-height:88vh;display:flex;align-items:flex-end;color:#fff;overflow:hidden;background:var(--deep)}
+.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:saturate(.9)}
+.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(100deg,rgba(15,37,80,.96) 0%,rgba(15,37,80,.82) 42%,rgba(15,37,80,.15) 100%)}
+.hero .wrap{position:relative;z-index:1;padding-bottom:72px;padding-top:120px;width:100%}
+.kicker{display:inline-block;background:var(--lime);color:var(--navy);font-weight:700;font-size:12px;letter-spacing:.14em;text-transform:uppercase;padding:7px 12px;border-radius:4px}
+.hero h1{font-size:clamp(58px,11vw,150px);line-height:.88;margin:22px 0 26px;font-weight:800;max-width:9ch}
+.hero h1 em{font-style:normal;color:var(--lime)}
+.hero p.lede{font-size:clamp(18px,2vw,22px);max-width:34ch;margin:0;color:#dfe7f5}
+.hero .credit{position:absolute;right:20px;bottom:16px;z-index:1;font-size:11px;color:rgba(255,255,255,.6)}
+
+/* RULES STRIP */
+.strip{background:var(--lime);color:var(--navy)}
+.strip .wrap{display:grid;grid-template-columns:repeat(4,1fr);gap:0}
+.strip .wrap>div{padding:26px 22px 26px 0;border-right:1px solid rgba(24,56,114,.25)}
+.strip .wrap>div:last-child{border-right:0}
+.strip .wrap>div+div{padding-left:22px}
+.strip b{display:block;font-family:'Bricolage Grotesque',sans-serif;font-size:34px;line-height:1;letter-spacing:-.02em}
+.strip span{font-size:14px;font-weight:600}
+
+/* MAP */
+.map{background:var(--navy);color:#fff;padding:96px 0 104px}
+.map h2{font-size:clamp(40px,6vw,76px);line-height:.95;margin:0 0 18px;font-weight:800;max-width:12ch}
+.map .intro{display:grid;grid-template-columns:1.2fr 1fr;gap:48px;align-items:end;margin-bottom:56px}
+.map .intro p{color:#c9d5ea;font-size:18px;margin:0;max-width:44ch}
+.issues{display:grid;grid-template-columns:1fr 1fr 1.1fr;gap:28px;align-items:start}
+.issue{background:#fff;border-radius:22px;padding:14px;color:var(--ink);box-shadow:0 30px 60px rgba(0,0,0,.28)}
+.issue:nth-child(2){margin-top:64px}
+.issue .day{font-family:'Bricolage Grotesque',sans-serif;font-weight:800;font-size:28px;letter-spacing:-.02em;padding:6px 8px 12px;display:flex;justify-content:space-between;align-items:baseline}
+.issue .day small{font-family:Inter,sans-serif;font-size:12px;font-weight:600;color:var(--mute);letter-spacing:.04em}
+.row{border-radius:9px;margin:6px 0;padding:9px 12px;font-size:13px;font-weight:600;color:#7a8499;background:#eef0f4;display:flex;align-items:center;gap:10px}
+.row.tall{padding:16px 12px}
+.row.xtall{padding:24px 12px}
+.row.mast{background:var(--lime);color:var(--navy);font-weight:800;letter-spacing:.06em;font-size:12px;justify-content:center;padding:16px}
+.row.ad{background:var(--navy);color:#fff}
+.row.ad.alt{background:var(--lime);color:var(--navy)}
+.row.ad.thin{background:#fff;color:var(--navy);border:2px solid var(--navy)}
+.n{flex:none;width:24px;height:24px;border-radius:50%;display:grid;place-items:center;font-size:12px;font-weight:800;background:var(--lime);color:var(--navy)}
+.row.ad.alt .n{background:var(--navy);color:var(--lime)}
+.row.ad.thin .n{background:var(--navy);color:#fff}
+.row .tag{margin-left:auto;font-size:11px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;opacity:.85}
+.legend{position:sticky;top:24px}
+.legend h3{font-family:'Bricolage Grotesque',sans-serif;font-size:26px;margin:0 0 14px;letter-spacing:-.01em}
+.legend ol{list-style:none;margin:0;padding:0}
+.legend li{display:flex;gap:14px;padding:14px 0;border-top:1px solid rgba(255,255,255,.18)}
+.legend li .n{width:30px;height:30px;font-size:14px}
+.legend li b{display:block;font-size:16px}
+.legend li span{font-size:14px;color:#c9d5ea}
+.legend li span.n{color:var(--navy);font-size:14px}
+.legend .note{margin-top:18px;font-size:13px;color:#9fb0cf}
+
+/* SLOTS */
+.slots{padding:104px 0 40px}
+.slots h2{font-size:clamp(40px,6vw,76px);line-height:.95;margin:0 0 56px;font-weight:800;max-width:14ch}
+.slot{display:grid;grid-template-columns:120px 1fr 1fr;gap:40px;padding:48px 0;border-top:2px solid var(--ink);align-items:start}
+.slot .num{font-family:'Bricolage Grotesque',sans-serif;font-weight:800;font-size:110px;line-height:.8;color:var(--navy)}
+.slot h3{font-family:'Bricolage Grotesque',sans-serif;font-size:clamp(32px,4vw,48px);line-height:1;margin:0 0 10px;letter-spacing:-.02em}
+.price{display:inline-block;background:var(--navy);color:var(--lime);font-weight:700;font-size:15px;padding:5px 12px;border-radius:999px;margin-bottom:18px}
+.slot p{margin:0 0 14px;font-size:16.5px;max-width:52ch}
+.facts{list-style:none;padding:0;margin:0;font-size:15px}
+.facts li{padding:11px 0;border-bottom:1px solid var(--line);display:grid;grid-template-columns:118px 1fr;gap:12px}
+.facts li b{color:var(--mute);font-weight:600;font-size:12px;letter-spacing:.08em;text-transform:uppercase;padding-top:3px}
+.fig{margin:0}
+.fig img{width:100%;display:block;border-radius:16px;aspect-ratio:4/3;object-fit:cover;background:#dfe3ea}
+.fig figcaption{font-size:12.5px;color:var(--mute);margin-top:8px}
+.mock{border-radius:16px;border:2px solid var(--navy);background:#fff;padding:22px}
+.mock .lab{font-size:11px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--navy);margin-bottom:10px}
+.mock .hl{font-weight:800;font-size:18px;line-height:1.25;margin-bottom:8px}
+.mock .body{font-size:14.5px;color:#3a4660}
+.mock.lime{background:var(--lime);border-color:var(--lime)}
+.headliner{border-radius:16px;overflow:hidden;background:var(--navy);color:#fff;position:relative}
+.headliner img{width:100%;display:block;aspect-ratio:5/3;object-fit:cover;opacity:.9}
+.headliner .over{position:absolute;left:0;right:0;bottom:0;padding:20px;background:linear-gradient(0deg,rgba(15,37,80,.95),rgba(15,37,80,0))}
+.headliner .over b{font-family:'Bricolage Grotesque',sans-serif;font-size:26px;line-height:1.05;display:block;margin-bottom:12px}
+.headliner .btn{display:inline-block;background:var(--lime);color:var(--navy);font-weight:700;font-size:13px;padding:8px 14px;border-radius:6px}
+.badge{position:absolute;top:14px;right:14px;width:62px;height:62px;border-radius:50%;background:var(--lime);color:var(--navy);display:grid;place-items:center;font-weight:800;font-size:11px;letter-spacing:.04em;text-align:center;line-height:1.05}
+
+/* WEB */
+.web{background:#fff;padding:96px 0;border-top:1px solid var(--line)}
+.web .grid{display:grid;grid-template-columns:1fr 1.15fr;gap:64px;align-items:center}
+.web h2{font-size:clamp(36px,5vw,64px);line-height:.96;margin:0 0 20px;font-weight:800}
+.web p{font-size:17px;max-width:46ch;margin:0 0 14px}
+.page{border-radius:18px;border:1px solid var(--line);overflow:hidden;box-shadow:0 24px 50px rgba(11,26,58,.12);background:#fff}
+.page .bar{background:var(--navy);color:#fff;font-size:12px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;padding:12px 18px}
+.page .bar span{color:var(--lime)}
+.page .story{padding:22px 22px 8px}
+.page .story h4{font-family:'Bricolage Grotesque',sans-serif;font-size:24px;line-height:1.1;margin:0 0 12px}
+.ln{height:9px;border-radius:5px;background:#e8ebf1;margin:8px 0}
+.ln.s{width:70%}
+.page .card{margin:16px 22px;border:2px solid var(--navy);border-radius:12px;padding:14px;font-size:13px;font-weight:700;color:var(--navy);letter-spacing:.08em;text-transform:uppercase}
+.page .card.fe{background:var(--lime);border-color:var(--lime);margin-bottom:22px}
+
+/* CTA */
+.cta{background:var(--lime);color:var(--navy);padding:96px 0}
+.cta .grid{display:grid;grid-template-columns:1.3fr 1fr;gap:48px;align-items:end}
+.cta h2{font-size:clamp(44px,7vw,96px);line-height:.9;margin:0;font-weight:800}
+.cta p{font-size:18px;margin:0 0 18px}
+.cta a.btn{display:inline-block;background:var(--navy);color:#fff;text-decoration:none;font-weight:700;padding:15px 24px;border-radius:10px;margin:0 10px 10px 0}
+.cta a.ghost{background:transparent;color:var(--navy);border:2px solid var(--navy)}
+footer{background:var(--ink);color:#8e9bb8;font-size:13px;padding:28px 0}
+
+@media (max-width:980px){
+ .issues{grid-template-columns:1fr 1fr}
+ .legend{grid-column:1/-1;position:static}
+ .issue:nth-child(2){margin-top:32px}
+ .slot{grid-template-columns:1fr;gap:20px}
+ .slot .num{font-size:72px}
+ .web .grid,.cta .grid,.map .intro{grid-template-columns:1fr;gap:32px}
+ .strip .wrap{grid-template-columns:1fr 1fr}
+ .strip .wrap>div{border-right:0;padding:20px 12px 20px 0!important;border-bottom:1px solid rgba(24,56,114,.25)}
+}
+@media (max-width:620px){
+ .issues{grid-template-columns:1fr}
+ .issue:nth-child(2){margin-top:0}
+ .hero{min-height:78vh}
+ .facts li{grid-template-columns:1fr;gap:2px}
+}
+</style>
+</head>
+<body>
+
+<header class="hero">
+ <img src="https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/9f1145e5-5616-47db-9479-86ed1581d3bd/Fort_Johnson_Original_HALF.jpg?t=1743091214" alt="The point at Fort Johnson on James Island, looking across Charleston Harbor">
+ <div class="wrap">
+  <span class="kicker">CHS Happenings · Sponsor guide</span>
+  <h1 class="disp">Where your ad <em>runs</em></h1>
+  <p class="lede">Every sponsor slot in the Monday and Thursday issues, shown in place, top to bottom.</p>
+ </div>
+ <span class="credit">Fort Johnson, James Island</span>
+</header>
+
+<section class="strip">
+ <div class="wrap">
+  <div><b>2</b><span>issues a week, Monday and Thursday, 7 AM</span></div>
+  <div><b>1</b><span>sponsor per slot, never a wall of ads</span></div>
+  <div><b>Every</b><span>ad written by me, approved by you before it runs</span></div>
+  <div><b>All week</b><span>on the issue's story pages at chshappenings.com</span></div>
+ </div>
+</section>
+
+<section class="map">
+ <div class="wrap">
+  <div class="intro">
+   <h2 class="disp">The issue, top to bottom</h2>
+   <p>Same slots on Monday and Thursday. The sections around them change by day, so the slots land in slightly different spots. Numbers match the descriptions below.</p>
+  </div>
+
+  <div class="issues">
+   <div class="issue" aria-label="Thursday issue layout">
+    <div class="day">Thursday <small>WEEKEND PLANS</small></div>
+    <div class="row mast">CHS HAPPENINGS</div>
+    <div class="row ad thin"><span class="n">1</span>Brought to you by: your logo<span class="tag">Primary</span></div>
+    <div class="row tall">Hello + This Day in Charleston History</div>
+    <div class="row">Weather</div>
+    <div class="row ad xtall"><span class="n">1</span>Presented by<span class="tag">Primary</span></div>
+    <div class="row tall">Lead story</div>
+    <div class="row">Where Are We? photo game</div>
+    <div class="row ad tall"><span class="n">2</span>Together with<span class="tag">Secondary</span></div>
+    <div class="row xtall">Happenings: the weekend's events</div>
+    <div class="row ad alt tall"><span class="n">3</span>Featured Event <i style="font-style:normal;opacity:.7">or</i> Short Take<span class="tag">Swap</span></div>
+    <div class="row tall">In Case You Missed It</div>
+    <div class="row">Live music</div>
+    <div class="row">Reader poll</div>
+   </div>
+
+   <div class="issue" aria-label="Monday issue layout">
+    <div class="day">Monday <small>THE WEEK AHEAD</small></div>
+    <div class="row mast">CHS HAPPENINGS</div>
+    <div class="row ad thin"><span class="n">1</span>Brought to you by: your logo<span class="tag">Primary</span></div>
+    <div class="row tall">Hello + 100 Years Ago</div>
+    <div class="row">Weather</div>
+    <div class="row ad xtall"><span class="n">1</span>Presented by<span class="tag">Primary</span></div>
+    <div class="row tall">Lead story</div>
+    <div class="row xtall">Happenings: Monday to Thursday</div>
+    <div class="row">Development Watch</div>
+    <div class="row">Fact or Folly game</div>
+    <div class="row tall">In Case You Missed It</div>
+    <div class="row ad tall"><span class="n">2</span>Together with<span class="tag">Secondary</span></div>
+    <div class="row ad alt tall"><span class="n">3</span>Featured Event <i style="font-style:normal;opacity:.7">or</i> Short Take<span class="tag">Swap</span></div>
+    <div class="row">The Docket</div>
+    <div class="row">Live music</div>
+    <div class="row">Reader poll</div>
+   </div>
+
+   <aside class="legend">
+    <h3>The slots</h3>
+    <ol>
+     <li><span class="n">H</span><div><b>Headliner · $650</b><span>Takes over the top of the issue, in place of the masthead. Launches only.</span></div></li>
+     <li><span class="n">1</span><div><b>Primary · $500</b><span>Your logo under the masthead, then your ad right before the lead story.</span></div></li>
+     <li><span class="n">2</span><div><b>Secondary · $250</b><span>Mid-issue, in front of the readers who read the whole thing.</span></div></li>
+     <li><span class="n">3</span><div><b>Featured Event · $250</b><span>One event, with date, details and a ticket link.</span></div></li>
+     <li><span class="n">3</span><div><b>Short Take · $125</b><span>A bold headline and 50 words. Shares the Featured Event's slot.</span></div></li>
+    </ol>
+    <p class="note">Featured Event and Short Take swap: each issue runs one or the other, never both.</p>
+   </aside>
+  </div>
+ </div>
+</section>
+
+<section class="slots">
+ <div class="wrap">
+  <h2 class="disp">What each one gets you</h2>
+
+  <article class="slot">
+   <div class="num">H</div>
+   <div>
+    <h3>Headliner</h3>
+    <span class="price">$650 per issue</span>
+    <p>For a launch: a grand opening, a new community, a big on-sale date, anything new starting within 60 days. Your photos open the issue, so it's the first thing every reader sees.</p>
+    <ul class="facts">
+     <li><b>Where</b><span>The very top, in place of the CHS masthead</span></li>
+     <li><b>What runs</b><span>Your photos as a rotating image, your logo, a headline of eight words or fewer and one button. Your 150-word Primary ad runs further down, too.</span></li>
+     <li><b>Limits</b><span>No more than 3 issues a month, never two in a row, and no competitor in that issue</span></li>
+    </ul>
+   </div>
+   <div class="headliner">
+    <img src="https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/134ae52d-968d-4502-a998-d460ab604192/Christmas_Boat_Parade.jpeg?t=1796842822" alt="Holiday boat parade on Charleston Harbor">
+    <span class="badge">CHS<br>HAPPEN-<br>INGS</span>
+    <div class="over"><b>Your launch, first thing in the inbox</b><span class="btn">One button</span></div>
+   </div>
+  </article>
+
+  <article class="slot">
+   <div class="num">1</div>
+   <div>
+    <h3>Primary</h3>
+    <span class="price">$500 per issue</span>
+    <p>The top sponsor of the issue. Your name shows up before a reader gets to anything else, then your ad sits right before the lead story.</p>
+    <ul class="facts">
+     <li><b>Where</b><span>Your logo in the "Brought to you by" line under the masthead, then the "Presented by" ad just before the lead story</span></li>
+     <li><b>What runs</b><span>A headline, 150 words, a photo and a button</span></li>
+     <li><b>On the web</b><span>A "Presented by" bar at the top of every story page from that issue, all week</span></li>
+    </ul>
+   </div>
+   <figure class="fig">
+    <img src="https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/b6462823-553e-404e-b930-725dde552e27/iCRSKpvEVJeBFHWzrFXY7k7_UjVOGI67q8WOjqs50Rc.jpeg?t=1796840663" alt="A skin check with a dermatoscope">
+    <figcaption>The photo from a Primary ad in the Dec. 10 issue.</figcaption>
+   </figure>
+  </article>
+
+  <article class="slot">
+   <div class="num">2</div>
+   <div>
+    <h3>Secondary</h3>
+    <span class="price">$250 per issue</span>
+    <p>The middle of the issue. On Thursdays it lands right after the Where Are We? photo game. On Mondays it follows In Case You Missed It.</p>
+    <ul class="facts">
+     <li><b>Where</b><span>The "Together with" ad, mid-issue</span></li>
+     <li><b>What runs</b><span>A headline, 100 words, a photo and a button</span></li>
+     <li><b>On the web</b><span>A sponsor card on every story page from that issue, all week</span></li>
+    </ul>
+   </div>
+   <figure class="fig">
+    <img src="https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/e538a1ec-6273-43f2-9e43-5619dacd603e/fleet-feet-dec10-IMG_2443-sharpened.jpg?t=1796840660" alt="Men's cool-weather running apparel">
+    <figcaption>The photo from a Secondary ad in the Dec. 10 issue.</figcaption>
+   </figure>
+  </article>
+
+  <article class="slot">
+   <div class="num">3</div>
+   <div>
+    <h3>Featured Event</h3>
+    <span class="price">$250 per issue</span>
+    <p>One public event, profiled to the full list. On Thursdays it sits right after Happenings, when readers are deciding what to do this weekend.</p>
+    <ul class="facts">
+     <li><b>Where</b><span>Thursday: right after Happenings. Monday: right after the Secondary.</span></li>
+     <li><b>What runs</b><span>The date, the details, a photo and a direct link to tickets or RSVP</span></li>
+     <li><b>On the web</b><span>A lime event card on every story page from that issue</span></li>
+    </ul>
+   </div>
+   <div class="mock lime">
+    <div class="lab">Featured event: your business</div>
+    <div class="hl">Your event, with the date up front</div>
+    <div class="body">Sat., Jan. 9 · 7 PM · Your venue. A few lines on why it's worth the trip, then the link to get tickets.</div>
+   </div>
+  </article>
+
+  <article class="slot">
+   <div class="num">3</div>
+   <div>
+    <h3>Short Take</h3>
+    <span class="price">$125 per issue</span>
+    <p>The easy way in. A bold headline and 50 words, further down the issue, in the same slot as the Featured Event. When an issue has a Featured Event, the Short Take moves to the next open one.</p>
+    <ul class="facts">
+     <li><b>Where</b><span>The Featured Event's slot, on issues without one</span></li>
+     <li><b>What runs</b><span>A bold headline and 50 words, text only</span></li>
+     <li><b>On the web</b><span>Runs on the issue's web version too</span></li>
+    </ul>
+   </div>
+   <div class="mock">
+    <div class="lab">Sponsored by your business</div>
+    <div class="hl">One bold line that does the selling</div>
+    <div class="body">Then 50 words that sound like the rest of the newsletter, because I write them. One offer, one link, and a reason to act this week.</div>
+   </div>
+  </article>
+ </div>
+</section>
+
+<section class="web">
+ <div class="wrap grid">
+  <div>
+   <span class="kicker">The part most newsletters skip</span>
+   <h2 class="disp" style="margin-top:18px">Your ad keeps working after the email</h2>
+   <p>Every story in the issue gets its own page at chshappenings.com, and the issue's sponsors ride along on every one of them. Those pages get read all week from Google, Nextdoor and shares.</p>
+   <p>Each sponsor gets one spot per page: the Primary up top, the Secondary card under the story, and the Featured Event card below that.</p>
+  </div>
+  <div class="page" aria-label="Story page layout">
+   <div class="bar">Presented by <span>your business</span></div>
+   <div class="story">
+    <h4>The story readers clicked through to</h4>
+    <div class="ln"></div><div class="ln"></div><div class="ln"></div><div class="ln s"></div>
+    <div class="ln"></div><div class="ln"></div><div class="ln s"></div>
+   </div>
+   <div class="card">Sponsored · Secondary card</div>
+   <div class="card fe">Featured event card</div>
+  </div>
+ </div>
+</section>
+
+<section class="cta">
+ <div class="wrap grid">
+  <h2 class="disp">Pick a slot. I'll tell you if it fits.</h2>
+  <div>
+   <p>Tell me what you want readers to know or do, and when. I'll come back with the slot I'd use and the dates that are open.</p>
+   <a class="btn" href="mailto:jimmy@chshappenings.com?subject=Sponsoring%20CHS%20Happenings">Email Jimmy</a>
+   <a class="btn ghost" href="https://www.chshappenings.com/media-kit">See the media kit</a>
+   <a class="btn ghost" href="https://guide.chshappenings.com/the-numbers">See the numbers</a>
+  </div>
+ </div>
+</section>
+
+<footer><div class="wrap">CHS Happenings · Farrell Digital Ventures LLC · jimmy@chshappenings.com · Slot positions as of December 2026</div></footer>
+
+</body>
+</html>
