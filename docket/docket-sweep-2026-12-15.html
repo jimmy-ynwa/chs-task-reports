@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Development Docket Sweep — Dec 15, 2026</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@500;600;700;800&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --navy:#183872;
+    --lime:#cced60;
+    --ink:#1a1f2b;
+    --muted:#5b6475;
+    --line:#e4e7ee;
+    --bg:#f6f7fb;
+  }
+  *{box-sizing:border-box;}
+  body{
+    margin:0;
+    background:var(--bg);
+    font-family:'Open Sans',sans-serif;
+    color:var(--ink);
+    line-height:1.5;
+  }
+  .wrap{max-width:900px;margin:0 auto;padding:0 20px 80px;}
+  header{
+    background:var(--navy);
+    color:#fff;
+    padding:36px 20px 30px;
+  }
+  header .hd{max-width:900px;margin:0 auto;}
+  header .eyebrow{
+    font-family:'Inter',sans-serif;
+    font-weight:700;
+    text-transform:uppercase;
+    letter-spacing:.14em;
+    font-size:12px;
+    color:var(--lime);
+  }
+  header h1{
+    font-family:'Inter',sans-serif;
+    font-weight:800;
+    font-size:34px;
+    margin:8px 0 6px;
+    letter-spacing:-0.01em;
+  }
+  header .sub{color:#c9d3ea;font-size:14.5px;max-width:640px}
+  .counts{
+    margin-top:22px;
+    background:rgba(255,255,255,.06);
+    border:1px solid rgba(255,255,255,.18);
+    border-radius:10px;
+    padding:14px 16px;
+    font-size:13.5px;
+    color:#dfe5f4;
+  }
+  .counts b{color:#fff;}
+  .alert{
+    margin-top:14px;
+    background:#3a1f1f;
+    border:1px solid #a24b4b;
+    border-radius:10px;
+    padding:12px 16px;
+    font-size:13.5px;
+    color:#ffd9d9;
+  }
+  section{margin-top:34px;}
+  h2{
+    font-family:'Inter',sans-serif;
+    font-weight:700;
+    font-size:21px;
+    color:var(--navy);
+    margin:0 0 4px;
+    display:flex;align-items:center;gap:10px;
+  }
+  h2 .tag{
+    font-family:'Inter',sans-serif;
+    font-size:11px;
+    font-weight:700;
+    background:var(--lime);
+    color:var(--navy);
+    padding:3px 9px;
+    border-radius:999px;
+    letter-spacing:.03em;
+  }
+  h2.quiet{color:var(--muted);font-size:17px;}
+  h2.quiet .tag{background:var(--line);color:var(--muted);}
+  .section-sub{color:var(--muted);font-size:13px;margin-bottom:14px;}
+  table{width:100%;border-collapse:collapse;background:#fff;border-radius:12px;overflow:hidden;box-shadow:0 1px 3px rgba(20,30,60,.06);}
+  thead th{
+    background:#eef1f9;
+    font-family:'Inter',sans-serif;
+    font-size:11.5px;
+    text-transform:uppercase;
+    letter-spacing:.06em;
+    color:var(--muted);
+    text-align:left;
+    padding:10px 14px;
+    border-bottom:1px solid var(--line);
+  }
+  tbody td{
+    padding:13px 14px;
+    border-bottom:1px solid var(--line);
+    font-size:14px;
+    vertical-align:top;
+  }
+  tbody tr:last-child td{border-bottom:none;}
+  .num{
+    font-family:'Inter',sans-serif;
+    font-weight:800;
+    color:var(--navy);
+    font-size:15px;
+    width:28px;
+  }
+  .proj a{color:var(--navy);font-weight:700;text-decoration:none;border-bottom:2px solid var(--lime);}
+  .proj a:hover{color:#0d2250;}
+  .addr{color:var(--muted);font-size:12.5px;margin-top:2px;}
+  .flag{
+    display:inline-block;margin-top:5px;
+    font-size:11px;font-weight:700;font-family:'Inter',sans-serif;
+    color:#8a6d00;background:#fff4cc;padding:2px 7px;border-radius:5px;
+  }
+  .flag.cross{color:#1c6b3a;background:#dcf5e5;}
+  .flag.withdrawn{color:#8a2b2b;background:#fbe1e1;}
+  .quiet-block{opacity:.9;}
+  .quiet-block table{box-shadow:none;border:1px solid var(--line);}
+  .quiet-block thead th{background:#f1f2f6;}
+  .muted-note{
+    background:#fff;border:1px solid var(--line);border-radius:10px;
+    padding:16px 18px;font-size:13.5px;color:var(--muted);
+  }
+  .muted-note h3{font-family:'Inter',sans-serif;font-size:13px;color:var(--navy);margin:0 0 8px;text-transform:uppercase;letter-spacing:.05em;}
+  .muted-note p{margin:6px 0;}
+  .caveats{margin-top:34px;}
+  .caveats ul{padding-left:18px;color:var(--muted);font-size:13px;}
+  .caveats li{margin-bottom:6px;}
+  footer{margin-top:40px;text-align:center;color:var(--muted);font-size:12px;}
+</style>
+</head>
+<body>
+<header>
+  <div class="hd">
+    <div class="eyebrow">CHS Happenings · Development Docket Sweep</div>
+    <h1>Tuesday, December 15, 2026</h1>
+    <div class="sub">Charleston-region land-use board agendas, read for restaurant, retail, hotel and commercial projects months before anyone announces them.</div>
+    <div class="counts">
+      <b>84</b> agenda items parsed across <b>12</b> agendas with items posted &nbsp;·&nbsp; <b>33 of 37</b> boards reached &nbsp;·&nbsp; <b>4</b> newsletter-worthy (not yet tracked) &nbsp;·&nbsp; <b>3</b> enrichments to items already in the tracker &nbsp;·&nbsp; <b>15</b> development-watch &nbsp;·&nbsp; <b>~44</b> routine, suppressed &nbsp;·&nbsp; <b>22</b> boards with nothing new &nbsp;·&nbsp; <b>4</b> boards not reached
+    </div>
+    <div class="alert">
+      <b>Two things to know before you read this:</b> (1) Monday night's cloud run never landed — the handoff file was missing — so this single laptop run covered <b>all 37 boards</b> itself, including the 30 that normally run overnight. (2) The laptop's browser bridge dropped partway through and didn't come back, so <b>North Charleston's Zoning Board of Appeals and all three Folly Beach boards (Planning Commission, Design Review Board, Board of Zoning Appeals) were not reached this week.</b> Everything else below — including Dorchester County and North Charleston's Planning Commission, both normally browser-only — got read before the connection dropped.
+    </div>
+  </div>
+</header>
+
+<div class="wrap">
+
+<section>
+  <h2><span class="tag">Pick list</span> Newsletter-worthy — not yet tracked</h2>
+  <div class="section-sub">Numbered so you can reference picks by number. An agenda item is an application, not an approval — see caveats below.</div>
+  <table>
+    <thead><tr><th style="width:34px">#</th><th>Project</th><th>What's being asked</th><th>Board</th><th>Meeting date</th></tr></thead>
+    <tbody>
+      <tr>
+        <td class="num">1</td>
+        <td class="proj"><a href="https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_12102026-11413" target="_blank">CarMax — Charleston Expansion</a><div class="addr">2307 Etiwan Ave, Charleston</div></td>
+        <td>TRC site plan filed for an expansion at the existing CarMax (applicant: Center Point IS)</td>
+        <td>Charleston TRC</td>
+        <td>Dec 10, 2026</td>
+      </tr>
+      <tr>
+        <td class="num">2</td>
+        <td class="proj"><a href="https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_12102026-11413" target="_blank">295 Calhoun Mixed Use Development</a><div class="addr">295 Calhoun St, Charleston (near Marion Square)</div></td>
+        <td>TRC site plan for a mixed-use building (applicant: Thomas &amp; Hutton)</td>
+        <td>Charleston TRC</td>
+        <td>Dec 10, 2026</td>
+      </tr>
+      <tr>
+        <td class="num">3</td>
+        <td class="proj"><a href="https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_12102026-11413" target="_blank">1822 Meeting Street Redevelopment</a><div class="addr">1822 Meeting St, Charleston</div></td>
+        <td>TRC site plan for a redevelopment on Meeting Street (applicant: Barrier Island Engineering)</td>
+        <td>Charleston TRC</td>
+        <td>Dec 10, 2026</td>
+      </tr>
+      <tr>
+        <td class="num">4</td>
+        <td class="proj"><a href="https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_12172026-11428" target="_blank">Radcliffe Place Mixed Use</a><div class="addr">15 Radcliffe St, Charleston</div></td>
+        <td>TRC site plan for a mixed-use project (applicant: Thomas &amp; Hutton)</td>
+        <td>Charleston TRC</td>
+        <td>Dec 17, 2026</td>
+      </tr>
+    </tbody>
+  </table>
+</section>
+
+<section>
+  <h2><span class="tag">Dev watch</span> Development watch</h2>
+  <div class="section-sub">Apartments, mixed-use, institutional and industrial — not a story on its own, but the raw material for the luxification beat.</div>
+  <table>
+    <thead><tr><th style="width:34px">#</th><th>Project</th><th>What's being asked</th><th>Board</th><th>Meeting date</th></tr></thead>
+    <tbody>
+      <tr><td class="num">5</td><td class="proj"><a href="https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_12102026-11413" target="_blank">Inpatient Comprehensive Cancer Hospital</a><div class="addr">140 Ashley Ave, Charleston</div></td><td>TRC site plan, new hospital building</td><td>Charleston TRC</td><td>Dec 10</td></tr>
+      <tr><td class="num">6</td><td class="proj"><a href="https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_12102026-11413" target="_blank">Carolina Bay Phase 17C</a><div class="addr">2658 Rutherford Way</div></td><td>Concept plan, residential phase</td><td>Charleston TRC</td><td>Dec 10</td></tr>
+      <tr><td class="num">7</td><td class="proj"><a href="https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_12102026-11413" target="_blank">Point Hope Parkway Roundabout</a><div class="addr">1201 Point Hope Pkwy, Cainhoy</div></td><td>Preliminary plat + road construction plans</td><td>Charleston TRC</td><td>Dec 10</td></tr>
+      <tr><td class="num">8</td><td class="proj"><a href="https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_12102026-11413" target="_blank">Cainhoy Del Webb Ph.2 RV/Boat Storage</a><div class="addr">1080 Poletimber Ct</div></td><td>TRC site plan, storage facility</td><td>Charleston TRC</td><td>Dec 10</td></tr>
+      <tr><td class="num">9</td><td class="proj"><a href="https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_12102026-11413" target="_blank">Rhodes Crossing Multi-Family</a><div class="addr">3105 Inboard Loop</div></td><td>TRC site plan, apartments</td><td>Charleston TRC</td><td>Dec 10</td></tr>
+      <tr><td class="num">10</td><td class="proj"><a href="https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_12172026-11428" target="_blank">The Wedge</a><div class="addr">3930 West Ashley Cir</div></td><td>Preliminary plat (Dec 10) and site plan (Dec 17) for the same project — note the tracker already carries a rumored ALDI at 3950 West Ashley Cir in this same PUD</td><td>Charleston TRC</td><td>Dec 10 &amp; 17</td></tr>
+      <tr><td class="num">11</td><td class="proj"><a href="https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_12172026-11428" target="_blank">211 Rutledge Ave</a></td><td>TRC site plan, use not stated (applicant: Cline Engineering)</td><td>Charleston TRC</td><td>Dec 17</td></tr>
+      <tr><td class="num">12</td><td class="proj"><a href="https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_12092026-11416" target="_blank">5 McClennan Banks Drive</a><div class="addr">MUSC campus</div></td><td>New medical building + parking garage, preliminary &amp; final approval</td><td>Charleston BAR-L</td><td>Dec 9</td></tr>
+      <tr><td class="num">13</td><td class="proj"><a href="https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_12102026-11400" target="_blank">46 Romney St</a><div class="addr">St. Andrews Church Land Trust</div></td><td>Alterations to a previously approved conceptual plan</td><td>Charleston BAR-S</td><td>Dec 10</td></tr>
+      <tr><td class="num">14</td><td class="proj">418 Whilden St</td><td>Rezoning to NC-2, Neighborhood Commercial</td><td>Mount Pleasant PC</td><td>Dec 9</td></tr>
+      <tr><td class="num">15</td><td class="proj">798 Dupre Lane</td><td>Rezoning to OP-1, Office Professional</td><td>Mount Pleasant PC</td><td>Dec 9</td></tr>
+      <tr><td class="num">16</td><td class="proj">963 Houston Northcutt Blvd</td><td>Annual vested-rights extension (impact assessment / concept plan)</td><td>Mount Pleasant PC</td><td>Dec 9</td></tr>
+      <tr><td class="num">17</td><td class="proj">Smoke &amp; vape shop proximity rules</td><td>New text amendment (Ch. 156.1662), amortization date Jan 1, 2032</td><td>Mount Pleasant PC</td><td>Dec 9</td></tr>
+      <tr><td class="num">18</td><td class="proj">Knightsville Investment Partners LLC — Central Ave</td><td>Three contiguous parcel annexations to General Business zoning: 1526 Central Ave, Central Ave &amp; Old Parsonage Rd, 1520 Central Ave — a land-assembly pattern, no business named yet</td><td>Summerville PC</td><td>Dec 21</td></tr>
+      <tr><td class="num">19</td><td class="proj">1611 Bacons Bridge Rd</td><td>Annexation, R-2 (county) to Neighborhood Business</td><td>Summerville PC</td><td>Dec 21</td></tr>
+    </tbody>
+  </table>
+</section>
+
+<section class="quiet-block">
+  <h2 class="quiet"><span class="tag">Already tracked</span> Enrichments to existing rows</h2>
+  <div class="section-sub">Same addresses already in Openings &amp; Closings — new detail from this week's agendas, not fresh leads.</div>
+  <table>
+    <thead><tr><th style="width:34px">#</th><th>Project</th><th>New detail this week</th><th>Board</th><th>Meeting date</th></tr></thead>
+    <tbody>
+      <tr><td class="num">20</td><td class="proj"><a href="https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_12102026-11413" target="_blank">1300 Rutledge Ave</a><div class="addr">tracked as "Truth BBQ"</div></td><td>Formal TRC site plan now filed (applicant: Sitecast, LLC)</td><td>Charleston TRC</td><td>Dec 10</td></tr>
+      <tr><td class="num">21</td><td class="proj"><a href="https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_12092026-11416" target="_blank">165 Meeting St</a><div class="addr">tracked as "New hotel — possible Four Seasons site, unconfirmed"</div></td><td>Revisions to final approval of the hotel moving forward (applicant: Stephen Ramos; owner: Pinnacle Mountain Holdings LLC)</td><td>Charleston BAR-L</td><td>Dec 9</td></tr>
+      <tr><td class="num">22</td><td class="proj"><a href="https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_12092026-11416" target="_blank">174 King St</a><div class="addr">tracked as "BAR revision, scope unstated"</div></td><td>Scope now specified: revisions to final approval of the existing c.1876 building, Category 3 (applicant: Keith Simmel; owner: American Gardens CHS LLC)</td><td>Charleston BAR-L</td><td>Dec 9</td></tr>
+    </tbody>
+  </table>
+</section>
+
+<section class="quiet-block">
+  <h2 class="quiet"><span class="tag">Seen before</span> Deferred / continuing from last week</h2>
+  <div class="section-sub">Same projects as the Dec 8 sweep, not yet tracked — reappearing on this week's agendas rather than fresh. Four are now marked withdrawn.</div>
+  <table>
+    <thead><tr><th>Project</th><th>Address</th><th>Board</th><th>Status this week</th></tr></thead>
+    <tbody>
+      <tr><td>932 Rutledge Ave</td><td>Charleston</td><td>BAR-S</td><td>Still on the demolition docket</td></tr>
+      <tr><td>1120 King St</td><td>Charleston</td><td>BAR-S</td><td>Appeal of staff denial still pending</td></tr>
+      <tr><td>128 Dunnemann Ave</td><td>Charleston (West Ashley)</td><td>BAR-S</td><td>Full garage demolition still pending</td></tr>
+      <tr><td>518 Huger St</td><td>Charleston</td><td>BAR-S</td><td>Partial demolition still pending</td></tr>
+      <tr><td>102 Pitt St</td><td>Old Village, Mount Pleasant</td><td>HDPC</td><td>Now specified: final review to alter an existing historic <b>business</b> + walkway hardscaping</td></tr>
+      <tr><td>10 Cypress St</td><td>Charleston</td><td>BAR-S</td><td>New two-story office, conceptual approval still pending</td></tr>
+      <tr><td>515 E Bay St</td><td>Charleston</td><td>BAR-S</td><td>Fenestration/rear stairs, conceptual approval still pending</td></tr>
+      <tr><td>3016 / 3020 / 3024 Brownell Ave</td><td>Sullivan's Island</td><td>DRB</td><td>New-home preliminary approval still pending</td></tr>
+      <tr><td>East Edisto SD-3 Cultural/Educational Plan</td><td>Summers Corner, Dorchester Co.</td><td>Dorchester PC</td><td>Still on the agenda (Lennar Carolinas / Thomas &amp; Hutton)</td></tr>
+      <tr><td>2373 Sorentrue Ave</td><td>North Charleston</td><td>NC PC</td><td>Rezoning to R-2 still pending</td></tr>
+      <tr><td>Tobacco &amp; vape shop text amendment</td><td>North Charleston (citywide)</td><td>NC PC</td><td>Still pending</td></tr>
+      <tr><td>Short-term rental text amendment</td><td>North Charleston (citywide)</td><td>NC PC</td><td>Still pending</td></tr>
+      <tr><td>172 Rutledge Ave (Ashley Hall)</td><td>Charleston</td><td>BAR-L</td><td><span class="flag withdrawn">Withdrawn by applicant</span></td></tr>
+      <tr><td>66 George St (College of Charleston)</td><td>Charleston</td><td>BAR-L</td><td><span class="flag withdrawn">Withdrawn by applicant</span></td></tr>
+      <tr><td>500 East Bay St (Landmark Development)</td><td>Charleston</td><td>BAR-L</td><td><span class="flag withdrawn">Withdrawn by applicant</span></td></tr>
+      <tr><td>131 Columbus St</td><td>Charleston</td><td>BAR-L</td><td><span class="flag withdrawn">Withdrawn by applicant</span> (new-hotel revisions)</td></tr>
+    </tbody>
+  </table>
+</section>
+
+<section class="quiet-block">
+  <h2 class="quiet"><span class="tag">Unreadable</span> Not machine-readable</h2>
+  <table>
+    <thead><tr><th>Board</th><th>Meeting date</th><th>Issue</th></tr></thead>
+    <tbody>
+      <tr><td>Sullivan's Island Planning Commission</td><td>Dec 9, 2026</td><td>Agenda posted but the PDF link <a href="https://sullivansisland.sc.gov/sites/sullivansisland/files/Documents/Planning%20Commision/Planning%20Commission%20Agendas/2026/December%202026/Agenda%20-%20Planning%20Commission%20Dec%20%209.pdf" target="_blank">failed to load</a> twice — open it directly if you want to check it.</td></tr>
+    </tbody>
+  </table>
+</section>
+
+<section>
+  <div class="muted-note">
+    <h3>Quiet note — what had nothing new, and what wasn't reached</h3>
+    <p><b>Boards with nothing new this window</b> (checked, no qualifying agenda items): Charleston DRB, Charleston Planning Commission (two staff-update items only, no cases), Charleston BZA-Site Design, Charleston BZA-Zoning · Mount Pleasant DRB, Mount Pleasant BZA · Charleston County Planning Commission (December meeting canceled), Charleston County BZA (next meeting Jan 11, no case list posted yet), Charleston County HPC (December meeting canceled; only two residential administrative cases open) · Summerville DRB, Summerville Historic BAR, Summerville BZA (meets as needed; nothing pending) · Goose Creek Planning Commission, Goose Creek BZA (Dec 15 meeting canceled) · Hanahan Planning Commission, BZA and Design Control Committee (no meeting in this window) · Isle of Palms Planning Commission &amp; BZA · Kiawah Island Planning Commission, BZA and DRB · Sullivan's Island BZA (Dec 10 meeting canceled) · Dorchester County BZA (no December agenda posted yet).</p>
+    <p><b>Boards not reached this week:</b> North Charleston Zoning Board of Appeals, and all three Folly Beach boards (Planning Commission, Design Review Board, Board of Zoning Appeals). These three municipalities need the browser; it was reachable long enough to clear Dorchester County and North Charleston's Planning Commission, then the laptop's connection dropped and didn't come back before this report had to go out.</p>
+    <p><b>Why this ran as one laptop pass covering all 37 boards:</b> the overnight cloud run's handoff file (the file that lets the Tuesday laptop run skip straight to the browser-only boards) never showed up at its usual address — meaning Monday night's run didn't complete or didn't publish. So this run covered the 30 WebFetch-only boards itself, on top of its normal three.</p>
+  </div>
+</section>
+
+<section class="caveats">
+  <h2 style="font-size:16px;color:var(--muted)">A few caveats</h2>
+  <ul>
+    <li>An agenda item is an application, not an approval or an opening date. It can be denied, withdrawn, or deferred for two years.</li>
+    <li>A repeat item is not news — these boards re-list deferred and continuing projects for months at a time.</li>
+    <li>This sweep only sees projects that need board review. Tenant fit-outs into existing space need none of this and are invisible here.</li>
+  </ul>
+</section>
+
+</div>
+<footer>CHS Happenings · Development Docket Sweep · generated Dec 15, 2026</footer>
+</body>
+</html>
