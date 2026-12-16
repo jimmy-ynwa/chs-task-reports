@@ -1,6 +1,6 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex">
-<title>Dermhaus Campaign So Far</title>
+<title>Dermhaus Campaign Wrap</title>
 <style>
 :root{--navy:#183872;--navy-deep:#112a5a;--navy-lift:#2a4f9a;--lime:#CCED60;--white:#fff;--mist:#c3d1ec;--ink:#12213d;
 --display:"Helvetica Neue","Arial Black",Arial,system-ui,sans-serif;--body:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif;color-scheme:dark}
@@ -27,6 +27,24 @@ h2{font-size:12px;letter-spacing:.18em;text-transform:uppercase;font-weight:800;
 .band.white{background:var(--white);color:var(--ink)}
 .band.white h2{color:var(--navy)}
 .band.white strong{color:var(--navy)}
+.lede{font-family:var(--display);font-weight:900;font-size:clamp(26px,5.4vw,44px);line-height:1.05;letter-spacing:-.03em;margin:0 0 22px;max-width:18em;text-wrap:balance}
+.stack{display:flex;height:46px;margin:6px 0 12px}
+.stack span{display:block}
+.stack .a{background:var(--lime)}
+.stack .b{background:var(--white)}
+.legend{display:flex;flex-wrap:wrap;gap:8px 28px;font-size:14px;color:var(--mist)}
+.legend b{color:var(--white);font-variant-numeric:tabular-nums}
+.sw{display:inline-block;width:12px;height:12px;margin-right:8px;vertical-align:-1px}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:26px 20px;margin:34px 0 0}
+.fact .n{font-family:var(--display);font-weight:900;font-size:clamp(34px,6vw,52px);letter-spacing:-.04em;line-height:1;font-variant-numeric:tabular-nums}
+.fact .l{font-size:11px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--mist);margin-top:8px}
+.gauge{position:relative;height:64px;margin:46px 0 34px}
+.gauge .track{position:absolute;left:0;right:0;top:26px;height:10px;background:var(--navy-lift)}
+.gauge .band1{position:absolute;top:20px;height:22px;background:var(--white);opacity:.9}
+.gauge .mark{position:absolute;top:8px;width:4px;height:46px;background:var(--lime);transform:translateX(-2px)}
+.gauge .mk{position:absolute;top:-22px;font-family:var(--display);font-weight:900;font-size:26px;color:var(--lime);letter-spacing:-.03em;white-space:nowrap}
+.gauge .t{position:absolute;top:58px;font-size:12px;color:var(--mist);transform:translateX(-50%);white-space:nowrap}
+.gauge .t.l{transform:none}
 table{border-collapse:collapse;width:100%;font-size:15px}
 th{text-align:left;font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--navy);padding:0 0 10px;font-weight:800}
 th.n,td.n{text-align:right;font-variant-numeric:tabular-nums}
@@ -36,55 +54,114 @@ td.n{padding-left:12px;white-space:nowrap;font-weight:700}
 td .bar{display:block;height:6px;background:var(--navy);margin-top:9px}
 td .sub2{display:block;font-size:12px;color:#5c6b85;margin-top:2px}
 tr.tot td{border-top:3px solid var(--navy);font-weight:800;color:var(--navy);font-size:17px}
+.two{display:grid;grid-template-columns:1fr;gap:34px}
+@media(min-width:760px){.two{grid-template-columns:1fr 1fr;gap:56px}}
+.two>*{min-width:0}
+.bad{border-left:4px solid var(--lime);padding-left:16px}
+.moves{margin:0;padding:0;list-style:none;display:grid;gap:18px}
+.moves li{font-size:16px;padding-left:18px;position:relative}
+.moves li:before{content:"";position:absolute;left:0;top:.6em;width:8px;height:8px;background:var(--lime)}
+.cmp{display:grid;gap:26px;margin-top:8px}
+.cmp .row .h{display:flex;justify-content:space-between;gap:12px;font-size:14px;font-weight:700;margin-bottom:8px}
+.cmp .row .h span:last-child{color:var(--mist);font-weight:600;font-variant-numeric:tabular-nums;text-align:right}
+.cmp .bars{display:grid;gap:6px}
+.cmp .bars i{display:block;height:26px;position:relative;font-style:normal;min-width:4px}
+.cmp .bars i b{position:absolute;left:10px;top:0;line-height:26px;font-size:13px;font-weight:800;white-space:nowrap}
+.cmp .bars .x{background:var(--white);color:var(--navy)}
+.cmp .bars .y{background:var(--lime);color:var(--navy)}
 .stand td{border-color:var(--navy-lift)}
 .stand th{color:var(--lime)}
 .thanks{background:var(--lime);color:var(--navy);padding-block:54px}
 .thanks p{font-family:var(--display);font-weight:900;font-size:clamp(22px,4.4vw,34px);line-height:1.12;letter-spacing:-.025em;max-width:22em;margin:0 0 18px;text-wrap:balance}
+.thanks p.link{font-size:clamp(17px,3.2vw,22px)}
 .thanks .sig{font-size:18px;font-family:var(--body);font-weight:800;letter-spacing:0;margin:0}
 footer{padding-block:34px 56px;font-size:12.5px;color:var(--mist)}
 footer p{font-size:12.5px;max-width:60em}
+@media(prefers-reduced-motion:no-preference){.stack .a,.stack .b{transform-origin:left;animation:g .9s ease-out both}@keyframes g{from{transform:scaleX(0)}}}
+
+.cmp .bars .lo b{left:calc(100% + 8px);color:var(--white)}
+.strip{display:grid;gap:16px;margin:26px 0 10px;max-width:640px}
+.strip .r .h{display:flex;justify-content:space-between;font-size:14px;font-weight:700;margin-bottom:6px}
+.strip .r .h span:last-child{font-variant-numeric:tabular-nums}
+.strip .track{position:relative;height:22px;background:var(--navy-lift)}
+.strip .fill{position:absolute;left:0;top:0;bottom:0;background:var(--lime)}
+.strip .avg{position:absolute;top:-5px;bottom:-5px;width:3px;background:var(--white);transform:translateX(-1px)}
+.stand a{color:var(--lime)}
 </style></head><body>
 <section class="hero"><div class="wrap">
-<p class="eyebrow">CHS Happenings &middot; Campaign So Far</p>
+<p class="eyebrow">CHS Happenings &middot; Campaign Wrap</p>
 <h1>
-<span class="mega">38,849</span>
-<span class="mega-cap">times Dermhaus has been seen</span>
-<span class="mega lime">94</span>
-<span class="mega-cap right">people clicked through so far</span>
+<span class="mega">71.2%</span>
+<span class="mega-cap">of readers opened the five issues you were in</span>
+<span class="mega lime">113</span>
+<span class="mega-cap right">people clicked through to Dermhaus</span>
 </h1>
-<p class="sub"><strong>Your CHS Happenings campaign, four of five placements in.</strong> This page updates after every placement.</p>
+<p class="sub"><strong>How your five placements ran,</strong> Oct. 15 through Dec. 10. All five are finished and settled.</p>
+</div></section>
+<section class="band deep"><div class="wrap">
+<h2>The short version</h2>
+<p class="lede">57,291 inboxes. 40,791 opens. 113 clicks.</p>
+<div class="facts">
+<div class="fact"><div class="n">57,291</div><div class="l">Delivered, five issues</div></div>
+<div class="fact"><div class="n">40,791</div><div class="l">Unique opens</div></div>
+<div class="fact"><div class="n">71.2%</div><div class="l">Blended open rate</div></div>
+<div class="fact"><div class="n">113</div><div class="l">Clicks to you</div></div>
+</div>
+<p style="margin-top:30px;color:var(--mist);max-width:40em">Typical newsletters open at 30 to 40%. Clicks are unique people, not taps: 100 came from the email and 13 from the web. Counting web views, Dermhaus was seen 48,534 times.</p>
+</div></section>
+<section class="band"><div class="wrap">
+<h2>Your issues against our own average</h2>
+<p class="lede">Above our average four times out of five.</p>
+<div class="strip"><div class="r"><div class="h"><span>Oct. 15</span><span>74.3%</span></div><div class="track"><span class="fill" style="width:84.22%"></span><span class="avg" style="left:47.00%"></span></div></div><div class="r"><div class="h"><span>Oct. 22</span><span>72.1%</span></div><div class="track"><span class="fill" style="width:64.77%"></span><span class="avg" style="left:47.00%"></span></div></div><div class="r"><div class="h"><span>Nov. 5</span><span>71.3%</span></div><div class="track"><span class="fill" style="width:57.21%"></span><span class="avg" style="left:47.00%"></span></div></div><div class="r"><div class="h"><span>Nov. 19</span><span>70.7%</span></div><div class="track"><span class="fill" style="width:51.92%"></span><span class="avg" style="left:47.00%"></span></div></div><div class="r"><div class="h"><span>Dec. 10</span><span>67.9%</span></div><div class="track"><span class="fill" style="width:26.31%"></span><span class="avg" style="left:47.00%"></span></div></div></div><p style="color:var(--mist);font-size:13px">White line: our four-week average, 70.2%. Scale runs from 65% to 76% so the gap is visible.</p>
 </div></section>
 <section class="band white"><div class="wrap">
 <h2>Placement by placement</h2>
 <table>
-<thead><tr><th>Placement</th><th class="n">Seen</th><th class="n">Clicks</th></tr></thead>
+<thead><tr><th>Placement</th><th class="n">Opens</th><th class="n">Clicks</th></tr></thead>
 <tbody>
-<tr><td>Oct. 15 &middot; Featured Event<span class="sub2">8,224 opens &middot; 10 email, 4 web &middot; Open Haus</span><span class="bar" style="width:43.8%"></span></td><td class="n">10,571</td><td class="n">14</td></tr>
-<tr><td>Oct. 22 &middot; Primary<span class="sub2">8,065 opens &middot; 30 email, 2 web &middot; Open Haus, two days out</span><span class="bar" style="width:100.0%"></span></td><td class="n">9,133</td><td class="n">32</td></tr>
-<tr><td>Nov. 5 &middot; Primary<span class="sub2">8,121 opens &middot; 24 email, 3 web &middot; Holiday Glow Package</span><span class="bar" style="width:84.4%"></span></td><td class="n">9,864</td><td class="n">27</td></tr>
-<tr><td>Nov. 19 &middot; Primary<span class="sub2">8,235 opens &middot; 17 email, 4 web &middot; Skin checks before Jan. 1</span><span class="bar" style="width:65.6%"></span></td><td class="n">9,281</td><td class="n">21</td></tr>
-<tr class="tot"><td>Campaign so far</td><td class="n">38,849</td><td class="n">94</td></tr>
+<tr><td><a href="https://guide.chshappenings.com/partners/dermhaus/oct-15/">Oct. 15 &middot; Featured Event</a><span class="sub2">10 email &middot; 4 web &middot; Open Haus</span></td><td class="n">8,224</td><td class="n">14</td></tr><tr><td><a href="https://guide.chshappenings.com/partners/dermhaus/oct-22/">Oct. 22 &middot; Primary</a><span class="sub2">30 email &middot; 2 web &middot; Open Haus, two days out</span></td><td class="n">8,065</td><td class="n">32</td></tr><tr><td><a href="https://guide.chshappenings.com/partners/dermhaus/nov-5/">Nov. 5 &middot; Primary</a><span class="sub2">24 email &middot; 3 web &middot; Holiday Glow Package</span></td><td class="n">8,121</td><td class="n">27</td></tr><tr><td><a href="https://guide.chshappenings.com/partners/dermhaus/nov-19/">Nov. 19 &middot; Primary</a><span class="sub2">17 email &middot; 4 web &middot; Skin checks before Jan. 1</span></td><td class="n">8,235</td><td class="n">21</td></tr><tr><td><a href="https://guide.chshappenings.com/partners/dermhaus/dec-10/">Dec. 10 &middot; Primary</a><span class="sub2">19 email &middot; 0 web &middot; Dr. Richmond's skin check</span></td><td class="n">8,146</td><td class="n">19</td></tr>
+<tr class="tot"><td>Campaign total</td><td class="n">40,791</td><td class="n">113</td></tr>
 </tbody></table>
-<p style="margin:22px 0 0;font-size:13px;color:#5c6b85">Full report for each placement: <a href="https://guide.chshappenings.com/partners/dermhaus/oct-15/">Oct. 15</a> &middot; <a href="https://guide.chshappenings.com/partners/dermhaus/oct-22/">Oct. 22</a> &middot; <a href="https://guide.chshappenings.com/partners/dermhaus/nov-5/">Nov. 5</a> &middot; <a href="https://guide.chshappenings.com/partners/dermhaus/nov-19/">Nov. 19</a></p>
+<p style="margin:22px 0 0;font-size:13px;color:#5c6b85">Tap any placement for its full report.</p>
+</div></section>
+<section class="band"><div class="wrap">
+<h2>The honest read</h2>
+<p class="lede">Dates did the heavy lifting.</p>
+<div class="two">
+<div>
+<p class="lede" style="font-size:clamp(22px,4vw,30px)">What worked</p>
+<p><strong>A day readers could circle.</strong> The Open Haus two days out drew 32 clicks, your best run. The Jan. 1 deductible reset carried the last two.</p><p><strong>A doctor's voice.</strong> Dr. Richmond speaking for herself on Dec. 10 drew more email clicks than the Nov. 19 skin check ad, from fewer opens.</p>
+</div>
+<div class="bad">
+<p class="lede" style="font-size:clamp(22px,4vw,30px)">What didn't</p>
+<p><strong>Clicks drifted down after the Open Haus:</strong> 32, 27, 21, 19. A booking is a bigger ask than an RSVP, and the booking page opens to a menu readers have to sort through.</p><p><strong>The web side faded.</strong> Web clicks went 4, 2, 3, 4 and then none on Dec. 10.</p>
+</div>
+</div>
+<div class="cmp" style="margin-top:40px;max-width:620px"><div class="row"><div class="h"><span>Total clicks to you</span><span>32 &rarr; 19</span></div><div class="bars"><i class="x" style="width:100.0%"><b>Oct. 22 &middot; 32</b></i><i class="y" style="width:59.4%"><b>Dec. 10 &middot; 19</b></i></div></div><div class="row"><div class="h"><span>Email clicks per 1,000 openers</span><span>1.22 &rarr; 2.33</span></div><div class="bars"><i class="x" style="width:52.4%"><b>Oct. 15 &middot; 1.22</b></i><i class="y" style="width:100.0%"><b>Dec. 10 &middot; 2.33</b></i></div></div></div>
+</div></section>
+<section class="band deep"><div class="wrap">
+<h2>What I'd change next time</h2>
+<ul class="moves">
+<li><strong>Skin checks before Memorial Day.</strong> May is Skin Cancer Awareness Month, and the first beach weekend is a deadline everybody already has. Dr. Richmond's voice, booked before May 31.</li>
+<li><strong>Show the three taps.</strong> "Book, pick Skin Check, choose a time," in the email and on the web card. A link that opens straight to skin checks would be even better.</li>
+<li><strong>Pair it with an event.</strong> The Open Haus was your best run because it had a day on it. A spring open house or skin check day would give readers that again.</li>
+</ul>
 </div></section>
 <section class="band"><div class="wrap">
 <h2>Where the campaign stands</h2>
 <table class="stand" style="color:var(--white)">
 <thead><tr><th>Placement</th><th class="n">Status</th></tr></thead>
 <tbody>
-<tr><td>Oct. 15 &middot; Featured Event</td><td class="n">Ran &middot; 14 clicks</td></tr>
-<tr><td>Oct. 22 &middot; Primary</td><td class="n">Ran &middot; 32 clicks</td></tr>
-<tr><td>Nov. 5 &middot; Primary</td><td class="n">Ran &middot; 27 clicks</td></tr>
-<tr><td>Nov. 19 &middot; Primary</td><td class="n">Ran &middot; 21 clicks</td></tr>
-<tr><td>Dec. 10 &middot; Primary</td><td class="n">Up next</td></tr>
-<tr class="tot"><td style="color:var(--lime);border-color:var(--lime)">Campaign</td><td class="n" style="color:var(--lime);border-color:var(--lime)">4 of 5</td></tr>
+<tr><td>Oct. 15 &middot; Featured Event</td><td class="n">Ran &middot; 14 clicks</td></tr><tr><td>Oct. 22 &middot; Primary</td><td class="n">Ran &middot; 32 clicks</td></tr><tr><td>Nov. 5 &middot; Primary</td><td class="n">Ran &middot; 27 clicks</td></tr><tr><td>Nov. 19 &middot; Primary</td><td class="n">Ran &middot; 21 clicks</td></tr><tr><td>Dec. 10 &middot; Primary</td><td class="n">Ran &middot; 19 clicks</td></tr>
+<tr class="tot"><td style="color:var(--lime);border-color:var(--lime)">Campaign</td><td class="n" style="color:var(--lime);border-color:var(--lime)">Complete</td></tr>
 </tbody></table>
 </div></section>
 <section class="thanks"><div class="wrap">
-<p>Ninety-four people have clicked through to Dermhaus in four placements. One to go, and you'll get numbers after it, right here.</p>
+<p>Thank you, Alex. 113 people went from a Thursday email to Dermhaus, and every ad got sharper because you kept saying yes.</p>
+<p>If you want to run it back, spring is the window I'd pick: skin checks before the first beach weekend, in Dr. Richmond's voice. I'll hold dates whenever you're ready.</p>
 <p class="sig">Jimmy</p>
 </div></section>
 <footer><div class="wrap">
-<p>Nov. 19 figures pulled from Beehiiv on Nov. 25, 2026, six days after that issue. Earlier figures are as logged six days after each issue. Impressions are email opens plus page views of the issue and of every story that carried your card. Clicks are unique people, not taps. Every link carried a CHS Happenings tracking tag, so these visits show up in your own site stats too. Nothing here is modeled or estimated.</p>
+<p>Dec. 10 figures pulled from Beehiiv on Dec. 16, 2026, six days after that issue. Earlier figures are as logged six days after each issue. Our four-week average covers the eight issues from Nov. 12 through Dec. 7. Impressions are email opens plus page views of the issue and of every story that carried your card. Clicks are unique people, not taps. Every link carried a CHS Happenings tracking tag, so these visits show up in your own site and booking stats too. Nothing here is modeled or estimated.</p>
 </div></footer>
 </body></html>
