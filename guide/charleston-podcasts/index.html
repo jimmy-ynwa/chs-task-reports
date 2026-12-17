@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Charleston podcast map</title>
+<meta name="description" content="Charleston-area podcasts that book local founders and business people, checked show by show: hosts, publishing status, contacts and guest fit.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0b1430);--ink:light-dark(#111a33,#e9eefb);--navy:#183872;--deep:#0f2552;--lime:#CCED60;--mute:light-dark(#55607a,#a7b2cc);--line:light-dark(#dfe4ee,#22305a);--card:light-dark(#f4f6fb,#111d42)}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Archivo,Impact,sans-serif;font-stretch:72%;font-weight:800;letter-spacing:-.02em;line-height:1.05;margin:0;text-wrap:balance}
+a{color:inherit}
+.band{padding-block:clamp(28px,4vw,64px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+
+.hero{background:var(--navy);color:#fff}
+.top{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:clamp(20px,4vw,56px);align-items:end}
+.photo{display:block;width:100%;height:100%;max-height:420px;object-fit:cover;border-radius:4px;transform:rotate(1.2deg);box-shadow:0 0 0 6px var(--lime)}
+@media(max-width:760px){.top{grid-template-columns:minmax(0,1fr)}.photo{max-height:240px;transform:none}}
+.by{font-size:14px;color:#b9c6ea;margin:0 0 18px}
+.by b{color:var(--lime);font-weight:600}
+.hero h1{font-size:clamp(40px,6.4vw,76px);max-width:15ch}
+.lede{font-size:17px;max-width:64ch;margin:18px 0 0;color:#dbe4ff}
+.ladder{margin-top:clamp(24px,3vw,40px);border-top:3px solid var(--lime)}
+.rung{display:grid;grid-template-columns:minmax(0,16em) minmax(0,1fr) 3.2em;gap:14px;align-items:center;padding:11px 0;border-bottom:1px solid rgba(255,255,255,.12)}
+.rung .nm{font-weight:600;font-size:15px;line-height:1.25}
+.rung .nm small{display:block;font-weight:400;color:#b9c6ea;font-size:13px}
+.tag{display:inline-block;font-size:12px;font-weight:700;background:var(--lime);color:#0f2552;border-radius:2px;padding:1px 6px;margin-left:6px;vertical-align:1px}
+.track{height:22px;background:rgba(255,255,255,.08);border-radius:2px}
+.bar{height:100%;background:var(--lime);border-radius:2px;transform-origin:left;animation:grow .9s cubic-bezier(.2,.7,.2,1) both}
+.bar.dim{background:#8fa0c9}
+.score{font-family:Archivo,sans-serif;font-stretch:80%;font-weight:800;font-size:22px;text-align:right;white-space:nowrap}
+.key{display:flex;flex-wrap:wrap;gap:8px 22px;margin-top:14px;font-size:13px;color:#b9c6ea}
+@keyframes grow{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+@media(max-width:600px){.rung{grid-template-columns:minmax(0,1fr) 2.6em;row-gap:6px}.rung .track{grid-column:1 / -1;grid-row:2}}
+
+.how{background:var(--lime);color:#0f2552}
+.how h2{font-size:clamp(28px,3.4vw,40px)}
+.mgrid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;margin-top:22px}
+.mv{border-top:2px solid #0f2552;padding-top:12px}
+.mv b{display:block;font-family:Archivo,sans-serif;font-stretch:80%;font-size:21px;line-height:1.1;margin-bottom:6px}
+.mv p{margin:0;font-size:15px}
+@media(max-width:900px){.mgrid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:520px){.mgrid{grid-template-columns:minmax(0,1fr)}}
+
+.shows h2{font-size:clamp(30px,3.6vw,44px)}
+.sub{color:var(--mute);margin:8px 0 0;max-width:66ch}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;margin-top:26px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:22px 22px 18px;display:flex;flex-direction:column;gap:12px}
+.card.his{border:2px solid var(--navy)}
+.ch{display:flex;justify-content:space-between;gap:14px;align-items:flex-start}
+.card h3{font-size:27px}
+.fit{flex:none;background:var(--navy);color:var(--lime);font-family:Archivo,sans-serif;font-stretch:80%;font-weight:800;font-size:20px;padding:4px 10px;border-radius:3px;white-space:nowrap}
+.who{font-size:14px;color:var(--mute);margin:-6px 0 0}
+.card p{margin:0;font-size:15px}
+.lbl{font-weight:700;color:var(--ink)}
+.ang{border-left:3px solid var(--lime);padding-left:12px}
+.ct{margin-top:auto;border-top:1px solid var(--line);padding-top:12px;display:flex;flex-direction:column;gap:8px;font-size:14px}
+.row{display:flex;flex-wrap:wrap;align-items:center;gap:8px}
+.row code{font:500 14px/1.3 Inter,sans-serif;overflow-wrap:anywhere}
+.note{font-size:13px;color:var(--mute)}
+@media(max-width:760px){.grid{grid-template-columns:minmax(0,1fr)}}
+
+.skip{background:var(--deep);color:#e9eefb}
+.skip h2{font-size:clamp(28px,3.4vw,40px)}
+.skip .sub{color:#b9c6ea}
+.scroll{overflow-x:auto;margin-top:20px}
+table{width:100%;border-collapse:collapse;font-size:15px}
+th{text-align:left;font-weight:600;color:var(--lime);padding:10px 12px 10px 0;border-bottom:2px solid var(--lime)}
+td{padding:11px 12px 11px 0;border-bottom:1px solid rgba(255,255,255,.14);vertical-align:top}
+td:first-child{font-weight:600;white-space:nowrap}
+@media(max-width:600px){table{font-size:14px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid rgba(255,255,255,.14)}.stack td{border:0;padding:2px 0;white-space:normal}.stack td::before{content:attr(data-l);display:block;font-size:12px;color:var(--lime)}}
+
+.foot{font-size:13px;color:var(--mute)}
+.foot p{margin:0 0 8px;max-width:90ch}
+</style>
+</head>
+<body>
+
+<header class="band hero"><div class="wrap">
+  <div class="top">
+    <div>
+      <p class="by">Put together by <b>Jimmy Farrell</b>, CHS Happenings. Shared with Mike Compton, December 2026.</p>
+      <h1>The Charleston podcast map</h1>
+      <p class="lede">Every Charleston-area show I could find that books local founders and business people, checked one by one: who hosts it, whether it's still publishing, how to reach it, and how well it fits a guest like me. Ten made the cut. Eight more are listed at the bottom with the reason they didn't.</p>
+    </div>
+    <img class="photo" src="../rainbow-row.jpg" alt="Rainbow Row on East Bay Street, Charleston" width="900" height="506">
+  </div>
+  <div class="ladder" id="ladder" aria-label="Guest fit by show"></div>
+  <div class="key"><span>Fit out of 10: how well my story (career pivot, local media, Charleston restaurants and events) matches each show's guests</span></div>
+</div></header>
+
+<section class="band how"><div class="wrap">
+  <h2>How I built it</h2>
+  <div class="mgrid">
+    <div class="mv"><b>Cast a wide net</b><p>Apple, Spotify, iHeart, Buzzsprout, the City Paper's podcast roundup, Lowcountry Local First's member directory and the shows' own guest lists, which point to other shows.</p></div>
+    <div class="mv"><b>Check it's alive</b><p>Pulled each show's latest episode date. Anything quiet for a year or more went to the skip list, however good it once was.</p></div>
+    <div class="mv"><b>Score the fit</b><p>Read recent guest lineups and scored each show on how closely its guests look like me, then wrote the one angle I'd pitch.</p></div>
+    <div class="mv"><b>Find the real door</b><p>Only contacts each show or its parent organization publishes. Where there's no public email, the card says so and names the best route in.</p></div>
+  </div>
+</div></section>
+
+<section class="band shows"><div class="wrap">
+  <h2>The ten shows</h2>
+  <p class="sub">All ten recorded in 2026 and book local guests. Your three are outlined in navy.</p>
+  <div class="grid" id="grid"></div>
+</div></section>
+
+<section class="band skip"><div class="wrap">
+  <h2>Eight I checked and passed on</h2>
+  <p class="sub">Most are off the air or serve a different audience.</p>
+  <div class="scroll"><table class="stack"><thead><tr><th>Show</th><th>Why I passed</th></tr></thead><tbody id="skips"></tbody></table></div>
+</div></section>
+
+<footer class="band foot"><div class="wrap">
+  <p>Sources: each show's pages on Apple Podcasts, Buzzsprout, iHeart and Podbean; charlestondigital.com; Charleston City Paper's February 2026 podcast list; Lowcountry Local First member directory; femininefounder.com; snackinyakkin.com. Checked December 2026.</p>
+  <p>Jimmy Farrell · CHS Happenings · <a href="mailto:jimmy@chshappenings.com">jimmy@chshappenings.com</a> · <a href="https://www.chshappenings.com">chshappenings.com</a></p>
+</div></footer>
+
+<script>
+{
+const shows=[
+ {n:"Lowcountry Revolutionaries",h:"Bill Billotte, the Podfather, for the Chucktown Startups community",s:"Weekly",f:10,
+  why:"Built for founder stories: Charleston entrepreneurs on the wins, the flops and the lessons. Recent guests run real estate tech, collectibles, law and wellness businesses.",
+  ang:"31 years of commercial real estate to a 12,000+ subscriber local media business run by one person.",
+  c:[["LinkedIn","linkedin.com/in/william-billotte-185a686"],["Text line","buzzsprout.com/2512710/fan_mail/new"]],
+  note:"Audio only, 15 to 20 minutes, recorded over Teams."},
+ {n:"The Charleston Marketing Podcast",his:1,h:"Charleston AMA: Mike Compton, Stephanie Barrow, Rachel Backal, Tom Keppeler",s:"Every week or two",f:9,
+  why:"Local marketing stories from Charleston operators, with a soft spot for local media and the people behind Charleston brands.",
+  ang:"How a free newsletter built an audience it owns, and what local brands actually get from email.",
+  c:[["Mike Compton","mike@gorumbo.com"],["Show text line","buzzsprout.com/2203107/fan_mail/new"],["Stephanie Barrow","linkedin.com/in/stephbarrow"]],
+  note:"The general AMA inbox only accepts mail from members, so outsiders should use the text line or LinkedIn."},
+ {n:"CDC Tech Life",h:"Rich Conte, for the Charleston Digital Corridor",s:"Ep 76, Nov 2026",f:8,
+  why:"Charleston tech founders and operators. Recent guests run AI startups and consultancies.",
+  ang:"The systems and workflows that let one person run a 12,000+ subscriber newsletter.",
+  c:[["Email","info@charlestondigital.com"],["Phone","843.972.7666"],["Suggest a guest","charlestondigital.com/about/contact"]],
+  note:"They book through suggestions sent to the contact page."},
+ {n:"Shrimp City Report",h:"Devin Dukes Sr. and D.J. Dukes, father and son, Charleston natives",s:"Active",f:8,
+  why:"Lowcountry leisure and entertainment, often recorded live around town at The Refinery or Paradiso. Guests have included City Paper publisher Andy Brack.",
+  ang:"What's opening and closing that people haven't heard about yet, and the reader events behind the newsletter.",
+  c:[["Email","shrimpcityreport@gmail.com"],["Phone","843.813.3129"],["YouTube","youtube.com/@TheShrimpCityReport"]],
+  note:"City Paper Best Local Podcast finalist, 2025. Devin also curates the City Paper's podcast roundup."},
+ {n:"Building Business",his:1,h:"Mount Pleasant Chamber of Commerce: Kathi Herrmann hosts, Mike Compton co-hosts",s:"Nov 3, 2026",f:8,
+  why:"Mount Pleasant business owners and how they grow, plus updates on the town's economic development.",
+  ang:"A Mount Pleasant founder building a digital media business that runs from anywhere.",
+  c:[["Mike Compton","mike@gorumbo.com"],["Show page","buzzsprout.com/2334099"]],
+  note:"No guest email is published, so the route is through the hosts."},
+ {n:"Silicon Harbor Hot Take",his:1,h:"Stanfield Gray, founder of Dig South and Charleston Tech Week",s:"Runs in the marketing podcast feed",f:7,
+  why:"Short takes on Charleston's tech and startup scene, produced by RMBO.",
+  ang:"Lean, location-independent digital businesses built from Charleston.",
+  c:[["LinkedIn","linkedin.com/in/stanfieldgray"],["Site","digsouth.com"]],
+  note:"Shares a feed and a producer with the Charleston Marketing Podcast."},
+ {n:"Snackin' & Yakkin'",h:"BIG Ben Kennedy, comedian, recorded in West Ashley",s:"Weekly, Ep 81 Dec 7, 2026",f:6,
+  why:"Hour-long, funny conversations with the people behind Charleston's food, comedy and creative scene. Every guest brings a snack.",
+  ang:"Seating strangers at Charleston restaurants every month, with a snack from a local spot.",
+  c:[["Producer email","producer@snackyakkstudios.com"],["Site","snackinyakkin.com"],["Instagram","instagram.com/snackinyakkin"]],
+  note:"Leans more comedy than business."},
+ {n:"Mount Pleasant Podcast",h:"Brian Cleary, for Mount Pleasant Magazine",s:"Active",f:5,
+  why:"Mount Pleasant people and events. Most episodes preview an event or profile a local business.",
+  ang:"Upcoming reader events and the CHS Happenings Dinner Club.",
+  c:[["Phone","843.881.1481"],["Contact form","mountpleasantmagazine.com/contact"],["Brian Cleary","linkedin.com/in/brian-cleary-radio"]],
+  note:"Brian also engineers the Charleston Marketing Podcast."},
+ {n:"Listen LowCo",h:"Matt Holmes and Patrick Malone, 221B Studios, Bluffton",s:"Launched 2026",f:5,
+  why:"Storytelling interviews with Lowcountry small business owners. A new show still building its guest list.",
+  ang:"Leaving a 31-year career and starting a media business.",
+  c:[["Apple Podcasts","podcasts.apple.com/us/podcast/listen-lowco/id1886571425"]],
+  note:"No public email; the route is 221B Studios or the show's socials."},
+ {n:"The Caroline Pennington Show",h:"Caroline Pennington, Beaufort",s:"Active",f:5,
+  why:"Personal brand and digital marketing for entrepreneurs, recorded at the Beaufort Digital Corridor studio.",
+  ang:"LinkedIn plus a newsletter as the engine for a solo business.",
+  c:[["Email","hello@femininefounder.com"],["Instagram","instagram.com/cpennington55"]],
+  note:"Leans toward women founders. She asks guests to engage with the show before pitching."}
+];
+const skips=[
+ ["Charleston Women Podcast","Profiles women business owners, usually tied to Charleston Women magazine features. A different audience."],
+ ["Holy City Sinner Radio","Mostly news roundups with the occasional interview. The latest episode I found is from Oct 2025."],
+ ["Small Talks, Big Ideas","Lowcountry Local First's show. No new episodes since 2024."],
+ ["Meeting Charleston","No new episodes since 2020."],
+ ["Best for Business","Arts and creatives show, quiet since 2020."],
+ ["Let's Talk with Carolyn Murray","WCBD News 2. The latest episode I found is from Nov 2024."],
+ ["Talking Charleston","The mayor's monthly show. Guests are City Council members."],
+ ["Retire Y'all Charleston, Between Two Brokers","Retirement planning and real estate audiences."]
+];
+const esc=t=>String(t).replace(/[&<>"']/g,m=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[m]));
+const link=v=>/@/.test(v)&&!/\//.test(v)?"mailto:"+v:/^\d/.test(v)?"tel:"+v.replace(/\D/g,""):"https://"+v;
+document.getElementById("ladder").innerHTML=shows.map(s=>`<div class="rung"><div class="nm">${esc(s.n)}${s.his?'<span class="tag">Yours</span>':''}<small>${esc(s.s)}</small></div><div class="track"><div class="bar${s.f<7?" dim":""}" style="width:${s.f*10}%"></div></div><div class="score">${s.f}</div></div>`).join("");
+document.getElementById("grid").innerHTML=shows.map(s=>`<article class="card${s.his?" his":""}"><div class="ch"><h3>${esc(s.n)}${s.his?'<span class="tag">Yours</span>':''}</h3><span class="fit">${s.f}/10</span></div><p class="who">${esc(s.h)}</p><p>${esc(s.why)}</p><p class="ang"><span class="lbl">My angle: </span>${esc(s.ang)}</p><div class="ct">${s.c.map(c=>`<div class="row"><span class="lbl">${esc(c[0])}</span><a href="${esc(link(c[1]))}"><code>${esc(c[1])}</code></a></div>`).join("")}<span class="note">${esc(s.note)}</span></div></article>`).join("");
+document.getElementById("skips").innerHTML=skips.map(r=>`<tr><td data-l="Show">${esc(r[0])}</td><td data-l="Why I passed">${esc(r[1])}</td></tr>`).join("");
+}
+</script>
+</body>
+</html>
