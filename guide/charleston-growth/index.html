@@ -33,31 +33,32 @@ a{color:inherit}
 .hero h1{font-size:clamp(44px,7.4vw,92px);max-width:11ch}
 .hero h1 span{display:block;color:var(--lime)}
 .lede{font-size:17px;max-width:58ch;margin:20px 0 0;color:#dbe4ff}
-.figs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;margin-top:clamp(28px,4vw,48px);border-top:3px solid var(--lime)}
-.fig{padding:18px 18px 4px 0}
-.fig+.fig{padding-left:18px;border-left:1px solid rgba(255,255,255,.16)}
-.fig b{display:block;font-family:Archivo,sans-serif;font-stretch:78%;font-weight:800;font-size:clamp(44px,6vw,76px);line-height:1;color:#fff}
-.fig span{display:block;font-size:15px;color:#dbe4ff;margin-top:6px}
-.fig small{display:block;font-size:13px;color:#9fb0da;margin-top:4px}
-.stamp{margin-top:18px}
+.figs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0;margin-top:clamp(28px,4vw,48px);border-top:3px solid var(--lime)}
+.fig{padding:20px 24px 6px 0;display:flex;flex-direction:column;align-items:flex-start;gap:6px}
+.fig+.fig{padding-left:24px;border-left:1px solid rgba(255,255,255,.16)}
+.fig b{display:block;font-family:Archivo,sans-serif;font-stretch:78%;font-weight:800;font-size:clamp(44px,6.4vw,84px);line-height:1;color:#fff}
+.fig+.fig b{color:var(--lime)}
+.fig span{display:block;font-size:16px;color:#dbe4ff;max-width:34ch}
+.fig small{display:block;font-size:14px;color:#9fb0da}
+.fig .when{margin-top:6px;color:#0f2552;font-size:12.5px;max-width:none}
+.gap{margin:18px 0 0;font-size:14px;color:#b9c6ea;max-width:80ch}
 @media(max-width:820px){.top{grid-template-columns:minmax(0,1fr)}.photo{max-height:240px;transform:none}}
-@media(max-width:620px){.figs{grid-template-columns:minmax(0,1fr)}.fig,.fig+.fig{padding:16px 0 12px;border-left:0;border-bottom:1px solid rgba(255,255,255,.16)}}
+@media(max-width:620px){.figs{grid-template-columns:minmax(0,1fr)}.fig,.fig+.fig{padding:18px 0 16px;border-left:0;border-bottom:1px solid rgba(255,255,255,.16)}}
 </style>
 <header class="band hero"><div class="wrap">
   <div class="top">
     <div>
-      <p class="by"><b>CHS Happenings</b> · Research by Jimmy Farrell · December 2026</p>
-      <h1>More than 90 new neighbors <span>every day</span></h1>
-      <p class="lede">How many people move to the Charleston region from other states, and where they come from. The region here means Berkeley, Charleston and Dorchester counties. Every number on this page is tagged with the time frame it covers, because the sources don't all measure the same year.</p>
+      <p class="by"><b>CHS Happenings</b> · Compiled by Jimmy Farrell · December 2026</p>
+      <h1>About 90 arrive a day. <span>The net gain is about 27.</span></h1>
+      <p class="lede">How fast the Charleston region is really growing, and where the newcomers come from. The region here means Berkeley, Charleston and Dorchester counties. Every number on this page is tagged with the time frame it covers, because the sources don't all measure the same year.</p>
     </div>
     <img class="photo" src="../rainbow-row.jpg" alt="Rainbow Row on East Bay Street, Charleston" width="900" height="506">
   </div>
   <div class="figs">
-    <div class="fig"><b>33,555</b><span>people moved in from another state</span><small>Over one full year</small></div>
-    <div class="fig"><b>~92</b><span>a day</span><small>33,555 ÷ 365</small></div>
-    <div class="fig"><b>~2,800</b><span>a month</span><small>33,555 ÷ 12</small></div>
+    <div class="fig"><b>~92 a day</b><span>moved in from another state</span><small>33,555 in one year, about 2,800 a month</small><span class="when">IRS · moves between the 2023 and 2024 tax-filing seasons</span></div>
+    <div class="fig"><b>~27 a day</b><span>net gain from the rest of the U.S., after subtracting everyone who moved away</span><small>9,911 in one year, about 830 a month</small><span class="when">Census · July 1, 2024 – June 30, 2025</span></div>
   </div>
-  <p class="stamp"><span class="when">Time frame: IRS 2023–24 data · moves between the 2023 and 2024 tax-filing seasons</span></p>
+  <p class="gap">These are different years and different measures. The first counts arrivals from other states. The second is arrivals minus departures, and it also counts moves from elsewhere in South Carolina.</p>
 </div></header>
 
 <style>
@@ -69,11 +70,11 @@ a{color:inherit}
 @media(max-width:700px){.say .wrap{grid-template-columns:minmax(0,1fr)}}
 </style>
 <section class="band say"><div class="wrap">
-  <h2>Say it in one line</h2>
+  <h2>The short version</h2>
   <div>
-    <blockquote>"About 90 people move to the Charleston area from another state every day. That's roughly 2,800 a month. The most come from Florida and North Carolina, and New York is the biggest single metro feeding us."</blockquote>
-    <blockquote style="margin-top:18px">"And for the year ending this past July, South Carolina was the second-fastest-growing state in the country."</blockquote>
-    <p>The first quote uses the IRS 2023–24 data. The second uses the Census Bureau's July 2025 to July 2026 estimates, released December 17, 2026.</p>
+    <blockquote>About 90 people a day move to the Charleston region from another state, most often from Florida and North Carolina. Once you subtract the people who leave, the net gain is about 27 a day, and that gain has shrunk three years in a row.</blockquote>
+    <blockquote style="margin-top:18px">South Carolina as a whole is still booming. It was the second-fastest-growing state in the country for the year ending July 2026.</blockquote>
+    <p>The 90 a day is from IRS data for moves between the 2023 and 2024 tax-filing seasons. The 27 a day is from Census Bureau county estimates for July 2024 to June 2025. The state ranking is from Census Bureau estimates for July 2025 to July 2026, released December 17, 2026.</p>
   </div>
 </div></section>
 
@@ -135,7 +136,7 @@ a{color:inherit}
 </style>
 <section class="band tl"><div class="wrap">
   <h2>Every source on one timeline</h2>
-  <p class="sub">These reports don't cover the same year. The headline numbers and the states and metros come from the IRS 2023–24 row, the newest data that shows where people came from. The Census and U-Haul rows are newer, but they measure different things.</p>
+  <p class="sub">These reports don't cover the same year. The 90 a day and the states and metros come from the IRS 2023–24 row, the newest data that shows where people came from. The 27 a day comes from the Census county row. The other rows are newer, but they measure different things.</p>
   <div class="axis"><div></div><div class="ticks" id="ticks"></div></div>
   <div id="lanes"></div>
 </div></section>
@@ -164,15 +165,15 @@ a{color:inherit}
 </style>
 <section class="band big"><div class="wrap">
   <h2>The newest numbers</h2>
-  <p class="sub">These are newer than the IRS year, but none of them shows where people came from. They count different things, so don't put them side by side with the 33,555.</p>
+  <p class="sub">These are newer than the IRS year, but none of them shows where people came from.</p>
   <div class="cards three">
     <div class="card">
       <span class="when">July 1, 2024 – June 30, 2025</span>
-      <div class="n">+9,911</div>
-      <h3>Net new residents from elsewhere in the U.S.</h3>
-      <p>That's people who moved into the Charleston region from another county, minus people who moved out, about 27 a day. The region grew by 15,175 people to 889,263.</p>
-      <div class="cty"><div><span>Berkeley</span><b>+6,830</b></div><div><span>Dorchester</span><b>+2,906</b></div><div><span>Charleston</span><b>+175</b></div></div>
-      <p>The net gain has slowed for three years: 13,475, then 10,740, then 9,911.</p>
+      <div class="n">69%</div>
+      <h3>Most of the net gain went to Berkeley County</h3>
+      <p>Of the region's net gain of 9,911 people from elsewhere in the U.S., here's where they landed. Including births and international moves, the region grew by 15,175 people to 889,263.</p>
+      <div class="cty"><div><span>Berkeley</span><b>+6,830</b></div><div><span>Dorchester</span><b>+2,906</b></div><div><span>Charleston County, including Mount Pleasant and the peninsula</span><b>+175</b></div></div>
+      <p>The region's net gain has slowed for three years in a row: 13,475, then 10,740, then 9,911.</p>
       <p class="fine">Newest Charleston-specific count. Source: U.S. Census Bureau county population estimates, released March 2026.</p>
     </div>
     <div class="card">
@@ -191,7 +192,7 @@ a{color:inherit}
     </div>
   </div>
   <div class="why">
-    <div><b>Why +9,911 is so much smaller than 33,555</b><p>The IRS figure counts everyone who arrived from another state. The Census figure is a net: it subtracts everyone who left, and it also counts moves from other South Carolina counties.</p></div>
+    <div><b>Why 27 a day is so much smaller than 90</b><p>The IRS figure counts everyone who arrived from another state. The Census figure is a net: it subtracts everyone who left, and it also counts moves from other South Carolina counties. They also cover different years.</p></div>
     <div><b>What isn't out yet</b><p>The IRS 2024–25 data, the next look at where people came from, will likely arrive in late 2027. County estimates through July 2026 usually come out in the spring.</p></div>
   </div>
 </div></section>
@@ -206,11 +207,11 @@ a{color:inherit}
 @media(max-width:820px){.fpg{grid-template-columns:minmax(0,1fr)}}
 </style>
 <section class="band fp"><div class="wrap">
-  <h2>Read this before you quote it</h2>
+  <h2>How to read these numbers</h2>
   <div class="fpg">
-    <div><b>The total is complete</b><p>33,555 counts everyone in the IRS data who moved in from another state, so the daily and monthly math holds.</p></div>
-    <div><b>The state and metro counts run low</b><p>The IRS hides any county that sent fewer than 20 households, so only about 44% of movers can be traced to a specific place. The rankings still hold.</p></div>
-    <div><b>It's a pattern, not a spike</b><p>The year before, 2022–23, came out almost the same.</p></div>
+    <div><b>The totals are complete</b><p>The 33,555 arrivals and the 9,911 net gain each cover everyone in their data, so the daily and monthly figures hold.</p></div>
+    <div><b>The state and metro counts run low</b><p>The IRS hides any county that sent fewer than 20 households, so only about 44% of arrivals can be traced to a specific place. The rankings still hold.</p></div>
+    <div><b>Arrivals are steady</b><p>The IRS year before, 2022–23, showed almost the same number of arrivals from other states, so 90 a day isn't a one-year spike.</p></div>
   </div>
 </div></section>
 
@@ -229,14 +230,14 @@ a{color:inherit}
   <h2>Sources</h2>
   <ol>
     <li><b><a href="https://www.irs.gov/statistics/soi-tax-stats-migration-data-2023-2024">IRS Statistics of Income: Migration data, 2023–2024</a></b><span>Released November 2026. Compares the address on each tax return filed in 2023 with the address on the same filer's 2024 return. The Berkeley, Charleston and Dorchester county rows were pulled from the county inflow file. This link opens a page of spreadsheets, not a written report. Used for: the 33,555 total, the daily and monthly figures, the states and the metros.</span></li>
-    <li><b><a href="https://www2.census.gov/programs-surveys/popest/datasets/2020-2025/counties/totals/">U.S. Census Bureau: County population estimates, Vintage 2025</a></b><span>Released March 2026. Covers July 1, 2024 to June 30, 2025, plus earlier years. The Berkeley, Charleston and Dorchester rows were pulled from the county data file. Used for: the region's net domestic migration, population change and the three-year trend.</span></li>
+    <li><b><a href="https://www2.census.gov/programs-surveys/popest/datasets/2020-2025/counties/totals/">U.S. Census Bureau: County population estimates, Vintage 2025</a></b><span>Released March 2026. Covers July 1, 2024 to June 30, 2025, plus earlier years. The Berkeley, Charleston and Dorchester rows were pulled from the county data file. Used for: the 27 a day, the region's net domestic migration, population change, the county split and the three-year trend.</span></li>
     <li><b><a href="https://www.census.gov/newsroom/press-releases/2026/net-international-migration-historic-low.html">U.S. Census Bureau: Nation's net international migration hits historic low</a></b><span>Released December 17, 2026, with the state data file. Covers July 1, 2025 to June 30, 2026. Used for: South Carolina's growth rate, rank and net domestic migration.</span></li>
     <li><b><a href="https://www.uhaul.com/Articles/About/2026-U-Haul-Midyear-Migration-Trends-NATIONAL-REPORT-41817/">U-Haul: 2026 Midyear Migration Trends national report</a></b><span>Released July 29, 2026. Covers U-Haul customer moves from July 2025 through June 2026. Used for: Charleston's Gen X and Boomer rankings.</span></li>
   </ol>
 </div></section>
 
 <footer class="band foot"><div class="wrap">
-  <p>Daily and monthly figures are simple division of the IRS one-year total. Metro areas group neighboring counties (for example, New York includes nearby New Jersey counties). Checked December 2026.</p>
+  <p>Daily and monthly figures are simple division of each one-year total. Metro areas group neighboring counties (for example, New York includes nearby New Jersey counties). Checked December 2026.</p>
   <p>Jimmy Farrell · CHS Happenings · jimmy@chshappenings.com · <a href="https://www.chshappenings.com">chshappenings.com</a></p>
 </div></footer>
 
@@ -252,8 +253,8 @@ const pct=m=>(m/60*100).toFixed(2);
 document.getElementById('ticks').innerHTML=[2022,2023,2024,2025,2026].map((y,i)=>`<span style="left:${pct(i*12+6)}%">${y}</span>`).join('');
 const lanes=[
  {n:"IRS 2022–23",s:"Prior year, for comparison",a:3,b:15,lab:"2022–23 filings",d:"Between the 2022 and 2023 tax-filing seasons",dim:1},
- {n:"IRS 2023–24",s:"Headline numbers, states, metros",a:15,b:27,lab:"2023–24 filings",d:"Between the 2023 and 2024 tax-filing seasons"},
- {n:"Census county estimates",s:"Charleston region, net",a:30,b:42,lab:"Jul 2024 – Jun 2025",d:"July 1, 2024 – June 30, 2025"},
+ {n:"IRS 2023–24",s:"90 a day, states, metros",a:15,b:27,lab:"2023–24 filings",d:"Between the 2023 and 2024 tax-filing seasons"},
+ {n:"Census county estimates",s:"27 a day net, county split",a:30,b:42,lab:"Jul 2024 – Jun 2025",d:"July 1, 2024 – June 30, 2025"},
  {n:"Census state estimates",s:"South Carolina, released Dec 17",a:42,b:54,lab:"Jul 2025 – Jun 2026",d:"July 1, 2025 – June 30, 2026"},
  {n:"U-Haul midyear report",s:"Gen X and Boomer rankings",a:42,b:54,lab:"Jul 2025 – Jun 2026",d:"July 2025 – June 2026"}];
 document.getElementById('lanes').innerHTML=lanes.map(l=>`<div class="lane"><div class="nm">${l.n}<small>${l.s}</small><span class="dates">${l.d}</span></div><div class="rail"><div class="span${l.dim?' dim':''}" style="left:${pct(l.a)}%;width:${pct(l.b-l.a)}%">${l.lab}</div></div></div>`).join('');
