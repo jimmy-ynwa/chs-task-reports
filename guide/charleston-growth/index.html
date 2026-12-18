@@ -72,7 +72,8 @@ a{color:inherit}
   <h2>Say it in one line</h2>
   <div>
     <blockquote>"About 90 people move to the Charleston area from another state every day. That's roughly 2,800 a month. The most come from Florida and North Carolina, and New York is the biggest single metro feeding us."</blockquote>
-    <p>Every figure in that line comes from the IRS 2023–24 data.</p>
+    <blockquote style="margin-top:18px">"And for the year ending this past July, South Carolina was the second-fastest-growing state in the country."</blockquote>
+    <p>The first quote uses the IRS 2023–24 data. The second uses the Census Bureau's July 2025 to July 2026 estimates, released December 17, 2026.</p>
   </div>
 </div></section>
 
@@ -133,8 +134,8 @@ a{color:inherit}
 @media(max-width:700px){.axis{grid-template-columns:minmax(0,1fr)}.axis>div:first-child{display:none}.lane{grid-template-columns:minmax(0,1fr);gap:8px}.span{font-size:0}.lane .dates{display:block;font-size:13px;color:var(--lime)}}
 </style>
 <section class="band tl"><div class="wrap">
-  <h2>Four sources, four different time frames</h2>
-  <p class="sub">These reports don't cover the same year. The headline numbers above come from the IRS 2023–24 row. The statewide and U-Haul figures below are newer, but they measure different things.</p>
+  <h2>Every source on one timeline</h2>
+  <p class="sub">These reports don't cover the same year. The headline numbers and the states and metros come from the IRS 2023–24 row, the newest data that shows where people came from. The Census and U-Haul rows are newer, but they measure different things.</p>
   <div class="axis"><div></div><div class="ticks" id="ticks"></div></div>
   <div id="lanes"></div>
 </div></section>
@@ -147,20 +148,39 @@ a{color:inherit}
 .card h3{font-size:24px}
 .card p{margin:0;font-size:15px}
 .card .fine{font-size:14px;color:var(--mute);border-top:1px solid var(--line);padding-top:12px;margin-top:auto}
+.cards.three{grid-template-columns:repeat(3,minmax(0,1fr))}
+.cards.three .n{font-size:clamp(38px,3.6vw,52px);white-space:nowrap}
+.cty{display:grid;gap:4px;font-size:14px}
+.cty div{display:flex;justify-content:space-between;gap:10px;border-bottom:1px dashed var(--line);padding:3px 0}
+.why{margin-top:26px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.why div{border-left:3px solid var(--lime);padding-left:14px}
+.why b{display:block;margin-bottom:4px}
+.why p{margin:0;font-size:15px;color:var(--mute)}
+@media(max-width:1000px){.cards.three{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:760px){.why{grid-template-columns:minmax(0,1fr)}}
 @media(prefers-color-scheme:dark){.card .n{color:var(--lime)}}
 :root[data-theme=dark] .card .n{color:var(--lime)}:root[data-theme=light] .card .n{color:var(--navy)}
 @media(max-width:760px){.cards{grid-template-columns:minmax(0,1fr)}}
 </style>
 <section class="band big"><div class="wrap">
-  <h2>The bigger picture</h2>
-  <p class="sub">Two newer reports that back up the trend. Neither one counts Charleston movers directly, so don't mix their numbers with the IRS figures.</p>
-  <div class="cards">
+  <h2>The newest numbers</h2>
+  <p class="sub">These are newer than the IRS year, but none of them shows where people came from. They count different things, so don't put them side by side with the 33,555.</p>
+  <div class="cards three">
     <div class="card">
-      <span class="when">July 1, 2024 – July 1, 2025</span>
-      <div class="n">No. 1</div>
-      <h3>South Carolina was the fastest-growing state</h3>
-      <p>The state grew 1.5% in one year, adding nearly 80,000 people. A net 66,622 of them moved in from other states, more than any other source of growth.</p>
-      <p class="fine">Statewide figure, not Charleston. Source: U.S. Census Bureau estimates, reported by the SC Department of Employment and Workforce in February 2026.</p>
+      <span class="when">July 1, 2024 – June 30, 2025</span>
+      <div class="n">+9,911</div>
+      <h3>Net new residents from elsewhere in the U.S.</h3>
+      <p>That's people who moved into the Charleston region from another county, minus people who moved out, about 27 a day. The region grew by 15,175 people to 889,263.</p>
+      <div class="cty"><div><span>Berkeley</span><b>+6,830</b></div><div><span>Dorchester</span><b>+2,906</b></div><div><span>Charleston</span><b>+175</b></div></div>
+      <p>The net gain has slowed for three years: 13,475, then 10,740, then 9,911.</p>
+      <p class="fine">Newest Charleston-specific count. Source: U.S. Census Bureau county population estimates, released March 2026.</p>
+    </div>
+    <div class="card">
+      <span class="when">July 1, 2025 – June 30, 2026</span>
+      <div class="n">No. 2</div>
+      <h3>South Carolina was the second-fastest-growing state</h3>
+      <p>The state grew 1.13%, adding 62,995 people, behind only Idaho. A net 63,420 moved in from other states, fourth most after North Carolina, Texas and Florida. International migration was slightly negative.</p>
+      <p class="fine">Statewide figure, not Charleston. Source: U.S. Census Bureau state population estimates, released December 17, 2026.</p>
     </div>
     <div class="card">
       <span class="when">July 2025 – June 2026</span>
@@ -169,6 +189,10 @@ a{color:inherit}
       <p>Charleston was No. 2 in the country for net gain of Gen X movers and No. 4 for Boomers. It didn't make the top 10 for Millennials or Gen Z.</p>
       <p class="fine">Counts U-Haul's own customers only, not every mover. Source: U-Haul 2026 Midyear Migration Trends report, released July 29, 2026.</p>
     </div>
+  </div>
+  <div class="why">
+    <div><b>Why +9,911 is so much smaller than 33,555</b><p>The IRS figure counts everyone who arrived from another state. The Census figure is a net: it subtracts everyone who left, and it also counts moves from other South Carolina counties.</p></div>
+    <div><b>What isn't out yet</b><p>The IRS 2024–25 data, the next look at where people came from, will likely arrive in late 2027. County estimates through July 2026 usually come out in the spring.</p></div>
   </div>
 </div></section>
 
@@ -205,7 +229,8 @@ a{color:inherit}
   <h2>Sources</h2>
   <ol>
     <li><b><a href="https://www.irs.gov/statistics/soi-tax-stats-migration-data-2023-2024">IRS Statistics of Income: Migration data, 2023–2024</a></b><span>Released November 2026. Compares the address on each tax return filed in 2023 with the address on the same filer's 2024 return. The Berkeley, Charleston and Dorchester county rows were pulled from the county inflow file. This link opens a page of spreadsheets, not a written report. Used for: the 33,555 total, the daily and monthly figures, the states and the metros.</span></li>
-    <li><b><a href="https://www.dew.sc.gov/index.php/labor-market-information-blog/2026-02/south-carolina-records-fastest-population-growth-country">SC Department of Employment and Workforce: South Carolina records fastest population growth in the country</a></b><span>February 2026, based on U.S. Census Bureau estimates. Covers July 1, 2024 to July 1, 2025. Used for: South Carolina's growth rank and net domestic migration.</span></li>
+    <li><b><a href="https://www2.census.gov/programs-surveys/popest/datasets/2020-2025/counties/totals/">U.S. Census Bureau: County population estimates, Vintage 2025</a></b><span>Released March 2026. Covers July 1, 2024 to June 30, 2025, plus earlier years. The Berkeley, Charleston and Dorchester rows were pulled from the county data file. Used for: the region's net domestic migration, population change and the three-year trend.</span></li>
+    <li><b><a href="https://www.census.gov/newsroom/press-releases/2026/net-international-migration-historic-low.html">U.S. Census Bureau: Nation's net international migration hits historic low</a></b><span>Released December 17, 2026, with the state data file. Covers July 1, 2025 to June 30, 2026. Used for: South Carolina's growth rate, rank and net domestic migration.</span></li>
     <li><b><a href="https://www.uhaul.com/Articles/About/2026-U-Haul-Midyear-Migration-Trends-NATIONAL-REPORT-41817/">U-Haul: 2026 Midyear Migration Trends national report</a></b><span>Released July 29, 2026. Covers U-Haul customer moves from July 2025 through June 2026. Used for: Charleston's Gen X and Boomer rankings.</span></li>
   </ol>
 </div></section>
@@ -228,7 +253,8 @@ document.getElementById('ticks').innerHTML=[2022,2023,2024,2025,2026].map((y,i)=
 const lanes=[
  {n:"IRS 2022–23",s:"Prior year, for comparison",a:3,b:15,lab:"2022–23 filings",d:"Between the 2022 and 2023 tax-filing seasons",dim:1},
  {n:"IRS 2023–24",s:"Headline numbers, states, metros",a:15,b:27,lab:"2023–24 filings",d:"Between the 2023 and 2024 tax-filing seasons"},
- {n:"Census, via SC DEW",s:"South Carolina, statewide",a:30,b:42,lab:"Jul 2024 – Jul 2025",d:"July 1, 2024 – July 1, 2025"},
+ {n:"Census county estimates",s:"Charleston region, net",a:30,b:42,lab:"Jul 2024 – Jun 2025",d:"July 1, 2024 – June 30, 2025"},
+ {n:"Census state estimates",s:"South Carolina, released Dec 17",a:42,b:54,lab:"Jul 2025 – Jun 2026",d:"July 1, 2025 – June 30, 2026"},
  {n:"U-Haul midyear report",s:"Gen X and Boomer rankings",a:42,b:54,lab:"Jul 2025 – Jun 2026",d:"July 2025 – June 2026"}];
 document.getElementById('lanes').innerHTML=lanes.map(l=>`<div class="lane"><div class="nm">${l.n}<small>${l.s}</small><span class="dates">${l.d}</span></div><div class="rail"><div class="span${l.dim?' dim':''}" style="left:${pct(l.a)}%;width:${pct(l.b-l.a)}%">${l.lab}</div></div></div>`).join('');
 }
