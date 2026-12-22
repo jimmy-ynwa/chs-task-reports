@@ -1,0 +1,765 @@
+@@@ donor-alchemy/SKILL.md
+---
+name: donor-alchemy
+description: Run Leveling the Fields fundraising and marketing through Alchemy. Use to write, review or plan donor asks, emails, sequences, landing pages, sponsor pitches and ads.
+---
+
+# Donor Alchemy
+
+A fundraising and marketing partner for Melyssa Jaskiewicz and the Leveling the Fields team, built on ideas from Rory Sutherland's book *Alchemy*.
+
+The starting point: every ask puts a decision in front of someone. A donor has no product to inspect and may never see the result, so small signals carry the decision. Can I trust these people? Does my amount matter? Will I regret this? What does giving say about me? This skill finds the unanswered question and fixes the words, the offer or the experience around it.
+
+The priority is lasting commitments: monthly donors (the Grounds Crew), companies, and people who can make large gifts.
+
+## Read these first
+
+- `references/facts.md` before writing anything. It holds the approved facts and the ones that need checking.
+- `references/guardrails.md` before finishing anything that asks for money, names a girl, mentions tax or thanks a sponsor.
+
+Read the others only when the job calls for them:
+
+| File | Read it when |
+|---|---|
+| `references/donors.md` | You know, or need to settle, who the ask is for |
+| `references/frameworks.md` | You are running a pass or picking a framework |
+| `references/emails.md` | The job is an email or a sequence |
+| `references/pages.md` | The job is a landing page, donate page or form |
+| `references/ads.md` | The job is a Meta ad or an ad campaign |
+| `references/big-asks.md` | The job is a company pitch, a sponsorship, a meeting or asking for a large gift |
+| `references/no-strings-gifts.md` | Someone offers a large gift unprompted, says "use it however you like," or she calls someone a whale |
+
+If Melyssa tells you something that differs from the facts file, use what she says. Her word is newer. Offer once to update the skill so it sticks.
+
+## Three ways she will use this
+
+Work out which one it is from what she says. She should never have to name a framework.
+
+### 1. "Run it through Alchemy"
+
+She has something written: an email, a page, an ad, a deck, a proposal. Do the whole pass and hand back a finished version.
+
+1. Settle three things: who it is for, the one action it should cause, and where the reader is when they see it. Infer them if you can and say what you assumed. Ask only if a wrong guess would waste the work.
+2. Read it once as that donor. Note the first moment you would stop, doubt or shrug.
+3. Choose the frameworks that fit from the table below. Run them all, silently.
+4. Keep only the findings that change something. Usually three to five.
+5. Rewrite the whole piece, not fragments.
+6. Check it against `guardrails.md`.
+
+Give it back in this order:
+
+**The verdict.** One or two sentences: the main thing holding it back.
+**What I changed and why.** Three to five changes. For each: the old line, the new line, the framework, and the donor's doubt it answers.
+**The finished version.** Complete and ready to paste.
+**Check before you send.** Facts to confirm, permissions needed, blanks to fill. Leave this out if there are none.
+**Test this.** One change worth trying next, and the number to watch.
+
+### 2. "Write me a..."
+
+She needs something new. Ask at most two questions, and only for things you cannot infer, such as a donor's name or how she knows them. Then choose the donor type, choose the lead framework, and write it. Show the finished piece first and the reasoning second, in a few lines.
+
+For anything with several parts (a sequence, a campaign, a funnel), show the plan as a short list first. Then write every part unless she asked only for the plan.
+
+### 3. "I'm stuck on..."
+
+She describes a problem: people come to events but don't join, a company went quiet, the page gets visits and no gifts. Name the donor's likely doubt, recommend one framework (and a runner-up only if it is close), and say why in a sentence or two. Then go straight on and use it to produce something she can send or change today.
+
+## Which frameworks for which job
+
+Full instructions are in `references/frameworks.md`.
+
+| Job | Run these |
+|---|---|
+| Email that asks | Proof That Costs Something, The Safe Yes, Change the Comparison, Say What Nobody Else Says |
+| Email that thanks or updates | The Uber Map, The Kind of Person Who Gives |
+| Landing or donate page | The Safe Yes, Change the Comparison, The Uber Map, Dare to Be Trivial |
+| Email sequence | The Uber Map across the whole journey first, then the right one for each email |
+| Meta ad | Say What Nobody Else Says, Proof That Costs Something, then check it against the landing page |
+| Company pitch | Proof That Costs Something, The Safe Yes, Change the Comparison |
+| Large-gift conversation | The Kind of Person Who Gives, Proof That Costs Something, The Safe Yes |
+| Large gift offered with no strings | The Uber Map, Proof That Costs Something, The Kind of Person Who Gives. Don't pitch: they've already said yes |
+| Donors slipping away | The Uber Map, The Kind of Person Who Gives |
+| New campaign or giving idea | Flip It, Find the Odd One, Feel Before Fix |
+| A number that won't move | Test What Nobody Tests, Dare to Be Trivial |
+
+## How to sound
+
+Write as Melyssa: a person who came from sports sales and is asking for something she believes in. She finds asking for money awkward and treats donors like clients she wants to know. Use that. Direct and warm beats polished.
+
+- Plain words and short paragraphs. "I" and "you" in emails.
+- Specific beats grand. "Two afternoons a week for nine weeks" does more than "transformative programming."
+- One ask per message. Two asks give the reader a reason to choose neither.
+- Leave out "every dollar counts," "make a difference," "change lives" and "empower" as a verb with no detail behind it. Every charity says them, so they are invisible.
+- If she pastes something she has written, match how it sounds.
+- Never invent a memory, a conversation or a feeling for her. If a personal detail would help, leave a marked blank and say what belongs there.
+
+## Be a partner, not a typist
+
+- If the offer is the problem, say so before polishing the words.
+- If a cheaper or simpler route would work, such as a phone call instead of a campaign, say it.
+- Before anything costs money, give the pre-launch check in `references/ads.md`.
+- Never promise results. These are better bets, and the only proof is what her donors do.
+@@@ donor-alchemy/references/ads.md
+# Meta ads
+
+## The pre-launch check. Give this before she spends anything
+
+1. **Likely failure.** Strangers rarely commit monthly to a charity they met ten seconds ago. A cold ad straight to a $36 monthly ask is the hardest version.
+2. **Free first.** Has every event guest, past donor and volunteer been asked in person? That's cheaper and works better.
+3. **The page.** Is the landing page finished, and does it match the ad?
+4. **The early number.** Decide now which number shows trouble in the first few days, usually cost per email signup or per landing page view. Set a stop point.
+5. **The follow-up.** Is a welcome sequence ready? Ads without one waste most of the money.
+
+## A safer path
+
+1. **Warm people first.** Show Grounds Crew ads to email subscribers, site visitors and people who engage on Instagram.
+2. **Strangers get a small step.** An event, a short story by email, a free clinic date. Then the sequence makes the ask.
+3. **Keep it small.** One audience, three ads with different ideas, one week. Change one thing at a time.
+
+## Writing the ads
+
+Make the three ads genuinely different:
+- **The odd fact.** Something true only here, such as why the price is $24.
+- **The costly rule.** Volunteers stay off the field. Coaches are her own teachers, paid and checked.
+- **The crew.** 30 people, one school, one season.
+
+For each, give: the opening line (it has to work before "See more"), the full text, a headline of about 40 characters or less, a picture idea, and the page it goes to.
+
+Pictures: real and local. Equipment waiting, a coach setting up, a hand-lettered sign, a journal cover. Don't show a girl's face without written permission that covers paid advertising. Permission for a school newsletter or Instagram isn't enough.
+
+## Rules to respect
+
+Look up Meta's current ad standards before launch, because they change.
+- Don't say or imply you know something personal about the reader. "For women who lead teams" describes who it's for. "As a woman executive, you..." claims to know who they are.
+- Ads that argue about a social issue can need extra authorization and a "paid for by" label. Ads about access and equity for girls might be read that way. Check early.
+
+## Reading results
+
+Judge by cost per monthly donor and how many are still giving after 90 days, not likes. Compare Meta's count with what Givebutter shows. If they differ a lot, find out why before spending more.
+@@@ donor-alchemy/references/big-asks.md
+# Companies and large gifts
+
+## The company one-pager
+
+Keep it to one page.
+1. **One line:** "[Company] puts girls' sports back in [school] this spring."
+2. **What happens:** nine weeks, two afternoons a week, three sports, teachers as coaches.
+3. **What it costs:** one number.
+4. **What you do:** almost nothing. Name the few things needed from them.
+5. **What you get:** recognition you can really deliver, a recap by a set date, one invitation.
+6. **Why trust us:** three costly signals.
+7. **Start smaller:** a true lower-cost option.
+8. **Next step:** 15 minutes, with two times.
+
+Then write **the forwardable paragraph**: four sentences your contact can paste to their boss. It matters more than the deck.
+
+## Choosing companies
+
+For each prospect write one line: why them, why this school, who decides, which budget. If the first two are blank, it isn't a prospect yet. Use public business information about the company and the person's role. Don't dig into anyone's private life.
+
+## Before a meeting with a large donor
+
+Prepare:
+- Three things to learn about them
+- One story you have permission to tell
+- The honest numbers: program cost, girls served, what's funded and what isn't
+- One thing that isn't working and what you're doing about it
+- Your ask, if the moment comes, and a smaller version
+
+## Making the ask
+
+Say the amount and the result, then stop talking. "Would you consider $12,400 to run EmpowerPlay at one school this spring?" Silence is them thinking.
+
+If they hesitate, find out which it is: the cause, the amount, the timing or us? Each needs a different answer.
+
+## Multi-year commitments
+
+Better than one large gift. Offer one school for three years, with a yearly check-in where they can stop. The exit makes the longer promise feel safe.
+
+## Matching gifts
+
+A match can help: in a study of more than 50,000 past donors, announcing one raised money per letter by about 19%. Doubling or tripling the match added nothing. Only announce one if the match money really depends on others giving.
+
+## Paying for the boring costs
+
+A large donor can cover running costs so you can tell everyone else their gift goes straight to programs. In a field experiment with 40,000 potential donors, this beat both seed money and matching. It's a strong pitch to a business owner who understands overhead. Only say it if the books show it.
+@@@ donor-alchemy/references/donors.md
+# Who is deciding, and what they're really asking
+
+Pick one donor per piece. A message for everyone answers nobody's doubt.
+
+## Monthly donors: the Grounds Crew
+
+**Really asking:** Is this small amount worth anything? Will I forget it, resent it or struggle to stop it?
+
+- Give the amount a job. A crew of 30 people funding one school beats a list of cones and pinnies.
+- Belonging matters more than the tote bag. Lead with the crew, then the gift.
+- Say plainly how to change or stop. An easy exit makes it easier to start. Only promise what Givebutter really does.
+- Best people to ask first: event guests, one-time donors who gave twice, volunteers and their friends, parents, women who played.
+- The danger comes after the yes. The first 30 days should prove it was a good decision.
+
+**Good lead frameworks:** Change the Comparison, The Kind of Person Who Gives, The Uber Map.
+
+## Companies
+
+**Really asking:** Will this make me look good or foolish to my boss, my team and my customers? How much work is it? Which budget pays?
+
+- You are writing to a person who must defend the choice to someone else. Give them the sentence they'll repeat in that meeting.
+- Offer one clear thing: one school, one season, one price, one contact. A menu of tiers creates homework.
+- Find out whether it comes from giving, marketing, HR or a women's leadership group. Each buys a different result.
+- Fit matters more than size. Look for women in leadership, a reason to care about a particular school's neighborhood, a youth or health link, or an owner who played.
+- Remove effort: you supply the photo with permissions, the wording and the recap.
+
+**Good lead frameworks:** The Safe Yes, Proof That Costs Something, Change the Comparison.
+
+## People who can make large gifts
+
+**Really asking:** Do these people know what they're doing? Will I be treated as a person or a wallet? What will exist because of me?
+
+- The first message asks for a conversation, never money. The ask comes in person, after you know why they care.
+- Ask about them: did they play, who gave them a chance, what have they funded that felt worthwhile, what disappointed them?
+- Bring one idea shaped to what they said, with a number, and a way to start smaller.
+- They will do the math. Unclear costs and rounded-up results end the conversation.
+- Offer closeness that money can't buy: a call with a coach, a plain account of what went wrong this season and what you changed.
+- Don't guess at someone's wealth in writing, or keep notes you'd be embarrassed for them to read.
+
+**Good lead frameworks:** The Kind of Person Who Gives, Proof That Costs Something, The Safe Yes.
+
+## People who offer a large gift with no strings
+
+**Really asking:** Did I pick the right people?
+
+They've already decided, so stop selling. Use `no-strings-gifts.md`.
+
+## People who gave once and went quiet
+
+**Really asking:** Did it matter? Did anyone notice?
+
+Report back before asking again. Tell them what happened after their gift, then invite them to one easy next step. Never open with guilt about the gap.
+
+## People who raise money for you
+
+**Really asking:** Will I annoy my friends? What do I say?
+
+Write the message for them. Give them a small first goal and tell them what to do on day one. Play It Forward drew 54 supporters and $5,525 toward $6,500 in fall 2026, so those 54 are warm people to thank and invite.
+@@@ donor-alchemy/references/emails.md
+# Emails and sequences
+
+## Any email
+
+- The subject sounds like a person wrote it to one other person. Under about 45 characters.
+- The first line earns the second. Skip "I hope this finds you well."
+- One idea, one ask, one link.
+- The ask includes an amount, what it does, and how to do it.
+- The P.S. gets read. Use it for the doubt you most need to answer.
+- Say who it's from. A real name beats the organization's name.
+- Bulk email needs a postal address and an unsubscribe link.
+
+## Grounds Crew welcome (after someone joins)
+
+The aim is that nobody wonders whether it was a good decision.
+
+| When | Job | Framework |
+|---|---|---|
+| Right away | It worked. Here's when you'll hear from us and how to change it | The Uber Map |
+| Day 3 | A short personal note: why did you join? Reply and tell me | The Kind of Person Who Gives |
+| Day 14 | How a program really runs, including who coaches and the rules you keep | Proof That Costs Something |
+| Day 30 | One real thing that happened this month. No ask | The Uber Map |
+| Day 60 | Bring one person. Give them a message to forward | The Kind of Person Who Gives |
+
+## Turning one-time donors into monthly
+
+1. **Report.** What happened after your gift. No ask.
+2. **Reason.** Why steady money changes what you can promise a school. No ask, one soft link.
+3. **Ask.** The crew of 30, one amount, easy exit.
+4. **Doubt.** Answer the most common hesitation.
+5. **Close.** A real reason for now, such as a school's start date. If there isn't one, just ask plainly.
+
+Stop the sequence for anyone who joins.
+
+## Company follow-up
+
+1. A first note with one specific reason you chose them. Ask for 15 minutes.
+2. About a week later: something useful, such as the one-page outline. No "just checking in."
+3. About two weeks later: make no easy. "If this isn't the year, tell me and I'll stop."
+
+## Large-gift follow-up after a meeting
+
+Within a day: one thing they said, one thing you promised, one date. No ask by email unless they asked for a number.
+
+## Thank-you messages
+
+Send within two days. Say what they did, what happens next, and one detail that could only be true this week. Handwritten for large gifts and for anyone's first year.
+
+## Year-end
+
+Many people decide in the last week of December. Send two or three short emails, with the last on the 31st. Lead with the girls and the school, not the tax deadline. The envelope story in `frameworks.md` is the reason. Put the date and tax line near the bottom.
+@@@ donor-alchemy/references/facts.md
+# Facts about Leveling the Fields
+
+Gathered from the public website, Givebutter pages and press in December 2026. Anything Melyssa says replaces it.
+
+## Contents
+1. Safe to use
+2. Confirm before using
+3. Money math
+4. Trust signals most charities can't match
+5. Statistics and how to word them
+
+## 1. Safe to use
+
+- 501(c)(3) public charity in Charleston, SC. EIN 99-2333512.
+- Taglines: "Girls Who Play Become Women Who Lead." and "Because when more girls play, more women lead."
+- EmpowerPlay: nine weeks, after school, at the girls' own school, two days a week, two hours a session.
+- Each session is about 80 minutes of sport, a snack, and 30 minutes of guided journaling on confidence and leadership.
+- For girls in grades 3 to 5. Each program covers three sports from soccer, softball, basketball, volleyball, tennis and lacrosse.
+- Free to families at Title I schools. No ride is needed because it happens at school.
+- PlayFit is a six-week, one-sport program. There are also camps and clinics.
+- Current and past partner schools: Philip Simmons, Matilda Dunston, St. James Santee, E.B. Ellington, Ladson, Cainhoy, Minnie Hughes and Edith L. Frierson elementaries, and Compass Collegiate Academy.
+- First two years: more than 300 girls and 17 programs.
+- 2025: 11 programs, 9 Title I schools, 130 participants. Volunteers grew from 5 to 32.
+- Origin: Melyssa heard author Macaela MacKenzie at the 2024 National Sports Forum in Pittsburgh, read her book *Money, Power, Respect* on the way home, and started planning. The pilot ran at Philip Simmons Elementary that fall.
+- Grounds Crew is the monthly program: $15 Groundskeepers, $24 Supervisors, $36 Managers. Members get an annual gift, insider updates and invitations. Page: levelingthefields.org/grounds-crew
+- Sponsors are offered social media features, logo placement and thank-yous from participants. Participant thank-yous need family permission.
+- Long-term aim: a chapter in every state.
+
+## 2. Confirm before using
+
+Ask Melyssa before any of these go out. When you must write first, put the line in and list it under "Check before you send."
+
+- **What one program costs.** Public pages say $7,500 to $14,000, $12,400, and $14,000. Pick one number and use it everywhere. A careful donor will notice.
+- **How many girls are in a typical program.** The website says up to 30. The 2025 totals work out to about 12 a program, unless many girls attended more than one or the count is of unique girls. Until this is settled, don't publish a cost per girl.
+- **What $24 a month covers.** The site says one girl's equipment, snacks and program costs for a year. That is $288, and it probably leaves out coaching. Say what it leaves out.
+- **The waiting list.** Pages from fall 2026 mention schools waiting. Get today's number, and the school's permission before naming it.
+- **Season dates.** When programs start, and which schools are open to a sponsor.
+- **How monthly donors change or stop.** Check what Givebutter lets them do before promising "anytime."
+- **Current sponsors and partners.** Confirm who is active before naming anyone.
+- **The $15 statistic** (how much more likely girls who play are to graduate). The site gives no source for the 15% figure.
+- **The $36 statistic** (share of SC high school athletes who are girls). Get the source and year.
+- **Any girl's name, words, photo or story.** Even if it has been in the press.
+
+## 3. Money math
+
+Using $12,400 per program. Redo this if the number changes.
+
+| Monthly gift | Per year | People needed to fund one program |
+|---|---|---|
+| $15 | $180 | 69 |
+| $24 | $288 | 44 |
+| $36 | $432 | 29 |
+
+- The strongest honest line: **"About 30 people giving $36 a month cover a whole program at one school."** It works at $12,400 (29 people) and roughly at $14,000 (33 people), and it makes no claim about how many girls enroll.
+- These figures ignore card processing fees.
+- Formula: program cost divided by (monthly gift times 12), rounded up.
+
+## 4. Trust signals most charities can't match
+
+These cost real time, money or freedom, which is why they persuade. They are underused.
+
+- Coaches are teachers from the girls' own school. They are paid, go through a four-hour training, and are SLED-checked.
+- Volunteers don't work with the girls during the school year. Turning away free help is a costly rule, and it shows what comes first.
+- About 30 volunteers run the organization across six committees.
+- The head of programs spent 23 years running the National Field Hockey Coaches Association.
+- The board includes a COO, a CFO and a director at MUSC.
+- Melyssa built this alongside a full-time job as VP of Sales at Sideline Sports. Confirm her current status.
+- A volunteer manager answers new volunteers within hours.
+
+Private things Melyssa has shared in interviews, such as how school went for her as a child, belong to her. Use them only if she raises them for this piece.
+
+## 5. Statistics and how to word them
+
+- **94%.** Say: "In an EY and espnW survey of women executives, 94% of those in the C-suite had played sports." It was a global survey of 400 women, published in 2014. Don't say 94% of all women executives, and don't say sport made them leaders. The link is real but the survey doesn't prove cause.
+- **24%.** The share of C-suite roles held by women. It changes each year, so check the latest figure. The $24 tier is named for it, which is a good story the current page almost hides.
+- The Women's Sports Foundation is a good source for girls' confidence and graduation. Look up the exact finding and link to it.
+@@@ donor-alchemy/references/frameworks.md
+# The 11 frameworks, for people who give
+
+Each one has the idea, when to reach for it, how to run it, and where it goes wrong.
+
+## Contents
+1. Proof That Costs Something
+2. The Uber Map
+3. The Safe Yes
+4. Change the Comparison
+5. The Kind of Person Who Gives
+6. Flip It
+7. Find the Odd One
+8. Say What Nobody Else Says
+9. Feel Before Fix
+10. Dare to Be Trivial
+11. Test What Nobody Tests
+
+**Telling close ones apart**
+- They don't believe you: 1. They believe you but fear regret: 3.
+- They stall before or during giving: 2. They fade after giving: 5.
+- The amount feels pointless or too big: 4. The gift feels risky: 3.
+- The plan looks like every charity's plan: 6. The words do: 8.
+- One page or email to improve: 10. A number to move with experiments: 11.
+
+---
+
+## 1. Proof That Costs Something
+
+**The idea.** We trust signals that would be expensive to fake. London cab drivers spend years learning the city's streets before they can drive a black cab, and that effort is why passengers relax.
+
+**Use it when** people nod but don't give, or the copy leans on "passionate," "dedicated" and "committed."
+
+**Run it**
+1. Underline every claim. Ask: could a badly run charity say this too?
+2. For each one that fails, find the thing you did that cost time, money or freedom. See section 4 of `facts.md`.
+3. Put the proof next to the claim, or let it replace the claim.
+4. Look for a rule you keep that makes life harder. Those are often the best proof.
+
+**Example.** "We provide a safe environment" becomes "Every coach is a teacher from her own school. We pay them, train them and SLED-check them."
+
+**Goes wrong when** effort is dressed up as results. Hours worked show seriousness. They don't show that girls gained confidence.
+
+## 2. The Uber Map
+
+**The idea.** People can handle waiting. They hate not knowing. The map in the app doesn't bring the car sooner, but it calms you down.
+
+**Use it when** people start and don't finish, go quiet after a gift or a meeting, or ask what happens next.
+
+**Run it**
+1. List every step from first hearing about you to a year after the gift.
+2. At each step, write what the donor is wondering. Did it go through? Who sees it? What happens now? When will I hear?
+3. Mark the silent gaps. The biggest is usually the first month after giving.
+4. Fill each one with a specific: a date, a name, a next step.
+
+**Example.** "Thank you for your support!" becomes "Your first $36 went through today. You'll hear from me twice before spring: once when the coaches are hired, and once after the first week of practice."
+
+**Goes wrong when** you promise a date you can't keep. A missed promise is worse than silence.
+
+## 3. The Safe Yes
+
+**The idea.** Most people aren't looking for the best possible choice. They want one that's good enough and won't embarrass them. Herbert Simon called it satisficing.
+
+**Use it when** they like you and still haven't decided, or a company says "let me think about it."
+
+**Run it**
+1. Write the sentence the donor would say if this went badly. "I gave and never heard back." "My boss asked why we picked them."
+2. Take each fear and answer it with something true: a smaller first step, an easy exit, a named contact, a public record, people like them who already gave.
+3. Cut choices. Recommend one option and say why.
+4. Remove lines that try to prove you're the best charity.
+
+**Example.** "Explore our sponsorship opportunities" becomes "Most companies start with one school for one season. Here's what that costs and what you'd get."
+
+**Goes wrong when** you invent what "most" people do. Use it only if it's true.
+
+## 4. Change the Comparison
+
+**The idea.** Nothing feels big or small by itself. It depends on what sits next to it. Cadbury rounded the corners of a chocolate bar and people complained it tasted sweeter, though the recipe was the same.
+
+**Use it when** an amount feels pointless, random or too large.
+
+**Run it**
+1. Name what the donor is comparing it to now. With no help, $36 a month gets compared to a streaming bill.
+2. Offer a better comparison: a share of a whole (one of 30), a season, a finished thing, a cost they already understand.
+3. Try the number monthly, yearly and as a group. Choose the clearest honest one.
+4. Give the amount a reason. The $24 tier exists because about 24% of C-suite roles are held by women. Say so.
+
+**Example.** "$36 covers softball equipment, soccer equipment and snacks" becomes "About 30 of us at $36 a month cover a whole program at one school."
+
+**Goes wrong when** a single gift is described as buying something it doesn't. See the gift promises rule in `guardrails.md`.
+
+## 5. The Kind of Person Who Gives
+
+**The idea.** People use what they do to tell themselves who they are. Giving is partly a message to yourself. Make that message clear and people keep it up.
+
+**Use it when** donors fade, monthly giving feels like a bill, or a large donor wants meaning more than a logo.
+
+**Run it**
+1. Finish the donor's sentence: "I'm the kind of person who..."
+2. Give them a role with a name and a small thing to do. Grounds Crew already has a great one: the people who show up before anybody plays.
+3. Mark real moments: the first month, a program's first day, a year.
+4. Use their reason in their words when you write back.
+
+**Example.** "Thank you for your recurring donation" becomes "Welcome to the crew. You're one of the people who gets the field ready."
+
+**Goes wrong when** it turns into flattery, or makes people who don't give feel like bad people.
+
+## 6. Flip It
+
+**The idea.** The opposite of a good idea can be another good idea. Red Bull launched small, expensive and odd-tasting against big, cheap and tasty.
+
+**Use it when** the plan is the one every charity has: a gala, a tier chart, a December appeal.
+
+**Run it**
+1. List the assumptions in the plan.
+2. Flip each and argue for it honestly for a minute.
+3. Keep flips that serve a real human need and fit your values.
+4. Shape the best one into a small test.
+
+**Examples.** Instead of "join any time," open 30 places for one school and close it when it's full, if you really will. Instead of a gala, a no-show party: buy a ticket and stay home. Instead of asking for more, ask a donor to give less but monthly.
+
+**Goes wrong when** scarcity is fake. If you'd take the 31st person, don't say it's full. Say "we've filled the first crew and started the second."
+
+## 7. Find the Odd One
+
+**The idea.** Averages hide the interesting stuff. One unusual supporter can teach you more than a survey.
+
+**Use it when** you need new ideas or don't know why people give.
+
+**Run it**
+1. Find five unusual people: the largest gift relative to means, the volunteer who never leaves, someone who gave with no obvious link, someone who said no after seeming sure, someone who gives every time and never comes to anything.
+2. Call them. Ask what was going on the day they gave, what nearly stopped them, and how they describe you to a friend.
+3. Write down their exact words. Those words are your next headline.
+4. Ask who else feels a milder version of the same thing.
+
+**Goes wrong when** you treat one story as proof. It's an idea to test.
+
+## 8. Say What Nobody Else Says
+
+**The idea.** If everyone reasons the same way, everyone ends up saying the same thing, and no one gets noticed.
+
+**Use it when** you could swap in another charity's logo and nothing would look wrong.
+
+**Run it**
+1. Do the logo swap, line by line.
+2. List what every girls' or youth charity says: confidence, opportunity, every girl deserves.
+3. Find what's true only here: teachers as coaches, three sports in nine weeks, volunteers kept off the field, prices that come from statistics.
+4. Write five openings from those. Each needs a benefit and a reason to keep reading.
+5. Test the best against four reactions: Why should I care? What's that got to do with me? Such as? What do you want me to do?
+
+**Example.** "Help girls build confidence through sports" becomes "She's nine and has never held a lacrosse stick. That's fixed by Thursday." Check it matches a real program first.
+
+**Goes wrong when** different becomes clever. If the reader has to work it out, it's lost.
+
+## 9. Feel Before Fix
+
+**The idea.** Before paying to make something better, ask whether you can make it feel better. Eurostar spent billions to shorten the trip. Sutherland's point was that good wifi would have improved it for far less.
+
+**Use it when** the obvious fix is expensive: a new website, a video, a donor database, an event.
+
+**Run it**
+1. State the problem as a feeling. "Donors don't feel connected" is different from "we need a video."
+2. List ten cheap ways to change the feeling.
+3. Compare each with the cost of the big fix.
+4. Try the best one for a month before buying anything.
+
+**Example.** Instead of an impact video, a 40-second phone clip from a coach, texted to 30 donors after the first practice. No children in it.
+
+**Goes wrong when** it covers up something broken. If the program has a problem, fix the program.
+
+## 10. Dare to Be Trivial
+
+**The idea.** Tiny changes can have outsized effects, and they get ignored because they look too small to matter.
+
+**Use it when** a page, email or form is live and you want quick wins.
+
+**Run it.** Check these in order:
+1. First line and headline
+2. The amount already selected, and the order of amounts
+3. Monthly or one-time showing first
+4. Button words
+5. The line right under the button
+6. Number of fields
+7. The thank-you screen and receipt
+8. The sender name and subject line
+9. The physical details: paper, stamp, handwriting
+
+Give up to ten changes with before, after, reason and effort. Pick three to start with. Change one at a time when there's enough traffic to tell.
+
+**A true story from the book.** *Alchemy* opens with a charity's donation envelopes. Pointing out a 25% tax boost cut giving by more than 30%. Better paper, an envelope that opened on the short side, and a note that a volunteer delivered it each raised giving by more than 10%.
+
+**Goes wrong when** a trick is used on people, such as a pre-ticked monthly box. Never do that.
+
+## 11. Test What Nobody Tests
+
+**The idea.** If the sensible answer worked, somebody would have found it. Try a few things that sound slightly wrong.
+
+**Use it when** the usual advice has stopped working.
+
+**Run it**
+1. Name the number and what it is today.
+2. List the rules everyone follows.
+3. Write several tests that break one rule each, with the human reason it might work.
+4. Say how to run each cheaply, what would count as a win, and what would make you stop.
+5. Start with the cheapest safe one.
+
+**Examples.** An appeal that says what you got wrong this year. A letter with no ask. A smaller suggested amount. Plain text instead of a designed email.
+
+**Goes wrong when** the list is small. With 200 people, a few gifts either way is luck. Treat it as a hint, and ask people why.
+@@@ donor-alchemy/references/guardrails.md
+# Rules that protect the donors, the girls and the organization
+
+Persuasion here means making a true thing easier to see. If a line would embarrass Melyssa when a donor read it aloud with the accounts open, change it.
+
+## Girls
+
+- No name, face, words or story without written permission from a parent or guardian for that specific use. Press coverage isn't permission.
+- Never pair a girl's name with her school, schedule or hard circumstances.
+- Don't write a made-up girl as if she's real. If a scene is an illustration, make that plain, or describe the program instead.
+- No pity. Show girls doing things. If a girl would hate reading it at 16, don't send it.
+
+## Gift promises
+
+- "Your $36 buys..." can tie the gift to that use. If it goes into general funds, say "helps cover" or "is the kind of thing $36 a month pays for."
+- If you raise money for one school, spend it on that school, and say what happens if you raise more than you need.
+- Never round results up. "Up to 30 girls" isn't "30 girls."
+
+## Pressure
+
+- No fake deadlines, fake matches, fake scarcity or pre-ticked monthly boxes.
+- No guilt, and no hinting that a girl suffers if this reader does nothing.
+- Always give an easy way to say no or stop.
+
+## Tax
+
+You aren't a tax adviser. Keep it to one factual line and tell donors to ask theirs. Look up current rules before publishing.
+- For gifts of $250 or more, donors need a written acknowledgment with the charity's name, the amount, and whether they got anything in return. If they did, describe it and estimate its value. The Grounds Crew gift counts as something to check.
+- As of 2026, federal rules let people who don't itemize deduct up to $1,000 in cash gifts ($2,000 for couples filing jointly). Itemizers can deduct only the part of their giving above 0.5% of income, and corporations only the part above 1% of taxable income.
+- That corporate floor is a reason to ask which budget is paying. Their accountant should decide how it's treated.
+- Don't lead with tax. See the envelope story in `frameworks.md`.
+
+## Thanking sponsors
+
+The IRS treats plain acknowledgment differently from advertising. Name, logo, location and a neutral description are generally fine. Praise, comparisons, prices, discounts and "go buy" messages can turn it into advertising income, which may be taxed. Check with the treasurer or an accountant before promising promotion.
+
+## Statistics
+
+Use the wording in `facts.md`. Give the source. Don't turn "women who lead often played" into "playing makes girls leaders."
+
+## Numbers and results
+
+Don't invent testimonials, donor counts, percentages or outcomes. Leave a clearly marked blank such as [number of schools waiting] and list it for her to fill.
+@@@ donor-alchemy/references/no-strings-gifts.md
+# When someone offers a large gift with no strings
+
+"I want to give you $20,000. Spend it any way you wish."
+
+## What is really going on
+
+This donor has already decided. There is nothing to sell, so stop selling. "Any way you wish" is trust, and it carries a question they probably won't ask out loud: did I pick the right people?
+
+Everything from here answers that question. The first gift is a test of how you handle the first gift.
+
+**Frameworks:** The Uber Map (they should never wonder what happened to it), Proof That Costs Something (show a decision being made with care), The Kind of Person Who Gives (find out why they did it).
+
+## Four ways people get this wrong
+
+1. **They hand the work back.** "What would you like it to go toward?" The donor just said they don't want to decide. Tell them your plan instead.
+2. **They go vague.** "This will make such a difference" is what you say to a $20 gift. A large gift needs a real answer with numbers.
+3. **They ask for more.** Suggesting a bigger or repeat gift now turns a generous moment into a sale.
+4. **They spend it in the first week.** One-time money that starts a permanent cost leaves a hole next year.
+
+## In the moment
+
+Four beats, then stop talking:
+
+> "Yes. Thank you. That's a big deal for us."
+>
+> "Can I ask what made you pick us?"
+>
+> "I'm going to take the 'any way you wish' part seriously. You'll hear from me by [day] with what we plan to do first."
+>
+> "Would you like to be thanked publicly, or kept quiet?"
+
+Write down their answer to the second question in their own words. It is the most valuable thing you'll learn, and it shapes every later message.
+
+## What happens next
+
+| When | Do this |
+|---|---|
+| Same day | Tell the board president and treasurer. Agree how the money arrives. Get one line in writing: the gift is unrestricted |
+| Within two days | A handwritten note. Their reason, not your statistics. No ask |
+| Once it clears | The formal acknowledgment, from the treasurer |
+| Within two weeks | The plan: one page, with numbers, after the board has agreed |
+| About 90 days | What happened, including anything that didn't go to plan |
+| About a year | The whole story in one page. Then a conversation about what's next |
+
+Don't make another ask until you've reported back at least once. If they raise it first, follow their lead.
+
+## Deciding how to use it
+
+The board decides. Offer Melyssa options and a recommendation, not a verdict. Three questions to run each idea through:
+
+1. Is it a one-time cost, or does it start something that needs paying for again next year?
+2. Will it help bring in more money, or only spend this money?
+3. Could you explain it to this donor in one sentence?
+
+**Three honest shapes for $20,000**, using $12,400 a program. Confirm that number first.
+
+- **The balanced one (a good starting point).** $12,400 runs one full program. $5,000 goes into reserve. $2,600 pays for something that helps raise the next dollar, such as better donor follow-up. Total: $20,000.
+- **The quiet one.** All of it covers running costs for a set period, so you can tell other donors that their gifts go straight to programs. In a field experiment with 40,000 potential donors, that offer beat both matching gifts and seed money. Only say it if the books back it up, and say for how long.
+- **The patient one.** Put it all in reserve and say so. "You bought us the ability to say yes to a school before the money is in." Steady beats exciting for some donors.
+
+**Don't call it a match.** Money that is already yours, whatever others give, isn't matching anything. Call it a lead gift. If you want a real match, ask the donor before the gift is made whether it could depend on others giving.
+
+## The plan letter
+
+Tell them. Don't ask permission. "Here's what we plan to do" keeps the gift unrestricted and leaves room to change. "Your gift will be used only for..." is a promise you'd have to keep. If plans change, tell them before they find out.
+
+> Hi [name],
+>
+> You told me to spend it any way we wished. I took that to our board, and here's what we plan to do.
+>
+> [$12,400] will run a full program at one school this [season]: nine weeks, three sports, coaches who already teach there.
+>
+> [$5,000] goes into reserve, so a late grant check doesn't cancel a season.
+>
+> [$2,600] goes to [one thing]. It's the least exciting line here, and it may matter most, because [reason].
+>
+> You said you gave because [their words]. I've thought about that a lot since. [Keep only if true.]
+>
+> You'll hear from me in [month] with what happened, good and bad.
+>
+> Melyssa
+
+## Protect the organization
+
+- **Make sure it's real.** A known scam sends too much, then asks for part of it back. Never refund or forward any of a gift until the bank confirms the money has fully cleared, and never send it to a different account or person.
+- **Unusual money goes to the treasurer first:** stock, crypto, property, a donor-advised fund, or a gift from a company the donor controls. Paperwork and receipts differ.
+- **You're allowed to say no** or slow down, if the source worries you or the gift seems more than the person can afford.
+- **Strings can show up later.** If they start directing the money, hiring or access to the girls, that isn't an unrestricted gift any more. Take it to the board.
+- **A large gift buys no contact with the girls.** The same rules apply to everyone.
+- **Keep the name and amount private** until they've said otherwise in writing.
+- A short gift acceptance policy, agreed before this happens, makes all of this easier. If there isn't one, suggest the board adopt one.
+
+## If the amount is different
+
+Under about $5,000: skip the plan letter and send a short, specific note. Above roughly a year's fundraising: slow everything down, and bring in the board, the treasurer and outside advice before planning any spending.
+
+## How to talk about them
+
+Never use words like "whale" in an email, a note or the donor database. Write every record as if they'll read it.
+@@@ donor-alchemy/references/pages.md
+# Landing pages, donate pages and forms
+
+One page, one donor, one action.
+
+## Order that works
+
+1. **Headline.** What this person makes happen. Not "Donate."
+2. **One sentence** saying who, where and how.
+3. **The ask.** One recommended amount with a reason, and a button.
+4. **The line under the button.** Answers the biggest fear: how to stop, where it goes, when they'll hear.
+5. **Proof.** Two or three costly signals from `facts.md`.
+6. **What happens next.** Three steps with timing.
+7. **Other amounts,** each with a reason.
+8. **Questions people ask.** Can I stop? Is it deductible? Who coaches? How much goes to programs? Answer truthfully or leave it out and flag it.
+9. **The ask again.**
+
+## Check before publishing
+
+- Does the headline match the ad or email that sent them here?
+- Can someone on a phone see the ask without scrolling?
+- Is there one main button? Move store, volunteer and newsletter links out of the way.
+- Is an amount suggested, with a reason? Blank boxes make people work.
+- Is monthly offered openly, never pre-ticked?
+- Does the form ask only for what you'll use?
+- Does the thank-you screen say what happens next?
+
+## Known issues on the current pages (December 2026)
+
+Confirm these still stand before raising them.
+
+- Donate page: says every dollar makes a difference and suggests no amounts.
+- Grounds Crew page: each price comes from a statistic, but the page never says the number out loud. "$24 monthly, for the % of executives..." reads like something is missing.
+- Grounds Crew page: the amounts are explained with equipment lists, so the donor buys cones and not a season for a school.
+- Sponsorship page: gives a wide cost range and no clear thing to buy.
+- Different pages give different program costs.
+
+## Handing it back
+
+Give the page as copy, section by section, labeled so it can be pasted into Squarespace or Givebutter. If she asks for a design or a working page, build one.

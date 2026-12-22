@@ -1,0 +1,210 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>Donor Alchemy for Melyssa</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow"><meta property="og:title" content="Donor Alchemy, for Melyssa"><meta property="og:description" content="A Claude skill for asking people to give, with seven worked examples"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@125,900&family=Poppins:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap">
+<style>
+:root{color-scheme:light;--pink:#f72a70;--pale:#ffe1eb;--ink:#16060c;--wine:#8e1240;--line:#eab9ca}
+*{box-sizing:border-box;min-width:0}html{scroll-padding-top:64px;scroll-behavior:smooth}
+body{margin:0;background:#fff;color:var(--ink);font:17px/1.6 Poppins,system-ui,sans-serif;overflow-x:clip}
+h1,h2,.x{font-family:Archivo,"Arial Black",sans-serif;font-stretch:125%;font-weight:900;letter-spacing:-.025em;line-height:1.02;margin:0;text-wrap:balance}
+h2{font-size:clamp(28px,4.2vw,52px)}h3{font-size:21px;line-height:1.25;margin:0 0 8px;font-weight:700}p{margin:0 0 14px;max-width:66ch}
+.b{padding:clamp(52px,7vw,104px) max(5vw,18px)}.w{max-width:1200px;margin:auto}.lead{font-size:19px;margin-top:20px}
+a{color:inherit;text-underline-offset:3px}button{font:600 16px Poppins,sans-serif;min-height:46px;padding:10px 20px;border:0;background:var(--ink);color:#fff;cursor:pointer}
+button:hover{background:var(--wine)}:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+.small{font-size:14.5px;line-height:1.5}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}
+</style></head><body>
+
+<style>
+.hero{background:#5a0d2b;color:#fff;min-height:min(92vh,820px);display:flex;flex-direction:column;justify-content:space-between;gap:40px;padding:26px max(5vw,18px) 40px;position:relative;isolation:isolate;overflow:hidden}
+.hero:before{content:"";position:absolute;inset:0;z-index:-2;background:url("https://upload.wikimedia.org/wikipedia/commons/thumb/7/7f/Adidas_soccer_ball_on_a_grass_pitch_%28Unsplash%29.jpg/1920px-Adidas_soccer_ball_on_a_grass_pitch_%28Unsplash%29.jpg") 50% 62%/cover;transform:scaleX(-1);filter:grayscale(1) contrast(1.2) brightness(1.45);left:22%;right:-22%;-webkit-mask:linear-gradient(270deg,#0000,#000 30%);mask:linear-gradient(270deg,#0000,#000 30%)}
+.hero:after{content:"";position:absolute;inset:0;z-index:-1;background:#ff3b80;mix-blend-mode:multiply}
+.hero h1{font-size:clamp(50px,9.4vw,138px);line-height:.86}.hero .t{font-weight:600}.hero .f{max-width:430px}.hero .f p{font-size:19px}.hero button{background:#fff;color:var(--ink);font-size:18px;padding:14px 26px}.hero button:hover{background:var(--pale)}
+#msg,#msg2{margin-top:12px;font-size:15px;min-height:1.5em}
+@media(max-width:700px){.hero{background:#2b0614;min-height:800px;justify-content:flex-start}.hero:before{height:540px;bottom:auto;left:0;right:0;background-position:38% 60%;-webkit-mask:linear-gradient(#000 65%,#0000);mask:linear-gradient(#000 65%,#0000)}.hero .f{margin-top:auto}}
+</style>
+<header class="hero"><div class="t">For Melyssa, from Jimmy</div>
+<h1>Donor<br>Alchemy</h1>
+<div class="f"><p>Every ask you make is a buying decision. This gives your Claude a way to work out what's stopping the donor, then fix it.</p>
+<button class="dl" data-m="msg">Download the skill</button><div id="msg" role="status"></div></div></header>
+
+<style>
+nav{background:var(--ink);color:#fff;position:relative;z-index:3}nav div{display:flex;gap:26px;overflow-x:auto;padding:0 max(5vw,18px)}nav a{flex:none;padding:15px 0;text-decoration:none;font-weight:500;font-size:15px}nav a:hover{color:#ff9fc0}
+@media(min-width:900px){nav{position:sticky;top:0}}
+</style>
+<nav aria-label="Sections"><div><a href="#why">Why it works</a><a href="#setup">Set it up</a><a href="#say">What to say</a><a href="#crew">Your numbers</a><a href="#examples">Seven examples</a><a href="#cheat">Cheat sheet</a><a href="#first">Do this first</a></div></nav>
+
+<style>
+.why{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(30px,6vw,90px);align-items:end}
+.env{display:grid;gap:12px}.env div{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:center}
+.env span{font-size:15.5px;line-height:1.3}.env i{display:block;height:58px;font:900 19px/58px Archivo,sans-serif;font-stretch:125%;padding:0 12px;white-space:nowrap}
+.env .u i{grid-column:2;width:40%;min-width:122px;background:var(--pink)}.env .u span{grid-column:1;grid-row:1;text-align:right;padding-right:16px}
+.env .d i{grid-column:1;grid-row:1;justify-self:end;width:96%;background:var(--ink);color:#fff}.env .d span{grid-column:2;padding-left:16px;font-weight:600}
+@media(max-width:900px){.why{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="b" id="why"><div class="w why"><div>
+<h2>The sensible envelope lost</h2>
+<p class="lead">Rory Sutherland opens <i>Alchemy</i> with a charity test. Donation envelopes went through people's doors, 100,000 of each version.</p>
+<p>One told donors their gift would be boosted by a 25% tax rebate. That's the logical one. It did worse than the plain envelope, by a lot.</p>
+<p>The three that won looked trivial. That's the whole idea behind this skill: people decide with their gut and explain it later, so the small signals matter more than the argument.</p></div>
+<div><div class="env" role="img" aria-label="Change in donations against a plain envelope: tax rebate down more than 30 percent; better paper, tall envelope and delivered by a volunteer each up more than 10 percent">
+<div class="d"><i>Down 30%+</i><span>25% tax rebate</span></div>
+<div class="u"><i>Up 10%+</i><span>Better paper</span></div>
+<div class="u"><i>Up 10%+</i><span>Envelope opens on the short side</span></div>
+<div class="u"><i>Up 10%+</i><span>"Delivered by volunteers"</span></div></div>
+<p class="small" style="margin-top:20px">Change in donations compared with a plain envelope. Source: Rory Sutherland, <i>Alchemy</i>, introduction.</p></div></div></section>
+
+<style>
+.set{background:var(--pink)}.steps{list-style:none;margin:40px 0 0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0 44px}
+.steps li{border-top:4px solid var(--ink);padding-top:18px}.set a{font-weight:600}
+@media(max-width:800px){.steps{grid-template-columns:minmax(0,1fr);gap:28px}}
+</style>
+<section class="b set" id="setup"><div class="w"><h2>Set it up once</h2>
+<ol class="steps"><li><h3>Download the file</h3><p>It arrives as <b>donor-alchemy.zip</b>. Leave it zipped.</p><button class="dl" data-m="msg2">Download the skill</button><div id="msg2" role="status"></div></li>
+<li><h3>Add it to Claude</h3><p>On a computer, open <a href="https://claude.ai/plugins">claude.ai/plugins</a>. Click <b>Add</b>, then <b>Upload plugin</b>, and choose the zip file. If you see <b>Customize</b> in your sidebar instead, go to Skills, click <b>+</b>, then <b>Create skill</b> and <b>Upload a skill</b>.</p></li>
+<li><h3>Try it</h3><p>Start a new chat and paste the first prompt below. If Claude doesn't use it, add "use my donor-alchemy skill."</p><p class="small">If the skill won't run, check that code execution is on under Settings, then Capabilities.</p></li></ol>
+<p style="margin-top:26px">Inside are ten plain-text files: instructions, your facts, 11 frameworks and guides for each kind of work. Nothing in it sends a message or spends money.</p></div></section>
+
+<style>
+.say{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:36px 56px;margin-top:44px}.pr{border-top:2px solid var(--ink);padding-top:16px}
+.pr blockquote{margin:10px 0 14px;font-size:19px;line-height:1.45;font-weight:500;background:var(--pale);padding:18px 20px}.pr button{background:none;color:var(--ink);border:2px solid var(--ink)}.pr button:hover{background:var(--ink);color:#fff}
+@media(max-width:800px){.say{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="b" id="say"><div class="w"><h2>You only need four sentences</h2><p class="lead">You never have to pick a framework. Say what you've got and it chooses.</p><div class="say" id="prompts"></div></div></section>
+
+<style>
+.crew{background:var(--ink);color:#fff}.cg{display:grid;grid-template-columns:minmax(0,6fr) minmax(0,6fr);gap:clamp(30px,6vw,80px);align-items:center}
+.balls{display:grid;grid-template-columns:repeat(6,1fr);gap:clamp(8px,1.4vw,16px)}.balls b{aspect-ratio:1;border-radius:50%;background:var(--pink)}.balls b:last-child{background:none;border:3px dashed #ff8fb3}
+.tiers{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px;margin-top:60px;border-top:1px solid #6b2a41;padding-top:32px}.tiers .x{font-size:clamp(44px,6vw,80px);color:#ff6f9f}.tiers p{margin-top:10px}
+@media(max-width:800px){.cg,.tiers{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="b crew" id="crew"><div class="w"><div class="cg"><div><h2>30 people. $36 a month. One school</h2>
+<p class="lead">I ran your Grounds Crew page through it first. The page explains $36 with softballs and snacks. This is what $36 really adds up to.</p>
+<p>At $12,400 a program, 29 people giving $36 a month pay for the whole thing: nine weeks, three sports, paid coaches. Call it 30. One circle here is waiting for somebody.</p>
+<p class="small">$36 × 12 = $432 a year. $12,400 ÷ $432 = 28.7. Card fees aren't included. If your real cost is $14,000, it's 33 people.</p></div>
+<div class="balls" id="balls" role="img" aria-label="30 circles, 29 filled and one empty"></div></div>
+<h3 style="margin-top:64px;font-size:26px">Your prices already have a story. The page doesn't quite tell it</h3>
+<p>It says "$24 monthly, for the % of executives..." and never says the number out loud. It reads like something got left out. Say it and an odd price turns into the reason to give.</p>
+<div class="tiers"><div><div class="x">$15</div><p>Girls who play are 15% more likely to finish high school</p></div><div><div class="x">$24</div><p>Women hold about 24% of C-suite jobs</p></div><div><div class="x">$36</div><p>Girls are 36% of South Carolina's high school athletes</p></div></div>
+<p class="small" style="margin-top:20px">These are the statistics your page points to. Add a source for each before you publish them.</p></div></section>
+
+<style>
+.ex{border-top:3px solid var(--ink);padding:44px 0 56px}.ex:last-child{padding-bottom:0}.exh{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:18px 60px;margin-bottom:28px}.exh h3{font:900 clamp(25px,3vw,38px)/1.06 Archivo,"Arial Black",sans-serif;font-stretch:125%;letter-spacing:-.02em}
+.ask{font-size:16px;margin:0}.ask b{display:block}.ba{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:0}
+.bf{background:#f3eef0;padding:26px;color:#4d3b42}.af{background:var(--pale);padding:26px clamp(22px,3vw,40px)}.ba h4{margin:0 0 12px;font-size:16px}.af p,.bf p{margin-bottom:12px}.af .big{font:900 clamp(24px,3vw,36px)/1.08 Archivo,sans-serif;font-stretch:125%;letter-spacing:-.02em}
+.btn{display:inline-block;background:var(--pink);padding:11px 20px;font-weight:700;margin:2px 0 12px}.wy{list-style:none;margin:26px 0 0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px 40px}.wy li{font-size:16px}.wy b{display:block}
+mark{background:#fff;padding:1px 6px;color:inherit;border:1px dashed var(--wine)}
+.ck{margin-top:22px;font-size:15.5px;max-width:none}.seq{display:grid;gap:0;margin:0 0 22px;padding:0;list-style:none}.seq li{display:grid;grid-template-columns:92px minmax(0,1fr);gap:16px;border-top:1px solid var(--line);padding:11px 0}.seq b{color:var(--wine)}
+@media(max-width:800px){.exh,.ba,.wy{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="b" id="examples"><div class="w"><h2>Seven examples, start to finish</h2>
+<p class="lead" style="margin-bottom:48px">Your facts, your donors, real situations. I wrote the "usual" versions to show what most charities send. These are illustrations, so there are no results to report yet. Dashed boxes are yours to fill in or confirm.</p>
+
+<article class="ex" id="ex-year-end"><div class="exh"><h3>The year-end email you can send next week</h3><p class="ask"><b>What you'd type</b>Write a year-end email to people who gave once this year. I want them to join the Grounds Crew.</p></div>
+<div class="ba"><div class="bf"><h4>The usual version</h4><p><b>Don't miss your chance to give!</b></p><p>As the year comes to a close, please consider a tax-deductible gift. Every dollar makes a difference in the lives of girls. Donate, volunteer or follow us today!</p></div>
+<div class="af"><h4>After Alchemy</h4><p><b>Subject: 30 people, one school</b></p><p>Hi <mark>first name</mark>,</p><p>You gave to Leveling the Fields this year. Thank you. Here's what I'm trying to do next.</p><p>One nine-week program costs us about <mark>$12,400</mark>. Girls in grades 3 to 5 get two afternoons a week and three sports, right at their own school. At Title I schools, families pay nothing.</p><p>The coaches are teachers from that school. We pay them, train them and SLED-check them.</p><p>About 30 people giving $36 a month cover the cost of a program like that.</p><p>Would you be one of the 30?</p><span class="btn">Join the crew</span><p>You can change or stop <mark>anytime</mark>.</p><p>Melyssa</p><p>P.S. Why $36? It's the share of South Carolina's high school athletes who are girls <mark>source</mark>. I'd like to have to raise the price.</p></div></div>
+<ul class="wy"><li><b>Change the Comparison</b>$36 stops being another subscription and becomes one of 30.</li><li><b>Proof That Costs Something</b>Paid, checked teachers replace "passionate about girls."</li><li><b>The Safe Yes</b>One ask, and the way out is in plain sight.</li></ul>
+<p class="ck"><b>Notice what's missing:</b> the tax deadline. Put one factual line at the very bottom. The envelope test is why.</p></article>
+
+<article class="ex" id="ex-page"><div class="exh"><h3>The top of your Grounds Crew page</h3><p class="ask"><b>What you'd type</b>Run my Grounds Crew page through Alchemy. Here's the link.</p></div>
+<div class="ba"><div class="bf"><h4>Today</h4><p><b>Join the Grounds Crew</b></p><p>Our community of monthly donors "whose consistency makes long-term impact possible."</p><p>Then: options from $15, an annual gift, merchandise. The amounts are explained with nets, balls and snacks.</p></div>
+<div class="af"><h4>After Alchemy</h4><p class="big">Be one of the 30 people behind one school's team</p><p>The Grounds Crew covers after-school sports for girls in grades 3 to 5, at their own school. Free at Title I schools.</p><span class="btn">Join at $36 a month</span><p>Change or stop <mark>anytime</mark>. You'll hear from us when the coaches are hired and again when practice starts.</p><p><b>Why $36?</b> Girls are 36% of South Carolina's high school athletes <mark>source</mark>. We also have $24, for the share of C-suite jobs held by women, and $15.</p></div></div>
+<ul class="wy"><li><b>The Kind of Person Who Gives</b>"One of the 30" is a role. "Donor" isn't.</li><li><b>The Uber Map</b>They know when they'll hear from you before they pay.</li><li><b>Dare to Be Trivial</b>The button now says the amount. Small change, easy to test.</li></ul></article>
+
+<article class="ex" id="ex-company"><div class="exh"><h3>A first note to a company</h3><p class="ask"><b>What you'd type</b>Write a first email to the president of a local bank. Her bio says she played college soccer. I want them to sponsor a school next spring.</p></div>
+<div class="ba"><div class="bf"><h4>The usual version</h4><p><b>Sponsorship opportunity</b></p><p>We offer a range of sponsorship levels with exclusive recognition. I'd love to explore how we can partner. Our deck is attached.</p></div>
+<div class="af"><h4>After Alchemy</h4><p><b>Subject: One school next spring</b></p><p>Hi <mark>Dana</mark>,</p><p>I saw in your bio that you played soccer in college. I run Leveling the Fields, and I'm looking for one company to bring our program to one Charleston-area school next spring.</p><p>It's nine weeks of after-school sports for girls in grades 3 to 5. The coaches are teachers from the school. We pay them, train them and SLED-check them. The cost is <mark>$12,400</mark>, and families at Title I schools pay nothing.</p><p>We do the work. You'd get <mark>recognition you can deliver</mark> and a one-page recap your board can read in two minutes.</p><p>Could I have 15 minutes, Tuesday, January 12 at 10 or Thursday, January 14 at 2?</p><p>If this isn't for you, tell me and I won't chase you.</p><p>Melyssa</p>
+<p style="border-top:1px solid var(--wine);padding-top:14px"><b>The paragraph she can forward:</b> "Leveling the Fields wants us to fund girls' after-school sports at one local school this spring. It's $12,400 for nine weeks, run by the school's own teachers. They've run 17 programs in their first two years. They handle everything and send us a recap."</p></div></div>
+<ul class="wy"><li><b>The Safe Yes</b>One school, one season, one price. No tiers to compare.</li><li><b>Change the Comparison</b>She isn't buying a logo spot. She's bringing sports to a school.</li><li><b>The person behind her</b>She has to sell it to someone else, so you write that part too.</li></ul>
+<p class="ck"><b>Ask early which budget pays:</b> giving, marketing or HR. Since 2026, corporations can only deduct charitable gifts above 1% of taxable income, so their accountant may care about the answer.</p></article>
+
+<article class="ex" id="ex-large"><div class="exh"><h3>From coffee to a $12,400 ask</h3><p class="ask"><b>What you'd type</b>I'm having coffee with someone who could write a big check. She came to trivia night. Get me ready.</p></div>
+<div class="ba"><div class="bf"><h4>The usual version</h4><p>Bring the deck. Tell the whole story. Mention giving levels at the end. Follow up with "any support would mean so much."</p></div>
+<div class="af"><h4>After Alchemy</h4><p><b>Before.</b> The invitation asks for advice or a conversation and means it. No money in the note.</p><p><b>At coffee, ask these and listen:</b></p><p>"Did you play anything growing up? Who got you into it?"<br>"What have you given to that you still feel good about?"<br>"Has a gift ever disappointed you? What happened?"</p><p><b>When it's time, say it and stop talking:</b></p><p class="big">"Would you fund one school for three years, at $12,400 a year? We'd sit down each spring, and you could stop."</p><p><b>If she hesitates:</b> "Is it the idea, the amount, the timing or us?" Then a smaller step: one school, one season.</p><p><b>The next day, write three lines:</b> something she said, something you promised, and a date.</p></div></div>
+<ul class="wy"><li><b>The Kind of Person Who Gives</b>Her story comes first, so the gift can be about who she is.</li><li><b>The Safe Yes</b>A yearly way out makes three years easier to agree to.</li><li><b>Proof That Costs Something</b>Tell her one thing that isn't working yet. Only serious people do.</li></ul>
+<p class="ck"><b>A pitch built for a business owner:</b> ask her to cover your running costs, so you can tell everyone else their gift goes straight to programs. In a field experiment with 40,000 possible donors, that offer beat both a matching gift and seed money. Your books have to back it up.</p></article>
+
+<article class="ex" id="ex-no-strings"><div class="exh"><h3>$20,000, and "spend it any way you wish"</h3><p class="ask"><b>What you'd type</b>Someone just offered us $20K and said we can spend it however we want. What do I say, and what do I do next?</p></div>
+<div class="ba"><div class="bf"><h4>The usual version</h4><p>"Oh my gosh, thank you! What would you like it to go toward?"</p><p>They just told you they don't want to decide. Now you've handed it back.</p><p>Then a form letter, a tax receipt and an invitation to give again.</p></div>
+<div class="af"><h4>After Alchemy</h4><p><b>They've already said yes, so stop selling.</b> The question they won't ask out loud is "Did I pick the right people?" Everything you do next answers it.</p>
+<p><b>In the moment, say four things:</b></p><p class="big">"Yes. Thank you. Can I ask what made you pick us?"</p><p>"You'll hear from me by <mark>Friday</mark> with what we plan to do first."<br>"Would you like to be thanked publicly, or kept quiet?"</p>
+<ol class="seq"><li><b>Same day</b><span>Tell your board president and treasurer. Get "unrestricted" in writing</span></li><li><b>2 days</b><span>A handwritten note about their reason. No ask</span></li><li><b>2 weeks</b><span>A one-page plan with real numbers, once the board agrees</span></li><li><b>90 days</b><span>What happened, including what didn't work</span></li><li><b>1 year</b><span>The whole story. Now you can talk about what's next</span></li></ol>
+<p><b>The plan letter:</b></p><p>Hi <mark>first name</mark>,</p><p>You told me to spend it any way we wished. I took that to our board, and here's what we plan to do.</p><p><mark>$12,400</mark> will run a full program at one school: nine weeks, three sports, coaches who already teach there.</p><p><mark>$5,000</mark> goes into reserve, so a late grant check doesn't cancel a season.</p><p><mark>$2,600</mark> goes to <mark>better donor follow-up</mark>. It's the least exciting line here, and it may bring in the most.</p><p>You'll hear from me in <mark>month</mark> with what happened, good and bad.</p><p>Melyssa</p></div></div>
+<ul class="wy"><li><b>The Uber Map</b>They never have to wonder where $20,000 went.</li><li><b>Proof That Costs Something</b>Money in reserve is a dull choice. That's why it builds trust.</li><li><b>The Kind of Person Who Gives</b>Why they picked you is worth more than the thank-you.</li></ul>
+<p class="ck"><b>Three things to watch.</b> Don't call it a matching gift, because it's already yours. Don't start a yearly cost with one-time money. And if a stranger sends too much and wants some back, stop: that's a known scam, so wait until your bank says the money has fully cleared.</p></article>
+
+<article class="ex" id="ex-welcome"><div class="exh"><h3>The first 60 days after someone joins</h3><p class="ask"><b>What you'd type</b>Write the welcome emails for new Grounds Crew members.</p></div>
+<div class="ba"><div class="bf"><h4>The usual version</h4><p>A receipt. Then silence until the next appeal.</p><p>They start wondering if it mattered. When the card expires, they don't update it.</p></div>
+<div class="af"><h4>After Alchemy</h4><ol class="seq"><li><b>Minute 1</b><span>It worked, and here's when you'll hear from me</span></li><li><b>Day 3</b><span>Why did you join? Hit reply, I read these</span></li><li><b>Day 14</b><span>Who coaches, and why volunteers don't</span></li><li><b>Day 30</b><span>One real thing that happened this month. No ask</span></li><li><b>Day 60</b><span>Know one more person? Here's a note to forward</span></li></ol>
+<p><b>Email one, in full. Subject: You're on the crew</b></p><p>Hi <mark>first name</mark>,</p><p>Your first $36 went through. Welcome to the crew.</p><p>A grounds crew gets the field ready before anybody plays. That's you now.</p><p>You'll hear from me twice before the season starts: once when the coaches are hired <mark>month</mark>, and once after the first week of practice <mark>month</mark>. If you ever need to change or stop, <mark>here's how</mark>.</p><p>One question, and I read every answer: what made you say yes?</p><p>Melyssa</p></div></div>
+<ul class="wy"><li><b>The Uber Map</b>No silent gaps where doubt creeps in.</li><li><b>The Kind of Person Who Gives</b>The name "Grounds Crew" finally gets to do some work.</li><li><b>Find the Odd One</b>Their replies are your next headlines, in their own words.</li></ul>
+<p class="ck"><b>Why this one matters most:</b> Neon One's 2026 report on more than 4,000 nonprofits found about 79% of recurring donors gave again the next year, against 32% of everyone else.</p></article>
+
+<article class="ex" id="ex-ads"><div class="exh"><h3>Your first Meta ads</h3><p class="ask"><b>What you'd type</b>I want to run Meta ads in January to get monthly donors. $500 budget. What should they say?</p></div>
+<div class="ba"><div class="bf"><h4>What it says first</h4><p><b>Slow down.</b> Strangers rarely promise $36 a month to a charity they met ten seconds ago.</p><p>Ask past donors and event guests in person first. That's free. Then show ads to people who already know you, and offer strangers something smaller.</p></div>
+<div class="af"><h4>Then it writes three different ads</h4>
+<p class="big">Why $24?</p><p>$24 is an odd number for a monthly gift. It's there because women hold about 24% of C-suite jobs. In an EY and espnW survey of women executives, 94% of those in the C-suite had played sports. We run after-school sports for girls in grades 3 to 5 in Charleston. See how it works.</p>
+<p class="big">The help we say no to</p><p>During the school year, volunteers don't work with the girls. Their coaches are teachers from their own school: paid, trained and SLED-checked. It costs more. Here's why we do it anyway.</p>
+<p class="big">Be one of the 30</p><p>About 30 people giving $36 a month cover after-school sports at one Charleston-area school. We're filling the next crew. <i>(Only for people who already know you.)</i></p></div></div>
+<ul class="wy"><li><b>Say What Nobody Else Says</b>Very few charities could run these three.</li><li><b>Pick a stop point</b>Choose the number that means "pause this" before you spend a dollar.</li><li><b>Photos</b>Equipment, coaches, an empty field. No girl's face without written permission that covers ads.</li></ul>
+<p class="ck"><b>Check Meta's rules before launch.</b> You can't suggest you know something personal about the reader, and ads about social issues can need extra approval.</p></article>
+</div></section>
+
+<style>
+.ch{background:var(--pale)}.rows{margin-top:40px}.rows div{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,4fr) minmax(0,4fr);gap:8px 36px;border-top:2px solid var(--ink);padding:18px 0}.rows b{font-size:19px;line-height:1.25}.rows span{font-size:16px}.rows i{font-size:16px}
+.rows .hd{border:0;padding:0 0 8px;font-weight:600;font-size:15px}@media(max-width:800px){.rows div{grid-template-columns:minmax(0,1fr)}.rows .hd{display:none}}
+</style>
+<section class="b ch" id="cheat"><div class="w"><h2>All 11, when you want to pick</h2><p class="lead">Optional. Name one and it'll run just that one.</p><div class="rows" id="fw"></div></div></section>
+
+<style>
+.fst{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:50px clamp(36px,6vw,90px)}.do{margin:30px 0 0;padding:0;list-style:none}.do li{border-top:2px solid var(--ink);padding:18px 0}.do li p{margin:0}.cf{background:var(--pink);padding:32px clamp(22px,3vw,40px);align-self:start}.cf ul{padding-left:20px;margin:0}.cf li{margin-bottom:14px}
+@media(max-width:900px){.fst{grid-template-columns:minmax(0,1fr)}}
+footer{background:var(--ink);color:#fff;padding:44px max(5vw,18px)}footer p{max-width:100ch}footer a{color:#ffb3cb}
+</style>
+<section class="b" id="first"><div class="w fst"><div><h2>Do this first</h2><ul class="do">
+<li><h3>Today: settle the four numbers</h3><p>They're in the pink box. Everything else gets stronger once they're right.</p></li>
+<li><h3>December 29 and 31: send the year-end email</h3><p>Write one, then ask the skill for a shorter version to send on the 31st.</p></li>
+<li><h3>First week of January: fix the top of the Grounds Crew page</h3><p>Headline, amount, button and the line under the button. Leave the rest for now.</p></li>
+<li><h3>Then: ten companies, one line each</h3><p>Ask it to help you write why them, why that school, who decides and which budget.</p></li>
+<li><h3>Ads come last</h3><p>Once the page and the welcome emails are ready to catch people.</p></li></ul></div>
+<aside class="cf"><h3 style="font-size:26px">Four things only you can confirm</h3><ul>
+<li><b>What a program costs.</b> Your pages say $7,500 to $14,000 in one place and $12,400 in another.</li>
+<li><b>How many girls are in one.</b> The site says up to 30. Your 2025 recap shows 130 girls across 11 programs, about 12 each. A big donor will do that math, so I left cost per girl out.</li>
+<li><b>What $24 covers.</b> The page says one girl's equipment, snacks and program costs. Does that include the coach?</li>
+<li><b>Where the 15% and 36% come from.</b> Name the source and the year.</li></ul>
+<p style="margin:20px 0 0">Tell Claude the answers, then say "update my donor-alchemy skill with these."</p></aside></div></section>
+
+<footer><div class="w"><p class="x" style="font-size:clamp(26px,4vw,46px);margin-bottom:22px">I was one of your first donors. Go get the rest</p><p>Text me when something works, or when it doesn't. Jimmy</p>
+<p class="small" style="margin-top:28px">Sources: <a href="https://www.levelingthefields.org/">levelingthefields.org</a>; <a href="https://unscriptednonprofit.com/melyssa-jaskiewicz-leveling-the-fields-girls-sports-pipeline/">Unscripted Nonprofit</a> (coaches); Rory Sutherland, <i>Alchemy</i>; <a href="https://ui.adsabs.harvard.edu/abs/2014Sci...346..632G">Gneezy and others, Science, 2014</a> (running costs); <a href="https://neonone.com/resources/blog/recurring-giving-statistics/">Neon One, 2026</a> (monthly donors); <a href="https://www.td.org/magazines/td-magazine/c-suite-athletes">EY and espnW survey of 400 women executives</a>; <a href="https://www.taftlaw.com/news-events/law-bulletins/charitable-giving-after-the-obbba-the-2026-outlook/">Taft</a> (2026 tax rules). Check tax questions with an accountant. Photo: Wikimedia Commons, tinted.</p></div></footer>
+
+<script>{
+const $=i=>document.getElementById(i);
+const P=[["Fix something you've written","Run this through Alchemy. It's going to [who], and I want them to [do what]. [Paste it]"],
+["Write something new","Write me a [email, page, ad, one-pager] for [who]. I want them to [do what]. What I know about them: [details]"],
+["Get unstuck","I'm stuck. [What's happening.] Here's what I've tried: [list]. What's the donor thinking, and what should I send?"],
+["Plan the whole thing","Plan a campaign to get [number] new Grounds Crew members by [date]. Give me the page, the emails and the ads, in the order I should do them."]];
+P.forEach(([h,t])=>{const d=document.createElement('div');d.className='pr';const a=document.createElement('h3'),q=document.createElement('blockquote'),b=document.createElement('button');a.textContent=h;q.textContent=t;b.textContent='Copy';b.setAttribute('aria-label','Copy: '+h);
+b.onclick=async()=>{try{await navigator.clipboard.writeText(t);b.textContent='Copied'}catch{const r=document.createRange();r.selectNodeContents(q);getSelection().removeAllRanges();getSelection().addRange(r);b.textContent='Selected, now copy it'}setTimeout(()=>b.textContent='Copy',2200)};d.append(a,q,b);$('prompts').append(d)});
+$('balls').innerHTML='<b></b>'.repeat(30);
+const F=[["Proof That Costs Something","They nod, but they don't give","What do we do that a badly run charity couldn't claim?"],
+["The Uber Map","They go quiet, or ask what happens next","What is a new donor left wondering about?"],
+["The Safe Yes","They like you and can't decide","What is this company afraid of, and how do I answer it?"],
+["Change the Comparison","The amount feels pointless or too big","Give me five honest ways to frame $36 a month"],
+["The Kind of Person Who Gives","Donors drift away after the first gift","Help my monthly donors feel like a crew"],
+["Flip It","Your plan is every charity's plan","What's the opposite of a gala that could still work?"],
+["Find the Odd One","You need fresh ideas","Give me questions for my five most unusual donors"],
+["Say What Nobody Else Says","Another logo would fit your page fine","Which lines here could any charity say?"],
+["Feel Before Fix","The obvious fix is expensive","Before I pay for a video, what's cheaper?"],
+["Dare to Be Trivial","A page or email is live and you want quick wins","Ten tiny changes to this page, best three first"],
+["Test What Nobody Tests","A number won't move","Our open rate is stuck. What would nobody try?"]];
+$('fw').innerHTML='<div class="hd"><span>Framework</span><span>Reach for it when</span><span>Say this</span></div>'+F.map(r=>`<div><b>${r[0]}</b><span>${r[1]}</span><i>"${r[2]}"</i></div>`).join('');
+const T=(()=>{const t=[];for(let n=0;n<256;n++){let c=n;for(let k=0;k<8;k++)c=c&1?0xEDB88320^(c>>>1):c>>>1;t[n]=c>>>0}return t})();
+const crc=b=>{let c=~0;for(const x of b)c=T[(c^x)&255]^(c>>>8);return ~c>>>0};
+function zip(files){const e=new TextEncoder(),out=[],cd=[];let off=0,cl=0,n=0;
+for(const[k,v]of Object.entries(files)){const nm=e.encode(k),d=e.encode(v),h=new DataView(new ArrayBuffer(30)),c=new DataView(new ArrayBuffer(46)),r=crc(d);
+h.setUint32(0,0x04034b50,true);h.setUint16(4,20,true);h.setUint16(6,0x800,true);h.setUint16(12,0x5D96,true);h.setUint32(14,r,true);h.setUint32(18,d.length,true);h.setUint32(22,d.length,true);h.setUint16(26,nm.length,true);
+c.setUint32(0,0x02014b50,true);c.setUint16(4,20,true);c.setUint16(6,20,true);c.setUint16(8,0x800,true);c.setUint16(14,0x5D96,true);c.setUint32(16,r,true);c.setUint32(20,d.length,true);c.setUint32(24,d.length,true);c.setUint16(28,nm.length,true);c.setUint32(42,off,true);
+out.push(h,nm,d);cd.push(c,nm);off+=30+nm.length+d.length;cl+=46+nm.length;n++}
+const z=new DataView(new ArrayBuffer(22));z.setUint32(0,0x06054b50,true);z.setUint16(8,n,true);z.setUint16(10,n,true);z.setUint32(12,cl,true);z.setUint32(16,off,true);return new Blob([...out,...cd,z],{type:'application/zip'})}
+document.querySelectorAll('.dl').forEach(b=>b.onclick=async()=>{const m=$(b.dataset.m);m.textContent='Getting it ready...';
+try{const r=await fetch('skill.txt');if(!r.ok)throw 0;const u=URL.createObjectURL(zip(Object.fromEntries((await r.text()).split(/^@@@ /m).slice(1).map(x=>{const i=x.indexOf('\n');return[x.slice(0,i).trim(),x.slice(i+1).trim()+'\n']})))),a=document.createElement('a');a.href=u;a.download='donor-alchemy.zip';document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(u),60000);m.textContent='Check your downloads folder. Next, add it to Claude.'}catch{m.textContent="It didn't download. Refresh the page and try again, or tell Jimmy."}});
+}</script></body></html>
