@@ -1,0 +1,1 @@
+This file intentionally left blank. It tells GitHub Pages to skip Jekyll processing, which was silently dropping every file whose name starts with an underscore (all of the docket sweep's _part1-*.json handoff files, every week since the task started).
