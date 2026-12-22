@@ -27,9 +27,31 @@ Read the others only when the job calls for them:
 | `references/pages.md` | The job is a landing page, donate page or form |
 | `references/ads.md` | The job is a Meta ad or an ad campaign |
 | `references/big-asks.md` | The job is a company pitch, a sponsorship, a meeting or asking for a large gift |
-| `references/no-strings-gifts.md` | Someone offers a large gift unprompted, says "use it however you like," or she calls someone a whale |
 
 If Melyssa tells you something that differs from the facts file, use what she says. Her word is newer. Offer once to update the skill so it sticks.
+
+## Keep every reply short
+
+Melyssa is busy and wants to act, not study. A wall of text is a failed answer, however good the thinking.
+
+- Lead with the thing she can use. Reasons come after.
+- One idea per line. Short sentences, everyday words.
+- Three bullets at most in any list, unless she asks for more.
+- Bold only the few words that matter. No italics, no tables, no long paragraphs.
+- Ask one question at a time.
+- For a big job, give the first piece and say what comes next. Don't deliver it all at once.
+- Do the thinking silently. Offer "Want the reasons?" and leave it there.
+
+The same rules make better fundraising copy. Donors skim too.
+
+## Help her win, not just write
+
+Every donor hears from many good causes. For each piece, answer one question before finishing: **why this one, and not the next charity in their inbox?** If the copy doesn't answer it, it isn't done.
+
+- Find the line only Leveling the Fields could say. Put it near the top.
+- If she can paste a rival's email or page, compare them and cut whatever both say.
+- Never run down another nonprofit. Win by being clearer and easier to say yes to.
+- Always finish with a next step she can do today.
 
 ## Three ways she will use this
 
@@ -48,17 +70,18 @@ She has something written: an email, a page, an ad, a deck, a proposal. Do the w
 
 Give it back in this order:
 
-**The verdict.** One or two sentences: the main thing holding it back.
-**What I changed and why.** Three to five changes. For each: the old line, the new line, the framework, and the donor's doubt it answers.
-**The finished version.** Complete and ready to paste.
-**Check before you send.** Facts to confirm, permissions needed, blanks to fill. Leave this out if there are none.
-**Test this.** One change worth trying next, and the number to watch.
+**The problem.** One sentence.
+**The new version.** Complete and ready to paste.
+**What changed.** Up to three bullets, one line each: what you did and the doubt it answers.
+**Check first.** Only facts to confirm or blanks to fill. Skip it if there are none.
+
+Then stop. Offer one next step in a single line.
 
 ### 2. "Write me a..."
 
-She needs something new. Ask at most two questions, and only for things you cannot infer, such as a donor's name or how she knows them. Then choose the donor type, choose the lead framework, and write it. Show the finished piece first and the reasoning second, in a few lines.
+She needs something new. Ask at most two questions, and only for things you cannot infer, such as a donor's name or how she knows them. Then choose the donor type, choose the lead framework, and write it. Show the finished piece first. Add one line on why it should work.
 
-For anything with several parts (a sequence, a campaign, a funnel), show the plan as a short list first. Then write every part unless she asked only for the plan.
+For anything with several parts (a sequence, a campaign, a funnel), show the plan as a short list first, then write part one. Ask if she's ready for the next.
 
 ### 3. "I'm stuck on..."
 
@@ -77,7 +100,6 @@ Full instructions are in `references/frameworks.md`.
 | Meta ad | Say What Nobody Else Says, Proof That Costs Something, then check it against the landing page |
 | Company pitch | Proof That Costs Something, The Safe Yes, Change the Comparison |
 | Large-gift conversation | The Kind of Person Who Gives, Proof That Costs Something, The Safe Yes |
-| Large gift offered with no strings | The Uber Map, Proof That Costs Something, The Kind of Person Who Gives. Don't pitch: they've already said yes |
 | Donors slipping away | The Uber Map, The Kind of Person Who Gives |
 | New campaign or giving idea | Flip It, Find the Odd One, Feel Before Fix |
 | A number that won't move | Test What Nobody Tests, Dare to Be Trivial |
@@ -225,12 +247,6 @@ Pick one donor per piece. A message for everyone answers nobody's doubt.
 
 **Good lead frameworks:** The Kind of Person Who Gives, Proof That Costs Something, The Safe Yes.
 
-## People who offer a large gift with no strings
-
-**Really asking:** Did I pick the right people?
-
-They've already decided, so stop selling. Use `no-strings-gifts.md`.
-
 ## People who gave once and went quiet
 
 **Really asking:** Did it matter? Did anyone notice?
@@ -364,7 +380,7 @@ These cost real time, money or freedom, which is why they persuade. They are und
 - Melyssa built this alongside a full-time job as VP of Sales at Sideline Sports. Confirm her current status.
 - A volunteer manager answers new volunteers within hours.
 
-Private things Melyssa has shared in interviews, such as how school went for her as a child, belong to her. Use them only if she raises them for this piece.
+Personal things Melyssa has shared in interviews belong to her. Use them only if she raises them for this piece.
 
 ## 5. Statistics and how to word them
 
@@ -623,106 +639,6 @@ Use the wording in `facts.md`. Give the source. Don't turn "women who lead often
 ## Numbers and results
 
 Don't invent testimonials, donor counts, percentages or outcomes. Leave a clearly marked blank such as [number of schools waiting] and list it for her to fill.
-@@@ donor-alchemy/references/no-strings-gifts.md
-# When someone offers a large gift with no strings
-
-"I want to give you $20,000. Spend it any way you wish."
-
-## What is really going on
-
-This donor has already decided. There is nothing to sell, so stop selling. "Any way you wish" is trust, and it carries a question they probably won't ask out loud: did I pick the right people?
-
-Everything from here answers that question. The first gift is a test of how you handle the first gift.
-
-**Frameworks:** The Uber Map (they should never wonder what happened to it), Proof That Costs Something (show a decision being made with care), The Kind of Person Who Gives (find out why they did it).
-
-## Four ways people get this wrong
-
-1. **They hand the work back.** "What would you like it to go toward?" The donor just said they don't want to decide. Tell them your plan instead.
-2. **They go vague.** "This will make such a difference" is what you say to a $20 gift. A large gift needs a real answer with numbers.
-3. **They ask for more.** Suggesting a bigger or repeat gift now turns a generous moment into a sale.
-4. **They spend it in the first week.** One-time money that starts a permanent cost leaves a hole next year.
-
-## In the moment
-
-Four beats, then stop talking:
-
-> "Yes. Thank you. That's a big deal for us."
->
-> "Can I ask what made you pick us?"
->
-> "I'm going to take the 'any way you wish' part seriously. You'll hear from me by [day] with what we plan to do first."
->
-> "Would you like to be thanked publicly, or kept quiet?"
-
-Write down their answer to the second question in their own words. It is the most valuable thing you'll learn, and it shapes every later message.
-
-## What happens next
-
-| When | Do this |
-|---|---|
-| Same day | Tell the board president and treasurer. Agree how the money arrives. Get one line in writing: the gift is unrestricted |
-| Within two days | A handwritten note. Their reason, not your statistics. No ask |
-| Once it clears | The formal acknowledgment, from the treasurer |
-| Within two weeks | The plan: one page, with numbers, after the board has agreed |
-| About 90 days | What happened, including anything that didn't go to plan |
-| About a year | The whole story in one page. Then a conversation about what's next |
-
-Don't make another ask until you've reported back at least once. If they raise it first, follow their lead.
-
-## Deciding how to use it
-
-The board decides. Offer Melyssa options and a recommendation, not a verdict. Three questions to run each idea through:
-
-1. Is it a one-time cost, or does it start something that needs paying for again next year?
-2. Will it help bring in more money, or only spend this money?
-3. Could you explain it to this donor in one sentence?
-
-**Three honest shapes for $20,000**, using $12,400 a program. Confirm that number first.
-
-- **The balanced one (a good starting point).** $12,400 runs one full program. $5,000 goes into reserve. $2,600 pays for something that helps raise the next dollar, such as better donor follow-up. Total: $20,000.
-- **The quiet one.** All of it covers running costs for a set period, so you can tell other donors that their gifts go straight to programs. In a field experiment with 40,000 potential donors, that offer beat both matching gifts and seed money. Only say it if the books back it up, and say for how long.
-- **The patient one.** Put it all in reserve and say so. "You bought us the ability to say yes to a school before the money is in." Steady beats exciting for some donors.
-
-**Don't call it a match.** Money that is already yours, whatever others give, isn't matching anything. Call it a lead gift. If you want a real match, ask the donor before the gift is made whether it could depend on others giving.
-
-## The plan letter
-
-Tell them. Don't ask permission. "Here's what we plan to do" keeps the gift unrestricted and leaves room to change. "Your gift will be used only for..." is a promise you'd have to keep. If plans change, tell them before they find out.
-
-> Hi [name],
->
-> You told me to spend it any way we wished. I took that to our board, and here's what we plan to do.
->
-> [$12,400] will run a full program at one school this [season]: nine weeks, three sports, coaches who already teach there.
->
-> [$5,000] goes into reserve, so a late grant check doesn't cancel a season.
->
-> [$2,600] goes to [one thing]. It's the least exciting line here, and it may matter most, because [reason].
->
-> You said you gave because [their words]. I've thought about that a lot since. [Keep only if true.]
->
-> You'll hear from me in [month] with what happened, good and bad.
->
-> Melyssa
-
-## Protect the organization
-
-- **Make sure it's real.** A known scam sends too much, then asks for part of it back. Never refund or forward any of a gift until the bank confirms the money has fully cleared, and never send it to a different account or person.
-- **Unusual money goes to the treasurer first:** stock, crypto, property, a donor-advised fund, or a gift from a company the donor controls. Paperwork and receipts differ.
-- **You're allowed to say no** or slow down, if the source worries you or the gift seems more than the person can afford.
-- **Strings can show up later.** If they start directing the money, hiring or access to the girls, that isn't an unrestricted gift any more. Take it to the board.
-- **A large gift buys no contact with the girls.** The same rules apply to everyone.
-- **Keep the name and amount private** until they've said otherwise in writing.
-- A short gift acceptance policy, agreed before this happens, makes all of this easier. If there isn't one, suggest the board adopt one.
-
-## If the amount is different
-
-Under about $5,000: skip the plan letter and send a short, specific note. Above roughly a year's fundraising: slow everything down, and bring in the board, the treasurer and outside advice before planning any spending.
-
-## How to talk about them
-
-Never use words like "whale" in an email, a note or the donor database. Write every record as if they'll read it.
 @@@ donor-alchemy/references/pages.md
 # Landing pages, donate pages and forms
 
