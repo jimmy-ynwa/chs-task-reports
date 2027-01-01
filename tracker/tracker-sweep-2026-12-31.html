@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Tracker Sweep — Dec 31, 2026</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --navy:#183872;
+    --lime:#cced60;
+    --ink:#11213f;
+    --gray:#5b6472;
+    --line:#e4e7ee;
+    --bg:#f6f7fb;
+  }
+  *{box-sizing:border-box;}
+  body{
+    margin:0;
+    background:var(--bg);
+    font-family:'Open Sans', sans-serif;
+    color:var(--ink);
+    line-height:1.5;
+  }
+  header{
+    background:var(--navy);
+    color:#fff;
+    padding:36px 24px 30px;
+  }
+  header .wrap{max-width:880px;margin:0 auto;}
+  .eyebrow{
+    font-family:'Inter',sans-serif;
+    font-weight:700;
+    letter-spacing:.08em;
+    text-transform:uppercase;
+    font-size:12px;
+    color:var(--lime);
+    margin:0 0 8px;
+  }
+  h1{
+    font-family:'Inter',sans-serif;
+    font-weight:800;
+    font-size:30px;
+    margin:0 0 6px;
+    letter-spacing:-0.01em;
+  }
+  .sub{color:#c9d3e8;font-size:15px;margin:0;}
+  main{max-width:880px;margin:0 auto;padding:28px 24px 60px;}
+  section{margin-bottom:36px;}
+  .section-head{
+    display:flex;align-items:baseline;gap:10px;
+    border-bottom:2px solid var(--navy);
+    padding-bottom:8px;margin-bottom:16px;
+  }
+  .section-head h2{
+    font-family:'Inter',sans-serif;
+    font-size:18px;font-weight:800;margin:0;color:var(--navy);
+  }
+  .count-pill{
+    background:var(--lime);
+    color:var(--navy);
+    font-family:'Inter',sans-serif;
+    font-weight:700;
+    font-size:12px;
+    padding:3px 10px;
+    border-radius:999px;
+  }
+  .card{
+    background:#fff;
+    border:1px solid var(--line);
+    border-radius:10px;
+    padding:18px 20px;
+    margin-bottom:14px;
+  }
+  .call-card{border-left:4px solid var(--navy);}
+  .applied-card{border-left:4px solid var(--lime);}
+  .call-num{
+    display:inline-flex;align-items:center;justify-content:center;
+    width:26px;height:26px;border-radius:50%;
+    background:var(--navy);color:#fff;
+    font-family:'Inter',sans-serif;font-weight:800;font-size:13px;
+    margin-right:10px;flex-shrink:0;
+  }
+  .row-top{display:flex;align-items:center;margin-bottom:8px;}
+  .biz{font-family:'Inter',sans-serif;font-weight:700;font-size:16px;}
+  .status-line{
+    font-size:13px;color:var(--gray);margin:4px 0 10px 36px;
+  }
+  .status-line b{color:var(--ink);}
+  .arrow{color:var(--navy);font-weight:700;margin:0 4px;}
+  .finding{margin:0 0 10px 36px;font-size:14px;}
+  .source{
+    margin:0 0 0 36px;font-size:12.5px;color:var(--gray);font-style:italic;
+  }
+  .applied-row{
+    display:flex;align-items:baseline;gap:8px;margin-bottom:10px;
+    font-size:14px;
+  }
+  .applied-row:last-child{margin-bottom:0;}
+  .applied-row .biz{font-size:14.5px;min-width:190px;}
+  .tag-open{
+    background:#e7f7e3;color:#1f7a2e;font-family:'Inter',sans-serif;
+    font-weight:700;font-size:11px;padding:2px 8px;border-radius:5px;
+    white-space:nowrap;
+  }
+  .unchanged-line{
+    display:flex;justify-content:space-between;gap:10px;
+    padding:8px 0;border-bottom:1px solid var(--line);font-size:14px;
+  }
+  .unchanged-line:last-child{border-bottom:none;}
+  .unchanged-line .biz{font-weight:600;}
+  .unchanged-line .note{color:var(--gray);font-size:13px;}
+  .flags{
+    background:#fdf6e8;border:1px solid #f0dfb0;border-radius:10px;
+    padding:16px 20px;font-size:13.5px;
+  }
+  .flags h3{
+    font-family:'Inter',sans-serif;font-size:13px;margin:0 0 8px;color:#8a6d1a;
+    text-transform:uppercase;letter-spacing:.05em;
+  }
+  .flags ul{margin:0;padding-left:18px;}
+  .flags li{margin-bottom:4px;}
+  .empty-note{color:var(--gray);font-style:italic;font-size:14px;}
+  footer{
+    text-align:center;font-size:12px;color:var(--gray);padding:0 24px 30px;
+  }
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <p class="eyebrow">CHS Happenings · Openings &amp; Closings Tracker</p>
+    <h1>Tracker Sweep</h1>
+    <p class="sub">Friday, December 31, 2026 — 8 rows were past their dwell limit and re-checked.</p>
+  </div>
+</header>
+
+<main>
+
+  <section>
+    <div class="section-head">
+      <h2>Needs your call</h2>
+      <span class="count-pill">1</span>
+    </div>
+
+    <div class="card call-card">
+      <div class="row-top"><span class="call-num">1</span><span class="biz">Quarter French</span></div>
+      <div class="status-line"><b>Opening Soon</b><span class="arrow">→</span><b>Now Open</b> (proposed)</div>
+      <p class="finding">Their own site has gone from a bare "contact us" placeholder to a fully live restaurant site — real menu (Steak Tartare, Thai Red Curry Mussels, Grand Marnier Crème Brûlée, etc.), posted hours, and a working Resy reservation button. A travel directory (Indagare) now describes it in the present tense as an operating restaurant. But no local outlet, dated review, or "we're open" post has turned up yet confirming anyone's actually eaten there — and this is the project that slipped from "spring 2026" to "still under construction in August" to a missed Nov 5 target already. Given that history, I'd rather you make the final call than risk printing an opening that's really just a reservations-are-live site.</p>
+      <p class="source">Sources: quarterfrench.com (menu, hours, Resy booking — live as of today); indagare.com/restaurant/quarter-french (describes it as operating); cross-checked against joinpearl.co, which as of Dec 2026 still flags hours/menu as unconfirmed.</p>
+    </div>
+  </section>
+
+  <section>
+    <div class="section-head">
+      <h2>Applied automatically</h2>
+      <span class="count-pill">5</span>
+    </div>
+    <div class="card applied-card">
+      <div class="applied-row"><span class="biz">Char House Social</span><span class="tag-open">→ Now Open</span><span>Opened Nov 6 at 1234 Camp Rd (James Island) — two Post &amp; Courier pieces plus Holy City Sinner confirm it, with live music, outdoor "Yard," and Brett Riley now named as chef/partner.</span></div>
+      <div class="applied-row"><span class="biz">Lorette</span><span class="tag-open">→ Now Open</span><span>46 Spring St, Unit A — their own site now posts live hours (Tue–Sat, 11–6) and directions, no longer "opening fall."</span></div>
+      <div class="applied-row"><span class="biz">solidcore</span><span class="tag-open">→ Now Open</span><span>Mount Pleasant studio listed live on solidcore's own directory, no "coming soon" tag. Their site says 646 Coleman Blvd — tracker has 616. Worth a quick check; likely just a transposition somewhere.</span></div>
+      <div class="applied-row"><span class="biz">Chuy's — North Charleston</span><span class="tag-open">→ Now Open</span><span>7811 Rivers Ave — Chuy's own site shows live hours and working online ordering, off their coming-soon list.</span></div>
+      <div class="applied-row"><span class="biz">Dôen</span><span class="tag-open">→ Now Open</span><span>337 King St, Suite 101 — moved to Dôen's live "Our Shops" listing with hours and contact info. This also resolves the old address conflict with Allen Edmonds (Suite 100) — different suite, same building.</span></div>
+    </div>
+  </section>
+
+  <section>
+    <div class="section-head">
+      <h2>Checked, unchanged</h2>
+      <span class="count-pill">2</span>
+    </div>
+    <div class="card">
+      <div class="unchanged-line"><span class="biz">Locals Sushi &amp; Sports Pub — Johns Island</span><span class="note">Sept target passed, total silence — no opening sign yet, no fell-through sign either. Clock reset.</span></div>
+      <div class="unchanged-line"><span class="biz">Jack's Diner</span><span class="note">Mid-Oct target passed, no new coverage or listing found. Clock reset.</span></div>
+    </div>
+  </section>
+
+  <section>
+    <div class="flags">
+      <h3>Also flagged (cleanup, not sweep business)</h3>
+      <ul>
+        <li>No rows are missing an Address.</li>
+        <li>6 rows have sat at <b>Now Open</b> for 120+ days and have stopped being "openings news": Nantucket's Meat &amp; Fish Market, Ranger Station, Shem Creek Outpost, Three Monkeys Ice Cream Parlour, PopUp Bagels (all last touched Aug 6), and Next Round Social (last touched Aug 17). Worth a pass to decide if these graduate out of the tracker.</li>
+      </ul>
+    </div>
+  </section>
+
+</main>
+<footer>Openings &amp; Closings Tracker Sweep — generated automatically. Confirmed checkbox and The Hook were left untouched on every row.</footer>
+</body>
+</html>
